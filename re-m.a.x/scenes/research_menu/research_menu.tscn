@@ -1,0 +1,161 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scenes/research_menu/research_menu.gd" id="1_script"]
+[ext_resource type="FontVariation" uid="uid://bunb23e00w1o7" path="res://assets/fonts/rokkitt_bold.tres" id="3_rokkitt"]
+[ext_resource type="FontFile" path="res://assets/fonts/RobotoSlab-VariableFont_wght.ttf" id="4_roboto"]
+[ext_resource type="Texture2D" path="res://scenes/research_menu/img/RSRCHPIC.png" id="t_FRAME"]
+[ext_resource type="Texture2D" path="res://scenes/storage_menu/img/DPTBAYUP.png" id="t_BAYUP"]
+[ext_resource type="Texture2D" path="res://scenes/storage_menu/img/DPTBAYDN.png" id="t_BAYDN"]
+[ext_resource type="Texture2D" path="res://scenes/storage_menu/img/DPTHP_UP.png" id="t_HPUP"]
+[ext_resource type="Texture2D" path="res://scenes/storage_menu/img/DPTHP_DN.png" id="t_HPDN"]
+
+[sub_resource type="LabelSettings" id="LS_title"]
+font = ExtResource("3_rokkitt")
+font_size = 44
+font_color = Color(0.3, 0.95, 0.3, 1)
+
+[sub_resource type="LabelSettings" id="LS_header"]
+font = ExtResource("4_roboto")
+font_size = 36
+font_color = Color(0.91, 0.86, 0.75, 1)
+outline_size = 6
+outline_color = Color(0, 0, 0, 1)
+
+[sub_resource type="LabelSettings" id="LS_button"]
+font = ExtResource("3_rokkitt")
+font_size = 36
+font_color = Color(0.9019608, 0.79607844, 0.6117647, 1)
+outline_size = 4
+outline_color = Color(0, 0, 0, 1)
+
+[node name="ResearchMenu" type="Control"]
+process_mode = 3
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_script")
+
+[node name="Dim" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.6)
+
+[node name="Frame" type="TextureRect" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -810.0
+offset_top = -745.0
+offset_right = 810.0
+offset_bottom = 745.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("t_FRAME")
+
+[node name="Title" type="Label" parent="Frame"]
+layout_mode = 0
+offset_left = 427.5
+offset_top = 85.5
+offset_right = 1192.5
+offset_bottom = 144.0
+text = "RESEARCH_TITLE"
+label_settings = SubResource("LS_title")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="LabsHeader" type="Label" parent="Frame"]
+layout_mode = 0
+offset_left = 103.5
+offset_top = 220.5
+offset_right = 666.0
+offset_bottom = 288.0
+text = "RESEARCH_LABS"
+label_settings = SubResource("LS_header")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TopicsHeader" type="Label" parent="Frame"]
+layout_mode = 0
+offset_left = 828.0
+offset_top = 220.5
+offset_right = 1233.0
+offset_bottom = 288.0
+text = "RESEARCH_TOPICS"
+label_settings = SubResource("LS_header")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TurnsHeader" type="Label" parent="Frame"]
+layout_mode = 0
+offset_left = 1269.0
+offset_top = 220.5
+offset_right = 1539.0
+offset_bottom = 288.0
+text = "RESEARCH_TURNS"
+label_settings = SubResource("LS_header")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Rows" type="Control" parent="Frame"]
+unique_name_in_owner = true
+layout_mode = 0
+mouse_filter = 2
+
+[node name="Cancel" type="TextureButton" parent="Frame"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 414.0
+offset_top = 1323.0
+offset_right = 752.0
+offset_bottom = 1435.0
+texture_normal = ExtResource("t_BAYUP")
+texture_pressed = ExtResource("t_BAYDN")
+
+[node name="Label" type="Label" parent="Frame/Cancel"]
+layout_mode = 0
+offset_right = 315.0
+offset_bottom = 94.5
+text = "BUILD_CANCEL"
+label_settings = SubResource("LS_button")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Help" type="TextureButton" parent="Frame"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 751.5
+offset_top = 1323.0
+offset_right = 891.5
+offset_bottom = 1440.0
+texture_normal = ExtResource("t_HPUP")
+texture_pressed = ExtResource("t_HPDN")
+
+[node name="Done" type="TextureButton" parent="Frame"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 873.0
+offset_top = 1323.0
+offset_right = 1211.0
+offset_bottom = 1435.0
+texture_normal = ExtResource("t_BAYUP")
+texture_pressed = ExtResource("t_BAYDN")
+
+[node name="Label" type="Label" parent="Frame/Done"]
+layout_mode = 0
+offset_right = 315.0
+offset_bottom = 94.5
+text = "BUILD_DONE"
+label_settings = SubResource("LS_button")
+horizontal_alignment = 1
+vertical_alignment = 1

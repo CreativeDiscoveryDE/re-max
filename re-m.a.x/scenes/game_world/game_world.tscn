@@ -1,0 +1,94 @@
+[gd_scene format=3 uid="uid://btlscejwayw0c"]
+
+[ext_resource type="Script" uid="uid://c62ewkswt60tv" path="res://scenes/game_world/game_world.gd" id="1_254f3"]
+[ext_resource type="Script" uid="uid://6dwtc1m78pbv" path="res://scenes/game_world/map/world_map.gd" id="1_uie3o"]
+[ext_resource type="Script" uid="uid://ygg3nteu6oom" path="res://scenes/game_world/game_camera.gd" id="3_mjgxe"]
+[ext_resource type="PackedScene" uid="uid://27rk33sfckjc" path="res://scenes/game_world/hud/hud.tscn" id="4_yb5st"]
+[ext_resource type="Script" uid="uid://o81wojlr1ic" path="res://scenes/game_world/map/map_grid.gd" id="5_grid"]
+[ext_resource type="Script" uid="uid://dnqnrnk4n3uw2" path="res://scenes/game_world/map/resource_overlay.gd" id="6_res"]
+[ext_resource type="Resource" uid="uid://bygrj5rbx4b1a" path="res://resources/game/resource_gen_settings.tres" id="7_rgs"]
+[ext_resource type="Script" uid="uid://33u6qqauono6" path="res://scenes/game_world/units/unit_layer.gd" id="8_units"]
+[ext_resource type="Script" uid="uid://den74e340lgcw" path="res://scenes/game_world/map/landing_selector.gd" id="9_landing"]
+[ext_resource type="Script" uid="uid://4seo50e5ml2j" path="res://scenes/game_world/game_music.gd" id="10_music"]
+[ext_resource type="Script" uid="uid://com7gmyrwka3o" path="res://scenes/game_world/units/rubble_layer.gd" id="11_rubble"]
+[ext_resource type="Script" path="res://scenes/game_world/units/seen_buildings.gd" id="split_seen"]
+[ext_resource type="Script" path="res://scenes/game_world/units/site_view.gd" id="split_site_view"]
+[ext_resource type="Script" path="res://scenes/game_world/units/unit_overlay.gd" id="split_overlay"]
+[ext_resource type="Script" path="res://scenes/game_world/units/action_player.gd" id="split_actions"]
+[ext_resource type="Script" path="res://scenes/game_world/units/saved_groups.gd" id="split_group_store"]
+[ext_resource type="Script" path="res://scenes/game_world/units/unit_input.gd" id="split_unit_input"]
+[ext_resource type="Script" path="res://scenes/game_world/turn_flow.gd" id="split_turn_flow"]
+[ext_resource type="Script" path="res://scenes/game_world/session_keeper.gd" id="split_session"]
+[ext_resource type="Script" path="res://scenes/game_world/unit_commands.gd" id="split_commands"]
+[ext_resource type="Script" path="res://scenes/game_world/match_announcer.gd" id="split_news"]
+[ext_resource type="Script" path="res://scenes/game_world/game_keys.gd" id="split_keys"]
+
+[node name="GameWorld" type="Node2D" unique_id=1811859802]
+script = ExtResource("1_254f3")
+resource_settings = ExtResource("7_rgs")
+
+[node name="GameKeys" type="Node" parent="."]
+script = ExtResource("split_keys")
+
+[node name="WorldMap" type="TileMapLayer" parent="." unique_id=1978592071]
+texture_filter = 1
+script = ExtResource("1_uie3o")
+
+[node name="Grid" type="Node2D" parent="." unique_id=2019301783]
+script = ExtResource("5_grid")
+
+[node name="Rubble" type="Node2D" parent="." unique_id=1390893626]
+texture_filter = 1
+script = ExtResource("11_rubble")
+
+[node name="Units" type="Node2D" parent="." unique_id=1431052404]
+texture_filter = 1
+script = ExtResource("8_units")
+
+[node name="SeenBuildings" type="Node2D" parent="Units"]
+script = ExtResource("split_seen")
+
+[node name="SiteView" type="Node2D" parent="Units"]
+script = ExtResource("split_site_view")
+
+[node name="UnitOverlay" type="Node2D" parent="Units"]
+script = ExtResource("split_overlay")
+
+[node name="ActionPlayer" type="Node2D" parent="Units"]
+script = ExtResource("split_actions")
+
+[node name="SavedGroups" type="Node" parent="Units"]
+script = ExtResource("split_group_store")
+
+[node name="UnitInput" type="Node2D" parent="Units"]
+script = ExtResource("split_unit_input")
+
+[node name="ResourceOverlay" type="Node2D" parent="." unique_id=1343367552]
+texture_filter = 1
+script = ExtResource("6_res")
+
+[node name="LandingSelector" type="Node2D" parent="." unique_id=654218028]
+z_index = 2
+script = ExtResource("9_landing")
+
+[node name="Camera" type="Camera2D" parent="." unique_id=642208133]
+script = ExtResource("3_mjgxe")
+
+[node name="HUD" parent="." unique_id=915270243 instance=ExtResource("4_yb5st")]
+
+[node name="Music" type="AudioStreamPlayer" parent="." unique_id=307154608]
+process_mode = 3
+bus = &"Music"
+script = ExtResource("10_music")
+
+[node name="TurnFlow" type="Node" parent="."]
+script = ExtResource("split_turn_flow")
+
+[node name="SessionKeeper" type="Node" parent="."]
+script = ExtResource("split_session")
+
+[node name="UnitCommands" type="Node" parent="."]
+script = ExtResource("split_commands")
+
+[node name="MatchAnnouncer" type="Node" parent="."]
+script = ExtResource("split_news")

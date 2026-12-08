@@ -1,0 +1,2312 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# Spanisch: Texte aus dem Original-Port klei1984/max (language.json),
+# was es dort nicht gibt, ist als eigene Übersetzung markiert.
+
+# Sprache selbst (für die Sprachauswahl)
+# eigene Übersetzung (nicht im Original)
+msgid "LANGUAGE_NAME"
+msgstr "Español"
+
+# Hauptmenü
+msgid "MENU_TITLE"
+msgstr "Menú principal"
+
+msgid "MENU_NEW_GAME"
+msgstr "Partida nueva"
+
+msgid "MENU_LOAD_GAME"
+msgstr "Abrir partida"
+
+msgid "MENU_MULTIPLAYER"
+msgstr "Partida multijugador"
+
+msgid "MENU_SETUP"
+msgstr "Configuración"
+
+msgid "MENU_INTRO"
+msgstr "Introducción"
+
+msgid "MENU_CREDITS"
+msgstr "Créditos"
+
+msgid "MENU_EXIT"
+msgstr "Salir"
+
+# eigene Übersetzung (nicht im Original)
+msgid "MENU_COPYRIGHT"
+msgstr "Copyright 1996-2026 Interplay Productions. V%s"
+
+# Einstellungen
+msgid "SETTINGS_TITLE"
+msgstr "Preferencias"
+
+# eigene Übersetzung (nicht im Original)
+msgid "SETTINGS_MASTER_VOLUME"
+msgstr "Volumen general:"
+
+# eigene Übersetzung (nicht im Original)
+msgid "SETTINGS_MUSIC_VOLUME"
+msgstr "Volumen de música:"
+
+# eigene Übersetzung (nicht im Original)
+msgid "SETTINGS_SFX_VOLUME"
+msgstr "Volumen de efectos:"
+
+# eigene Übersetzung (nicht im Original)
+msgid "SETTINGS_VOICE_VOLUME"
+msgstr "Volumen de voz:"
+
+# eigene Übersetzung (nicht im Original)
+msgid "SETTINGS_ON_OFF"
+msgstr "sí/no"
+
+msgid "SETTINGS_AUTOSAVE"
+msgstr "Autoguardado"
+
+# eigene Übersetzung (nicht im Original)
+msgid "SETTINGS_LANGUAGE"
+msgstr "Idioma:"
+
+msgid "SETTINGS_PLAYER_NAME"
+msgstr "Jugador:"
+
+# eigene Übersetzung (nicht im Original)
+msgid "SETTINGS_WINDOWED"
+msgstr "Ventana"
+
+# eigene Übersetzung (nicht im Original)
+msgid "SETTINGS_FULLSCREEN"
+msgstr "Pantalla completa"
+
+# eigene Übersetzung (nicht im Original)
+msgid "SETTINGS_EXCLUSIVE"
+msgstr "Pantalla completa exclusiva"
+
+# eigene Übersetzung (nicht im Original)
+msgid "SETTINGS_VSYNC"
+msgstr "VSync"
+
+msgid "SETTINGS_CANCEL"
+msgstr "Cancelar"
+
+msgid "SETTINGS_HELP"
+msgstr "?"
+
+msgid "SETTINGS_DONE"
+msgstr "Fin"
+
+msgid "SETTINGS_HALT_ON_ENEMY"
+msgstr "Detener el movimiento al detectar al enemigo"
+
+# eigene Übersetzung (nicht im Original)
+msgid "SETTINGS_EDGE_SCROLL"
+msgstr "Mover el mapa en los bordes"
+
+msgid "SETTINGS_SCROLL_SPEED"
+msgstr "Velocidad de desplazam."
+
+# Spiel-Oberfläche
+
+msgid "HUD_END_TURN"
+msgstr "Fin trno"
+
+# eigene Übersetzung (nicht im Original)
+msgid "HUD_MENU_BUTTON"
+msgstr "Menú"
+
+# Rohstoff-Anzeige
+msgid "HUD_RAW"
+msgstr "Materia prima:"
+
+msgid "HUD_FUEL"
+msgstr "combustible"
+
+msgid "HUD_GOLD"
+msgstr "oro"
+
+# eigene Übersetzung (nicht im Original)
+msgid "HUD_RESOURCE_TOOLTIP"
+msgstr "%s\nAlmacén: %d / %d\nEste turno: %+d"
+
+# Einheiten-Infofeld
+# eigene Übersetzung (nicht im Original)
+msgid "HUD_UNIT_NAME"
+msgstr "MK %s %s %d"
+
+msgid "STAT_HITS"
+msgstr "Impactos"
+
+msgid "STAT_ARMOR"
+msgstr "Blindaje"
+
+msgid "STAT_SCAN"
+msgstr "Detectar"
+
+msgid "STAT_SPEED"
+msgstr "Rapidez"
+
+msgid "STAT_ATTACK"
+msgstr "Ataque"
+
+msgid "STAT_RANGE"
+msgstr "Alcance"
+
+msgid "STAT_SHOTS"
+msgstr "Disparos"
+
+msgid "STAT_AMMO"
+msgstr "Munición"
+
+msgid "STAT_STORAGE"
+msgstr "almacenamiento"
+
+# Einheiten-Namen
+msgid "UNIT_COMM_TOWER"
+msgstr "Refinería de oro"
+
+msgid "UNIT_POWER_STATION"
+msgstr "Central eléctrica"
+
+msgid "UNIT_POWER_GENERATOR"
+msgstr "Generador eléctrico"
+
+msgid "UNIT_BARRACKS"
+msgstr "Cuartel"
+
+msgid "UNIT_SHIELD_GENERATOR"
+msgstr "Generador de escudos"
+
+msgid "UNIT_RADAR"
+msgstr "Radar"
+
+msgid "UNIT_STORAGE_UNIT"
+msgstr "Unidad de almacenamiento"
+
+msgid "UNIT_FUEL_TANK"
+msgstr "Depósito de combustible"
+
+msgid "UNIT_GOLD_VAULT"
+msgstr "Depósito de oro"
+
+msgid "UNIT_DEPOT"
+msgstr "Taller"
+
+msgid "UNIT_HANGAR"
+msgstr "Hangar"
+
+msgid "UNIT_DOCK"
+msgstr "Puerto"
+
+msgid "UNIT_CONNECTOR"
+msgstr "Conector"
+
+msgid "UNIT_ROAD"
+msgstr "Carretera"
+
+msgid "UNIT_LANDING_PAD"
+msgstr "Zona de aterrizaje"
+
+msgid "UNIT_SHIPYARD"
+msgstr "Astillero"
+
+msgid "UNIT_LIGHT_VEHICLE_PLANT"
+msgstr "Fábrica de vehículos ligeros"
+
+msgid "UNIT_HEAVY_VEHICLE_PLANT"
+msgstr "Fábrica de vehículos pesados"
+
+# eigene Übersetzung (nicht im Original)
+msgid "UNIT_SUPPORT_PLANT"
+msgstr "Planta de apoyo"
+
+msgid "UNIT_AIR_UNIT_PLANT"
+msgstr "Planta de unidades aéreas"
+
+msgid "UNIT_HABITAT"
+msgstr "Hábitat"
+
+msgid "UNIT_RESEARCH_CENTER"
+msgstr "Centro de investigación"
+
+msgid "UNIT_ECO_SPHERE"
+msgstr "Ecosfera"
+
+msgid "UNIT_RECREATION_CENTER"
+msgstr "Centros de recreo"
+
+msgid "UNIT_TRAINING_HALL"
+msgstr "Centro de entrenamiento"
+
+msgid "UNIT_WATER_PLATFORM"
+msgstr "Plataforma de agua"
+
+msgid "UNIT_GUN_TURRET"
+msgstr "Torreta de cañones"
+
+msgid "UNIT_ANTI_AIRCRAFT"
+msgstr "Antiaéreo"
+
+msgid "UNIT_ARTILLERY_TURRET"
+msgstr "Artillería"
+
+msgid "UNIT_MISSILE_TURRET"
+msgstr "Lanzamisiles"
+
+msgid "UNIT_CONCRETE_BLOCK"
+msgstr "Bloque de hormigón"
+
+msgid "UNIT_BRIDGE"
+msgstr "Puente"
+
+msgid "UNIT_MINING_STATION"
+msgstr "Estación minera"
+
+msgid "UNIT_LAND_MINE"
+msgstr "Mina terrestre"
+
+msgid "UNIT_SEA_MINE"
+msgstr "Mina flotante"
+
+msgid "UNIT_MASTER_BUILDER"
+msgstr "Autoinstalador"
+
+msgid "UNIT_CONSTRUCTOR"
+msgstr "Constructor"
+
+msgid "UNIT_SCOUT"
+msgstr "Explorador"
+
+msgid "UNIT_TANK"
+msgstr "Tanque"
+
+msgid "UNIT_ASSAULT_GUN"
+msgstr "Cañón de asalto"
+
+msgid "UNIT_ROCKET_LAUNCHER"
+msgstr "Lanzacohetes"
+
+msgid "UNIT_MISSILE_CRAWLER"
+msgstr "Portamisiles"
+
+msgid "UNIT_MOBILE_ANTI_AIRCRAFT"
+msgstr "Antiaéreo móvil"
+
+msgid "UNIT_MINE_LAYER"
+msgstr "Colocador de minas"
+
+msgid "UNIT_SURVEYOR"
+msgstr "Rastreador"
+
+msgid "UNIT_SCANNER"
+msgstr "Escáner"
+
+msgid "UNIT_SUPPLY_TRUCK"
+msgstr "Camión de suministro"
+
+msgid "UNIT_GOLD_TRUCK"
+msgstr "Camión de oro"
+
+msgid "UNIT_ENGINEER"
+msgstr "Ingeniero"
+
+msgid "UNIT_BULLDOZER"
+msgstr "Excavadora"
+
+msgid "UNIT_REPAIR_UNIT"
+msgstr "Unidad de reparación"
+
+msgid "UNIT_FUEL_TRUCK"
+msgstr "Camión cisterna"
+
+msgid "UNIT_PERSONNEL_CARRIER"
+msgstr "Transporte de tropas"
+
+msgid "UNIT_INFILTRATOR"
+msgstr "Infiltrado"
+
+msgid "UNIT_INFANTRY"
+msgstr "Infantería"
+
+msgid "UNIT_ESCORT"
+msgstr "Escolta"
+
+msgid "UNIT_CORVETTE"
+msgstr "Corbeta"
+
+msgid "UNIT_GUNBOAT"
+msgstr "Cañonera"
+
+msgid "UNIT_SUBMARINE"
+msgstr "Submarino"
+
+msgid "UNIT_SEA_TRANSPORT"
+msgstr "Transporte marítimo"
+
+msgid "UNIT_MISSILE_CRUISER"
+msgstr "Crucero de misiles"
+
+msgid "UNIT_SEA_MINE_LAYER"
+msgstr "Navío colocador de minas"
+
+msgid "UNIT_CARGO_SHIP"
+msgstr "Carguero"
+
+msgid "UNIT_FIGHTER"
+msgstr "Caza"
+
+msgid "UNIT_GROUND_ATTACK_PLANE"
+msgstr "Avión de ataque a tierra"
+
+msgid "UNIT_AIR_TRANSPORT"
+msgstr "Transporte aéreo"
+
+msgid "UNIT_AWAC"
+msgstr "AWAC"
+
+msgid "UNIT_ALIEN_GUNBOAT"
+msgstr "Cañonera alienígena"
+
+msgid "UNIT_ALIEN_TANK"
+msgstr "Tanque alienígena"
+
+msgid "UNIT_ALIEN_ASSAULT_GUN"
+msgstr "Cañón de asalto alienígena"
+
+msgid "UNIT_ALIEN_ATTACK_PLANE"
+msgstr "Avión de ataque alienígena"
+
+# Infofeld-Zeilen (kurz, wie im Original)
+msgid "ROW_HITS"
+msgstr "Impactos"
+
+msgid "ROW_AMMO"
+msgstr "Munición"
+
+msgid "ROW_CARGO"
+msgstr "Carga"
+
+msgid "ROW_SPEED"
+msgstr "Rapidez"
+
+msgid "ROW_SHOTS"
+msgstr "Disparos"
+
+msgid "ROW_POWER"
+msgstr "energía"
+
+msgid "ROW_TOTAL"
+msgstr "Total"
+
+msgid "ROW_TEAMS"
+msgstr "Equips"
+
+msgid "ROW_POINTS"
+msgstr "Puntos"
+
+msgid "ROW_USAGE"
+msgstr "Uso"
+
+# Minimap
+# eigene Übersetzung (nicht im Original)
+msgid "HUD_MINIMAP"
+msgstr "Mapa"
+
+msgid "MAP_OPT_SURVEY"
+msgstr "Inspección"
+
+msgid "MAP_OPT_HITS"
+msgstr "Impactos"
+
+msgid "MAP_OPT_SCAN"
+msgstr "Detectar"
+
+msgid "MAP_OPT_STATUS"
+msgstr "Estado"
+
+msgid "MAP_OPT_AMMO"
+msgstr "Munición"
+
+msgid "MAP_OPT_GRID"
+msgstr "Cuadrícula"
+
+msgid "MAP_OPT_COLORS"
+msgstr "Colores"
+
+msgid "MAP_OPT_RANGE"
+msgstr "Alcance"
+
+msgid "MAP_OPT_NAMES"
+msgstr "Nombres"
+
+# eigene Übersetzung (nicht im Original)
+msgid "MAP_OPT_ZOOM"
+msgstr "Ampliar minimapa"
+
+# Spielmenü und Speichern/Laden
+# eigene Übersetzung (nicht im Original)
+msgid "MENU_GAME_TITLE"
+msgstr "Menú de juego"
+
+# eigene Übersetzung (nicht im Original)
+msgid "MENU_RESUME"
+msgstr "Continuar"
+
+msgid "MENU_SAVE"
+msgstr "Guardar"
+
+msgid "MENU_LOAD"
+msgstr "Abrir"
+
+msgid "MENU_MAIN"
+msgstr "Menú principal"
+
+# eigene Übersetzung (nicht im Original)
+msgid "MENU_QUIT_GAME"
+msgstr "Salir del juego"
+
+# eigene Übersetzung (nicht im Original)
+msgid "SAVE_TITLE"
+msgstr "Guardar"
+
+msgid "LOAD_TITLE"
+msgstr "Menú Abrir"
+
+msgid "SAVE_BUTTON"
+msgstr "Guardar"
+
+msgid "LOAD_BUTTON"
+msgstr "Abrir"
+
+msgid "CANCEL_BUTTON"
+msgstr "Cancelar"
+
+msgid "OK_BUTTON"
+msgstr "Aceptar"
+
+msgid "EXIT_GAME_CONFIRM"
+msgstr "¿Estás seguro de que quieres salir del juego?"
+
+# eigene Übersetzung (nicht im Original)
+msgid "SAVE_AUTO_DESCRIPTION"
+msgstr "Auto. turno %d"
+
+msgid "SAVE_TYPE_CUSTOM"
+msgstr "Personal"
+
+# eigene Übersetzung (nicht im Original)
+msgid "HUD_CHOOSE_LANDING"
+msgstr "Elija el lugar de aterrizaje"
+
+
+# Einheitenmenü
+# eigene Übersetzung (nicht im Original)
+msgid "SETTINGS_MENU_LEFT_CLICK"
+msgstr "Controles como en el original (M.A.X.)"
+
+msgid "ACTION_AUTO"
+msgstr "AUTO"
+
+msgid "ACTION_STOP"
+msgstr "PARAR"
+
+msgid "ACTION_START"
+msgstr "COMENZAR"
+
+msgid "ACTION_SENTRY"
+msgstr "VIGILAR"
+
+msgid "ACTION_DONE"
+msgstr "FIN"
+
+# Status der Einheit (Infofeld)
+msgid "STATUS_MOVING"
+msgstr "Desplazando"
+
+msgid "STATUS_AWAITING"
+msgstr "Esperando"
+
+msgid "STATUS_ATTACKING"
+msgstr "Atacando"
+
+msgid "STATUS_SENTRY"
+msgstr "En guardia"
+
+msgid "STATUS_SURVEYING"
+msgstr "Rastreando"
+
+msgid "STATUS_POWER_ON"
+msgstr "Energía activada"
+
+msgid "STATUS_POWER_OFF"
+msgstr "Energía cortada"
+
+# Meldungen (Announcer)
+# eigene Übersetzung (nicht im Original)
+msgid "MSG_NO_PATH"
+msgstr "No hay camino al destino"
+
+# eigene Übersetzung (nicht im Original)
+msgid "MSG_PATH_BLOCKED"
+msgstr "Camino bloqueado"
+
+# eigene Übersetzung (nicht im Original)
+msgid "MSG_AMMO_LOW"
+msgstr "%s: poca munición"
+
+msgid "MSG_ENEMY_SPOTTED"
+msgstr "%s enemigos dentro de la cobertura de radar."
+
+# eigene Übersetzung (nicht im Original)
+msgid "MSG_UNIT_ATTACKED"
+msgstr "¡%s bajo ataque! Pulse F1."
+
+msgid "MSG_UNIT_DESTROYED"
+msgstr "¡%s ha/n sido destruido/s!"
+
+# eigene Übersetzung (nicht im Original)
+msgid "MSG_UNIT_FIRING"
+msgstr "%s dispara a %s"
+
+# eigene Übersetzung (nicht im Original)
+msgid "MSG_TIME_20"
+msgstr "Quedan 20 segundos"
+
+# Schrott und Bulldozer
+# RUBBLE_INFO: eigene Übersetzung (Original nur "Small/Large Rubble" auf Englisch)
+msgid "ACTION_CLEAR"
+msgstr "QUITAR"
+
+msgid "ACTION_XFER"
+msgstr "TRANSFR"
+
+msgid "ACTION_RELOAD"
+msgstr "RECARGAR"
+
+msgid "ACTION_REPAIR"
+msgstr "REPARAR"
+
+msgid "ACTION_LOAD"
+msgstr "ABRIR"
+
+msgid "ACTION_BUY_UPGRADE"
+msgstr "COMP MEJ"
+
+msgid "ACTION_UPGRADE"
+msgstr "MEJORAR"
+
+msgid "ACTION_UPGRADE_ALL"
+msgstr "MEJ. TDO"
+
+msgid "RESEARCH_ATTACK"
+msgstr "Ataque"
+
+msgid "RESEARCH_SHOTS"
+msgstr "Disparos"
+
+msgid "RESEARCH_RANGE"
+msgstr "Alcance"
+
+msgid "RESEARCH_ARMOR"
+msgstr "Blindaje"
+
+msgid "RESEARCH_HITS"
+msgstr "Impactos"
+
+msgid "RESEARCH_SPEED"
+msgstr "Rapidez"
+
+msgid "RESEARCH_SCAN"
+msgstr "Detectar"
+
+msgid "RESEARCH_COST"
+msgstr "Coste"
+
+msgid "RESEARCH_TITLE"
+msgstr "Temas de investigación"
+
+msgid "END_TITLE"
+msgstr "Juego terminado"
+
+msgid "END_POINTS"
+msgstr "Puntos"
+
+msgid "END_FACTORIES"
+msgstr "Fábricas construidas"
+
+msgid "END_MINES"
+msgstr "Minas construidas"
+
+msgid "END_BUILDINGS"
+msgstr "Edificios hechos"
+
+msgid "END_LOST"
+msgstr "perdidas"
+
+msgid "END_UNITS"
+msgstr "Unidades construidas"
+
+msgid "END_ELIMINATED"
+msgstr "Eliminado"
+
+msgid "END_PLACE_1"
+msgstr "1er lugar"
+
+msgid "END_PLACE_2"
+msgstr "2º lugar"
+
+msgid "END_PLACE_3"
+msgstr "3er lugar"
+
+msgid "END_PLACE_4"
+msgstr "4º lugar"
+
+msgid "RESEARCH_LABS"
+msgstr "Laboratorios"
+
+msgid "RESEARCH_TOPICS"
+msgstr "Temas"
+
+msgid "RESEARCH_TURNS"
+msgstr "Turnos"
+
+msgid "ACTION_RESEARCH"
+msgstr "INVESTGR"
+
+# eigene Übersetzung (nicht im Original)
+msgid "MSG_RESEARCH_DONE"
+msgstr "Investigación terminada: %s +%d%%"
+
+# eigene Übersetzung (nicht im Original)
+msgid "MSG_UNITS_UPGRADED"
+msgstr "%d %s mejorados al modelo %s por %d de materia prima."
+
+msgid "ROW_CREDIT"
+msgstr "Crédito"
+
+msgid "UPGRADE_TITLE"
+msgstr "Menú Mejoras"
+
+msgid "UPGRADE_COST"
+msgstr "Coste"
+
+msgid "UPGRADE_CREDIT"
+msgstr "Crédito"
+
+# eigene Übersetzung (nicht im Original)
+msgid "MSG_UNIT_UPGRADED"
+msgstr "%s mejorado al modelo %s por %d de materia prima."
+
+# eigene Übersetzung (nicht im Original)
+msgid "MSG_NO_RAW_UPGRADE"
+msgstr "Se necesitan %d de materia prima para mejorar."
+
+msgid "ACTION_ACTIVATE"
+msgstr "ACTIVAR"
+
+msgid "STORE_ACTIVATE"
+msgstr "Activar"
+
+msgid "STORE_RELOAD"
+msgstr "Recargar"
+
+msgid "STORE_REPAIR"
+msgstr "Reparar"
+
+msgid "STORE_UPGRADE"
+msgstr "Mejorar"
+
+msgid "STORE_ACTIVATE_ALL"
+msgstr "Activar todo"
+
+msgid "STORE_RELOAD_ALL"
+msgstr "Recarg. todo"
+
+msgid "STORE_REPAIR_ALL"
+msgstr "Reparar todo"
+
+msgid "STORE_UPGRADE_ALL"
+msgstr "Mejorar todo"
+
+# eigene Übersetzung (nicht im Original)
+msgid "MSG_XFER_RAW"
+msgstr "Materia prima transferida en total: %d"
+
+msgid "MSG_RELOADED"
+msgstr "Munición restablecida en la unidad."
+
+msgid "MSG_REPAIRED"
+msgstr "Unidad reparada."
+
+msgid "MSG_NO_RAW_RELOAD"
+msgstr "Material insuficiente en almacén para recargar la unidad."
+
+msgid "MSG_NO_RAW_REPAIR"
+msgstr "Material insuficiente en almacén para reparar la unidad."
+
+# eigene Übersetzung (nicht im Original)
+msgid "MSG_RAW_FULL"
+msgstr "El almacén de materia prima está lleno."
+
+# eigene Übersetzung (nicht im Original)
+msgid "MSG_FUEL_FULL"
+msgstr "El almacén de combustible está lleno."
+
+# eigene Übersetzung (nicht im Original)
+msgid "MSG_GOLD_FULL"
+msgstr "El almacén de oro está lleno."
+
+# eigene Übersetzung (nicht im Original)
+msgid "MSG_XFER_FUEL"
+msgstr "Combustible transferido en total: %d"
+
+# eigene Übersetzung (nicht im Original)
+msgid "MSG_XFER_GOLD"
+msgstr "Oro transferido en total: %d"
+
+msgid "STATUS_CLEARING"
+msgstr "Limpiando"
+
+# eigene Übersetzung (nicht im Original)
+msgid "RUBBLE_INFO"
+msgstr "Chatarra: %d de materia prima"
+
+# Speichern/Laden (gespeichert/Fehler aus dem Original; MSG_LOAD_FAILED eigene Übersetzung)
+msgid "MSG_GAME_SAVED"
+msgstr "Juego guardado."
+
+msgid "MSG_SAVE_FAILED"
+msgstr "\nImposible escribir el archivo.. Es posible que el disco esté lleno.\n"
+
+# eigene Übersetzung (nicht im Original)
+msgid "MSG_LOAD_FAILED"
+msgstr "No se pudo cargar la partida."
+
+# Wirtschaft: Meldungen bei Mangel (Original ProductionManager)
+msgid "ECO_ADJUSTMENTS"
+msgstr "Ajustes efectuados:\n"
+
+msgid "ECO_MORE_ON"
+msgstr "Se necesitan más %s, %s activados.\n"
+
+msgid "ECO_MORE_OFF"
+msgstr "Se necesitan más %s, %s desactivados.\n"
+
+msgid "ECO_CANT_ON"
+msgstr "Imposible activar %s, se necesitan %s.\n"
+
+msgid "ECO_POWER"
+msgstr "energía"
+
+msgid "ECO_WORKERS"
+msgstr "obreros"
+
+msgid "ECO_GOLD"
+msgstr "oro"
+
+msgid "ECO_FUEL"
+msgstr "combustible"
+
+# eigene Übersetzung (nicht im Original)
+msgid "ECO_MINING_RAW_DOWN"
+msgstr "Extracción de materia prima reducida a %d."
+
+# eigene Übersetzung (nicht im Original)
+msgid "ECO_MINING_RAW_UP"
+msgstr "Extracción de materia prima aumentada a %d."
+
+# eigene Übersetzung (nicht im Original)
+msgid "ECO_MINING_FUEL_DOWN"
+msgstr "Extracción de combustible reducida a %d."
+
+# eigene Übersetzung (nicht im Original)
+msgid "ECO_MINING_FUEL_UP"
+msgstr "Extracción de combustible aumentada a %d."
+
+# eigene Übersetzung (nicht im Original)
+msgid "ECO_MINING_GOLD_DOWN"
+msgstr "Extracción de oro reducida a %d."
+
+# eigene Übersetzung (nicht im Original)
+msgid "ECO_MINING_GOLD_UP"
+msgstr "Extracción de oro aumentada a %d."
+
+# Baumenü (Original ConstructionMenu, Texte aus der Sprachdatei des Ports)
+
+msgid "UNIT_MINING_STATION_DESC"
+msgstr "Extrae materia prima, combustible y oro del suelo en cada turno. Las edificaciones deben estar conectadas a una mina para usar los recursos que ésta produce. Si no hay instalaciones de almacenamiento, o depósitos de combustible u oro para almacenar el material sobrante, éste se perderá."
+
+msgid "UNIT_POWER_GENERATOR_DESC"
+msgstr "Un generador eléctrico consume dos unidades de combustible en cada turno, y suministra la energía suficiente para una fábrica o estación minera.  El generador eléctrico debe estar conectado a la fuente de combustible (normalmente una estación minera) y a la instalación que necesite la energía."
+
+msgid "ACTION_BUILD"
+msgstr "CONSTRUIR"
+
+msgid "BUILD_TITLE"
+msgstr "Menú Construcción"
+
+msgid "BUILD_DESCRIPTION"
+msgstr "Descripción"
+
+msgid "BUILD_TURNS"
+msgstr "Turnos"
+
+msgid "BUILD_COST"
+msgstr "Coste"
+
+msgid "BUILD_X1"
+msgstr "Crear X1"
+
+msgid "BUILD_X2"
+msgstr "Crear X2"
+
+msgid "BUILD_X4"
+msgstr "Crear X4"
+
+msgid "BUILD_PATH"
+msgstr "Camino"
+
+msgid "BUILD_DONE"
+msgstr "Fin"
+
+msgid "BUILD_SORT_TIP"
+msgstr "Ordenar por nombre"
+
+msgid "BUILD_CANCEL"
+msgstr "Cancelar"
+
+msgid "FACTORY_TITLE"
+msgstr "Menú Fábricas"
+
+msgid "FACTORY_DELETE"
+msgstr "Suprimir"
+
+msgid "FACTORY_BUILD"
+msgstr "Construir"
+
+msgid "FACTORY_REPEAT"
+msgstr "Repetir"
+
+msgid "MSG_BUILD_NO_MATERIAL"
+msgstr "PRECAUCION:\nInsuficiente material almacenado\npara comenzar la construcción."
+
+msgid "STAT_ATTACK"
+msgstr "Ataque"
+
+msgid "STAT_SHOTS"
+msgstr "Disparos"
+
+msgid "STAT_RANGE"
+msgstr "Alcance"
+
+msgid "STAT_AMMO"
+msgstr "Munición"
+
+msgid "STAT_CARGO"
+msgstr "Carga"
+
+msgid "STAT_PRODUCES"
+msgstr "Prod."
+
+msgid "STAT_USES"
+msgstr "Usos"
+
+msgid "STAT_ARMOR"
+msgstr "Blindaje"
+
+msgid "STAT_HITS"
+msgstr "Impactos"
+
+msgid "STAT_SCAN"
+msgstr "Detectar"
+
+msgid "STAT_SPEED"
+msgstr "Rapidez"
+
+msgid "STAT_COST"
+msgstr "Coste"
+
+msgid "MSG_BUILD_PLACE_TAPE"
+msgstr "Coloca el cuadro y haz clic para comenzar la construcción."
+
+# eigene Übersetzung (nicht im Original)
+msgid "MSG_BUILD_AVAILABLE"
+msgstr "%s %d estará disponible en %d turnos."
+
+msgid "MSG_BUILD_INVALID_SQUARE"
+msgstr "El %s está en una casilla incorrecta para construir la unidad seleccionada."
+
+# Bauen: fertig, herausfahren (Original ReportNewUnitsMessage, Statusmeldungen)
+
+# eigene Übersetzung (nicht im Original)
+msgid "MSG_TURN_BEGIN"
+msgstr "Comience el turno %d"
+
+msgid "MSG_NEW_UNIT_0"
+msgstr "un nuevo %s"
+
+msgid "MSG_NEW_UNIT_1"
+msgstr "un nuevo %s"
+
+msgid "MSG_NEW_UNIT_2"
+msgstr "una nueva %s"
+
+# eigene Übersetzung (nicht im Original)
+msgid "MSG_NEW_UNITS_0"
+msgstr "%d nuevos %s"
+
+# eigene Übersetzung (nicht im Original)
+msgid "MSG_NEW_UNITS_1"
+msgstr "%d nuevas %s"
+
+# eigene Übersetzung (nicht im Original)
+msgid "MSG_NEW_UNITS_2"
+msgstr "%d nuevos %s"
+
+msgid "MSG_AND"
+msgstr " y "
+
+msgid "MSG_LIST_SEP"
+msgstr ", "
+
+msgid "MSG_IS"
+msgstr " está"
+
+msgid "MSG_ARE"
+msgstr " están"
+
+msgid "MSG_AVAILABLE_ONE"
+msgstr " disponible en este turno."
+
+msgid "MSG_AVAILABLE_MANY"
+msgstr " disponibles en este turno."
+
+msgid "MSG_BUILD_FINISHED_0"
+msgstr "Termine la instalación %s. Para desplazar las %s fuera del emplazamiento de construcción, haga clic en una casilla que tenga el símbolo encima."
+
+msgid "MSG_BUILD_FINISHED_1"
+msgstr "Termine la instalación %s. Para desplazar las %s fuera del emplazamiento de construcción, haga clic en una casilla que tenga el símbolo encima."
+
+msgid "MSG_BUILD_FINISHED_2"
+msgstr "Termine la instalación %s. Para desplazar las %s fuera del emplazamiento de construcción, haga clic en una casilla que tenga el símbolo encima."
+
+# eigene Übersetzung (nicht im Original)
+msgid "MSG_BUILDING"
+msgstr "En construcción: %s.\nTurnos restantes: %d."
+
+msgid "STATUS_BUILDING"
+msgstr "Construyendo"
+
+msgid "SIGN_NEW_UNIT_0"
+msgstr "Esta disponible el nuevo %s"
+
+msgid "SIGN_NEW_UNIT_1"
+msgstr "Esta disponible el nuevo %s"
+
+msgid "SIGN_NEW_UNIT_2"
+msgstr "Esta disponible el nuevo %s"
+
+msgid "UNIT_ROAD_DESC"
+msgstr "Las unidades se desplazan a doble velocidad sobre casillas con carreteras."
+
+msgid "UNIT_WATER_PLATFORM_DESC"
+msgstr "Proporciona una superficie sobre el agua en la que construyen otras instalaciones. Los ingenieros pueden construyen estas plataformas tanto en las orillas como en mar abierto. Las plataformas de agua son particularmente importantes en los archipiélagos, o cuando existe un importante deposito mineral bajo el agua."
+
+# eigene Übersetzung (nicht im Original)
+msgid "CONTROLS_MODERN"
+msgstr "Moderno"
+
+# eigene Übersetzung (nicht im Original)
+msgid "CONTROLS_ORIGINAL"
+msgstr "Original (M.A.X.)"
+
+msgid "UNIT_CONNECTOR_DESC"
+msgstr "Las edificaciones deben estar conectadas para compartir energía, combustible, materia prima y oro.  Esto se puede llevar a cabo colocando las edificaciones juntas o construyendo conectores entre una y otra."
+
+msgid "UNIT_STORAGE_UNIT_DESC"
+msgstr "Permiten almacenar materia prima. Las estaciones mineras producen materia prima en cada turno. Para guardar los excedentes, estas estaciones deberán estar conectadas a unidades de almacenamiento."
+
+msgid "UNIT_FUEL_TANK_DESC"
+msgstr "Almacena las reservas de combustible. Las estaciones mineras producen combustible en cada turno. Para guardar los excedentes, estas estaciones deben estar conectadas a un depósito de combustible."
+
+msgid "UNIT_GOLD_VAULT_DESC"
+msgstr "Almacena el mineral de oro sin refinar. Las estaciones mineras producen oro en cada turno si hay mineral en su subsuelo. Para almacenarlo, la estación minera debe estar conectada a un depósito de oro."
+
+msgid "UNIT_BRIDGE_DESC"
+msgstr "Pontón para cruzar las aguas. Los puentes, al contrario que las plataformas de agua, no bloquean el movimiento de los barcos."
+
+msgid "UNIT_STATS_TITLE"
+msgstr "Estado de la unidad"
+
+msgid "UNIT_COMM_TOWER_DESC"
+msgstr "Refinería para convertir oro en créditos. Se necesitan créditos para adquirir mejoras en las unidades. Para funcionar, una refinería de oro necesita una fuente de energía y otra de oro en bruto.  Una estación minera puede producir oro en bruto si una de sus cuatro casillas coincide con una en la que haya oro subterráneo."
+
+msgid "UNIT_POWER_STATION_DESC"
+msgstr "Una central eléctrica consume seis unidades de combustible en cada turno, y suministra la energía suficiente para el funcionamiento de seis fábricas o estaciones mineras.\n"
+
+msgid "UNIT_BARRACKS_DESC"
+msgstr "Los cuarteles alojan infiltrados y unidades de infantería.  Dentro de los cuarteles hay un taller mecánico para reparar y mejorar los equipos de combate y para fabricar munición. Los cuarteles necesitan materia prima para todas estas tareas, así que deberán estar conectados a unidades de almacenamiento o estaciones mineras."
+
+msgid "UNIT_SHIELD_GENERATOR_DESC"
+msgstr "Instalación abandonada de una civilización alienígena. Al parecer generaba un campo de energía; su tecnología nos es desconocida."
+
+msgid "UNIT_RADAR_DESC"
+msgstr "Radar estacionario de largo alcance. Las unidades de largo alcance, como los lanzamisiles y la artillería, no pueden disparar a lo queno ven, por lo que es importante tener un escáner o radar cerca."
+
+msgid "UNIT_DEPOT_DESC"
+msgstr "Un taller puede reparar desperfectos, fabricar munición y reequipar las unidades terrestres con la última tecnología. Todas estas operaciones requieren materia prima, por lo que los talleres deben estar conectados a almacenes de material."
+
+msgid "UNIT_HANGAR_DESC"
+msgstr "Un hangar se dedica a reparar desperfectos, fabricar munición y dotar a los aviones de la tecnología más reciente. Todas estas operaciones requieren materia prima, por lo que los hangares deben estar conectados a almacenes de material."
+
+msgid "UNIT_DOCK_DESC"
+msgstr "Los puertos reparan desperfectos, fabrican munición y dotan a los buques     de la tecnología más reciente. Todas estas  operaciones requieren materia prima, por lo que los puertos deben estar conectados a almacenes de material."
+
+msgid "UNIT_LANDING_PAD_DESC"
+msgstr "Instalación para el aterrizaje de los aviones. En ella no se pueden realizar las tareas de reparación, reaprovisionamiento o reabastecimiento de combustible.  Para reaprovisionar un avión en una zona de aterrizaje, usa un camión cercano o una unidad de almacenamiento."
+
+msgid "UNIT_SHIPYARD_DESC"
+msgstr "Los astilleros fabrican naves, tales como submarinos, transportes marítimos y cruceros de misiles. Un astillero requiere para funcionar tres unidades de materia prima por turno, y energía de un generador o central eléctrica."
+
+msgid "UNIT_LIGHT_VEHICLE_PLANT_DESC"
+msgstr "Construye vehículos ligeros: ingenieros, camiones, unidades móviles de reparación, exploradores y unidades móviles antiaéreas. Una fábrica de vehículos ligeros  necesita para funcionar tres unidades de materia prima por turno, y energía procedente de un generador eléctrico o una central eléctrica."
+
+msgid "UNIT_HEAVY_VEHICLE_PLANT_DESC"
+msgstr "Elabora constructores, escáners móviles y las unidades pesadas de combate: tanques, cañones de asalto, lanzacohetes y lanzamisiles. Una fábrica pesada necesita para funcionar tres unidades de materia prima por turno, y energía procedente de un generador eléctrico o una central eléctrica."
+
+msgid "UNIT_AIR_UNIT_PLANT_DESC"
+msgstr "Construye cazas, aviones de ataque a tierra y transportes aéreos. Estas plantas necesitan para funcionar tres unidades de materia prima por turno  y energía procedente de un generador eléctrico o una central eléctrica."
+
+msgid "UNIT_HABITAT_DESC"
+msgstr "Los hábitats alojan a los colonos. Cada hábitat da cobijo a los colonos suficientes para manejar tres centros de investigación, centros de entrenamiento, o ecosferas.  Las instalaciones de la colonia deben estar conectadas al hábitat antes de ponerse en funcionamiento."
+
+msgid "UNIT_RESEARCH_CENTER_DESC"
+msgstr "En los centros de investigación se estudian las formas de mejorar las unidades. A diferencia de las mejoras compradas con oro refinado, la investigación lleva tiempo y los avances son pequeños. No obstante, la investigación se aplica a todas las unidades en vez de a una sola, y no requiere una fuente de oro en bruto. Los centros de investigación necesitan para funcionar colonos de un hábitat, además de energía."
+
+msgid "UNIT_ECO_SPHERE_DESC"
+msgstr "Edificios abovedados que contienen un entorno similar al terrestre.   Tu objetivo principal consiste en suministrar a los colonos tantas ecosferas como te sea posible. En cada turno en que funciona la ecosfera, se incrementa la puntuación de la colonia. Si es destruida, perderás todas las contribuciones que la ecosfera haya hecho a tu puntuación. Las ecosferas necesitan colonos de un hábitat y energía para funcionar."
+
+msgid "UNIT_TRAINING_HALL_DESC"
+msgstr "Forman a los infiltrados en la técnica de incapacitar o capturar unidades enemigas, y a la infantería para hacer frente a los infiltrados enemigos.  Sólo la infantería y otros infiltrados pueden detectar a los infiltrados. Los centros de entrenamiento necesitan colonos de un hábitat y energía para funcionar."
+
+msgid "UNIT_GUN_TURRET_DESC"
+msgstr "Las torretas de cañones son fijas y están fuertemente blindadas, además de poseer una buena potencia de fuego y alcance medio. Dado que precisan de poco tiempo de  construcción, son una buena opción cuando se tiene prisa por defender algo.."
+
+msgid "UNIT_ANTI_AIRCRAFT_DESC"
+msgstr "Cañón antiaéreo de alta cadencia de fuego y bajo calibre.  A los antiaéreos se les dan bien los aviones, pero no pueden atacar unidades terrestres."
+
+msgid "UNIT_ARTILLERY_TURRET_DESC"
+msgstr "Arma fija de alta potencia.  La artillería es un término medio entre la económica torreta de cañones y las costosas torretas de misiles de largo alcance."
+
+msgid "UNIT_MISSILE_TURRET_DESC"
+msgstr "Lanzamisiles de largo alcance montado sobre una base fija. Excelentes alcance y potencia de fuego, pero blindaje ligeramente superior al de la versión móvil. Lo mejor es rodearlo de torretas de cañones y antiaéreos."
+
+msgid "UNIT_CONCRETE_BLOCK_DESC"
+msgstr "Masa de hormigón reforzada y blindada para bloquear el movimiento enemigo."
+
+msgid "UNIT_LAND_MINE_DESC"
+msgstr "Dispositivo explosivo pequeño y difícil de detectar. Sólo los rastreadores, los colocadores de minas y los infiltrados pueden descubrirlas. Una vez localizadas, son muy fáciles de destruir."
+
+msgid "UNIT_SEA_MINE_DESC"
+msgstr "Dispositivo explosivo pequeño y difícil de detectar. Sólo los rastreadores, los colocadores de minas y los infiltrados pueden descubrirlas. Una vez localizadas, son muy fáciles de destruir."
+
+msgid "UNIT_CONSTRUCTOR_DESC"
+msgstr "Gran vehículo de construcción para edificar grandes instalaciones, como minas y fábricas. Los constructores consumen dos unidades de materia prima por turno para funcionar."
+
+msgid "UNIT_SCOUT_DESC"
+msgstr "Vehículo de reconocimiento de gran velocidad para la búsqueda de unidades enemigas. Puede cruzar el agua sin que haya un puente, pero es más rápido en tierra.\n\nMuy veloz y de gran alcance en la exploración, pero mucho más débil que la mayoría de las unidades de combate."
+
+msgid "UNIT_TANK_DESC"
+msgstr "Vehículo de combate fuertemente blindado. Es conveniente utilizarlo en la línea del frente para evitar que las unidades enemigas alcancen a las unidades de apoyo de blindaje ligero, tales como cañones de asalto y lanzacohetes."
+
+msgid "UNIT_ASSAULT_GUN_DESC"
+msgstr "Vehículo de blindaje ligero dotado de un cañón de largo alcance que puede disparar proyectiles de alto explosivo. Rápido y eficaz en ataque, pero frágil."
+
+msgid "UNIT_ROCKET_LAUNCHER_DESC"
+msgstr "Vehículo de blindaje ligero que dispara cohetes de medio alcance capaces de dañar a todas las unidades que se encuentren a 2 casillas del objetivo. Muy efectivo contra grupos de unidades enemigas."
+
+msgid "UNIT_MISSILE_CRAWLER_DESC"
+msgstr "Lanzamisiles montado en un chasis ligeramente blindado. Esta plataforma móvil es un poco menos resistente que la versión estática y requiere más material para ser construida. Sin embargo, su capacidad para moverse la hace mucho más flexible."
+
+msgid "UNIT_MOBILE_ANTI_AIRCRAFT_DESC"
+msgstr "Vehículo ligero y veloz provisto de un cañón rápido para derribar aviones enemigos. Los antiaéreos móviles son por lo general unidades defensivas, ya que no son tan rápidos como los aviones y no se pueden mover mientras disparan. Usalos para proteger una zona mientras tus cazas ahuyentan a los aviones de ataque a tierra enemigos."
+
+msgid "UNIT_MINE_LAYER_DESC"
+msgstr "Los colocadores de minas son vehículos de construcción especializados que colocan, detectan y quitan minas. Pueden convertir la materia prima transportada en minas. También pueden quitar esas minas más tarde para convertirlas de nuevo en material. No pueden limpiar los campos de minas enemigos, ya que éstos han de ser neutralizados con fuego de cañón y cohetes."
+
+msgid "UNIT_SURVEYOR_DESC"
+msgstr "Vehículo anfibio ligero con sensores sofisticados para la detección de minerales subterráneos y minas enemigas. A diferencia de la mayoría de las unidades anfibias, los rastreadores son tan rápidos en tierra como en agua."
+
+msgid "UNIT_SCANNER_DESC"
+msgstr "Plataforma de radar móvil. Más lenta y cara que un explorador, pero con mayor alcance de búsqueda. Estos vehículos son excelentes a la hora de localizar objetivos para las unidades que trabajan a larga distancia, como los lanzamisiles móviles."
+
+msgid "UNIT_SUPPLY_TRUCK_DESC"
+msgstr "Camión para el transporte de materia prima. Util para el reabastecimiento de ingenieros y constructores y para el suministro de nueva munición parta las unidades de combate."
+
+msgid "UNIT_GOLD_TRUCK_DESC"
+msgstr "Unidad para el transporte de oro de un lugar a otro."
+
+msgid "UNIT_ENGINEER_DESC"
+msgstr "Pequeño vehículo que se encarga de la construcción de pequeñas edificaciones y armas fijas."
+
+msgid "UNIT_BULLDOZER_DESC"
+msgstr "Vehículo dedicado a la limpieza de escombros y a la demolición de edificaciones. Las excavadoras pueden extraer material de los desechos."
+
+msgid "UNIT_REPAIR_UNIT_DESC"
+msgstr "Vehículo ligero que puede reparar rápidamente unidades terrestres y edificaciones. Las reparaciones requieren material, y cuanto mayor sea el daño, más material se necesita. También se pueden reparar las unidades en hangares y cuarteles."
+
+msgid "UNIT_FUEL_TRUCK_DESC"
+msgstr "Camión dedicado al transporte de combustible."
+
+msgid "UNIT_PERSONNEL_CARRIER_DESC"
+msgstr "Vehículo blindado rápido que se usa para transportar infantería e infiltrados. Los APC pueden moverse bajo el agua, pero más lentamente que en tierra. Solamente las corbetas enemigas pueden detectarlos cuando están bajo el agua."
+
+msgid "UNIT_INFILTRATOR_DESC"
+msgstr "Soldado de élite entrenado en las artes de la furtividad y la guerra electrónica. Los infiltrados pueden neutralizar y capturar unidades enemigas. Normalmente, los infiltrados son invisibles al enemigo hasta que cometen un error al intentar capturar unidades enemigas, o hasta que son localizados por la infantería o los infiltrados enemigos."
+
+msgid "UNIT_INFANTRY_DESC"
+msgstr "Soldados humanos equipados con armas ligeras antitanque. La infantería puede detectar a los comandos enemigos."
+
+msgid "UNIT_ESCORT_DESC"
+msgstr "Barcos de alta velocidad dotados de un buen radar y fuego rápido antiaéreo. Las escoltas son los ojos de la flota, y su protección contra los aviones."
+
+msgid "UNIT_CORVETTE_DESC"
+msgstr "Barcos de alta velocidad provistos de tubos de torpedos y sonar. Las corbetas pueden atacar a cualquier unidad naval, pero su fuerza reside en su capacidad paradetectar y atacar submarinos."
+
+msgid "UNIT_GUNBOAT_DESC"
+msgstr "Buque fuertemente blindado, dotado de un cañón de alto calibre y alcance medio. Excelente para destruir otras naves y bombardear objetivos costeros."
+
+msgid "UNIT_SUBMARINE_DESC"
+msgstr "Escondidos bajo la superficie, los submarinos deben aproximarse furtivamente al enemigo para disparar sus potentes torpedos. Estos buques no llevan sonar activo, ya que podría revelar su posición. Sólo las corbetas pueden detectarlos antes de disparar. Los submarinos son vulnerables a corbetas, otros submarinos y aviones de ataque a tierra."
+
+msgid "UNIT_SEA_TRANSPORT_DESC"
+msgstr "Buque dotado de fuerte blindaje con espacio para seis unidades terrestres. Los transportes marítimos son mucho más lentos que los aéreos, pero también mucho más resistentes a los ataques enemigos."
+
+msgid "UNIT_MISSILE_CRUISER_DESC"
+msgstr "Lanzamisiles montado sobre un buque. Su excelente alcance, su alto poder destructivo y su blindaje medio hacen de ésta una potente unidad."
+
+msgid "UNIT_SEA_MINE_LAYER_DESC"
+msgstr "Versión naval del colocador de minas terrestre. Al igual que éste, puede fabricar minas, detectarlas y volverlas a convertir en materia prima."
+
+msgid "UNIT_CARGO_SHIP_DESC"
+msgstr "Buques para el transporte de materia prima. Utiles para reabastecer a ingenieros y unidades navales con nueva munición."
+
+msgid "UNIT_FIGHTER_DESC"
+msgstr "Avión rápido pero frágil. Puede transportar una carga limitada de misiles aire-aire. Los cazas son la mejor herramienta para alejar a los aviones enemigos de una zona y defender a las fuerzas propias cuando  están en movimiento. Para defender una zona fija es mejor recurrir a los antiaéreos.."
+
+msgid "UNIT_GROUND_ATTACK_PLANE_DESC"
+msgstr "Avión pesado que puede transportar una carga completa de misiles aire-tierra. Los aviones de ataque a tierra son caros, pero las ventajas que ofrecen hacen que merezca la pena su precio. Su gran velocidad les permite alcanzar cualquier lugar problemático rápidamente, y una vez que llegan, sólo los antiaéreos y los cazas les pueden hacer daño."
+
+msgid "UNIT_AIR_TRANSPORT_DESC"
+msgstr "Avión pesado capaz de albergar hasta tres unidades terrestres."
+
+msgid "UNIT_AWAC_DESC"
+msgstr "Sistema de alerta y control aerotransportado. Esencialmente un radar volante, el AWAC es fundamental para localizar a los antiaéreos enemigos antes de que tus aviones lleguen a su punto de mira."
+
+msgid "UNIT_ALIEN_GUNBOAT_DESC"
+msgstr "Buque de guerra de diseño alienígena dotado de un fuerte blindaje y extenso armamento. Al igual que el modelo humano, sobresale en la destrucción de otros barcos y objetivos terrestres costeros. Todas lasunidades alienígenas se reparan solas, y mejoran su capacidad con la experiencia."
+
+msgid "UNIT_ALIEN_TANK_DESC"
+msgstr "Tanques de diseño alienígena fuertemente blindados. Estos tanques se usan principalmente en el frente para ablandar el fuego enemigo. Todas las unidades alienígenas se reparan solas, y mejoran su capacidad con la experiencia."
+
+msgid "UNIT_ALIEN_ASSAULT_GUN_DESC"
+msgstr "Poderosa arma de plasma montada en un chasis rápido, medianamente blindado. No es tan frágil como la versión humana, pero es recomendable evitar el fuego enemigo en la medida de lo posible. Todas las unidades alienígenas se reparan solas, y mejoran su capacidad con la experiencia."
+
+msgid "UNIT_ALIEN_ATTACK_PLANE_DESC"
+msgstr "Cazabombardero alienígena. Está diseñado principalmente para atacar a objetivos terrestres, pero también puede lanzar misiles a otros aviones. Aunque es un arma potente, sigue siendo vulnerable al fuego antiaéreo. Al igual que otras unidades alienígenas se repara por sí solo y mejora su capacidad con la experiencia."
+
+msgid "ACTION_ALLOCATE"
+msgstr "SITUAR"
+
+msgid "ALLOC_TITLE"
+msgstr "Menú Asignación"
+
+msgid "ALLOC_RAW"
+msgstr "Bruto"
+
+msgid "ALLOC_USAGE"
+msgstr "Uso"
+
+msgid "ALLOC_RESERVE"
+msgstr "Reserva"
+
+msgid "ALLOC_FUEL"
+msgstr "combustible"
+
+msgid "ALLOC_GOLD"
+msgstr "oro"
+
+# eigene Übersetzung (nicht im Original)
+msgid "ALLOC_PER_TURN"
+msgstr "%d (%+d / turno)"
+
+msgid "ECO_RAW"
+msgstr "materia prima"
+
+msgid "NEW_GAME_TITLE"
+msgstr "Menú Nuevo juego"
+
+msgid "NEW_GAME_TRAINING"
+msgstr "Misiones entrenmto."
+
+msgid "NEW_GAME_STAND_ALONE"
+msgstr "Misiones sueltas"
+
+msgid "NEW_GAME_CUSTOM"
+msgstr "Juego personalizado"
+
+msgid "NEW_GAME_SCENARIOS"
+msgstr "Escenarios personalizados"
+
+msgid "NEW_GAME_CAMPAIGN"
+msgstr "Campaña"
+
+msgid "NEW_GAME_TIPS"
+msgstr "Consejos"
+
+msgid "NEW_GAME_CANCEL"
+msgstr "Cancelar"
+
+msgid "OPT_TITLE"
+msgstr "Menú Opciones"
+
+msgid "OPT_OPPONENT"
+msgstr "Oponente por ordenador"
+
+msgid "OPT_TIMERS"
+msgstr "Cronómetros de turnos"
+
+msgid "OPT_PLAY_MODE"
+msgstr "Modo de juego"
+
+msgid "OPT_CREDIT"
+msgstr "Crédito de comienzo"
+
+msgid "OPT_RESOURCES"
+msgstr "Niveles de recursos"
+
+msgid "OPT_VICTORY"
+msgstr "Condiciones de victoria"
+
+msgid "OPT_LEVEL_0"
+msgstr "Novato"
+
+msgid "OPT_LEVEL_1"
+msgstr "Aprendiz"
+
+msgid "OPT_LEVEL_2"
+msgstr "Medio"
+
+msgid "OPT_LEVEL_3"
+msgstr "Experto"
+
+msgid "OPT_LEVEL_4"
+msgstr "Maestro"
+
+msgid "OPT_LEVEL_5"
+msgstr "Dios"
+
+msgid "OPT_LEVEL_DESC_0"
+msgstr "Enemigo muy asequible desprovisto de tácticas y estrategias avanzadas, con una penalización en construcción del 25%."
+
+msgid "OPT_LEVEL_DESC_1"
+msgstr "Enemigo sencillo con algunas tácticas avanzadas y sin penalización en construcción."
+
+msgid "OPT_LEVEL_DESC_2"
+msgstr "Enemigo bastante astuto, provisto de estrategias avanzadas y tácticas más agresivas."
+
+msgid "OPT_LEVEL_DESC_3"
+msgstr "El oponente más inteligente de todos, sin ventajas."
+
+msgid "OPT_LEVEL_DESC_4"
+msgstr "El oponente más inteligente, con una pequeña ventaja (25%) en producción."
+
+msgid "OPT_LEVEL_DESC_5"
+msgstr "Enemigo implacable, con una ventaja del 50% en producción."
+
+msgid "OPT_TURN_LIMIT"
+msgstr "Cronometro:"
+
+msgid "OPT_END_TURN"
+msgstr "Fin turno:"
+
+msgid "OPT_NO_LIMIT"
+msgstr "Sin límite"
+
+msgid "OPT_60_SECONDS"
+msgstr "60 segundos"
+
+msgid "OPT_NONE"
+msgstr "Ninguno"
+
+msgid "OPT_15_SECONDS"
+msgstr "15 segundos"
+
+msgid "OPT_TURN_BASED"
+msgstr "Juego por turnos"
+
+msgid "OPT_SIMULTANEOUS"
+msgstr "Movimientos simultáneos"
+
+msgid "OPT_CREDIT_0"
+msgstr "Ninguno"
+
+msgid "OPT_CREDIT_1"
+msgstr "Bajo"
+
+msgid "OPT_CREDIT_2"
+msgstr "Limitado"
+
+msgid "OPT_CREDIT_3"
+msgstr "Normal"
+
+msgid "OPT_CREDIT_4"
+msgstr "Alto"
+
+msgid "OPT_CREDIT_5"
+msgstr "¡Demasiado!"
+
+msgid "OPT_RAW"
+msgstr "Materia prima:"
+
+msgid "OPT_FUEL"
+msgstr "Combustible:"
+
+msgid "OPT_GOLD"
+msgstr "Oro:"
+
+msgid "OPT_ALIEN"
+msgstr "Desechos alienígenas:"
+
+msgid "OPT_POOR"
+msgstr "Pobre"
+
+msgid "OPT_MEDIUM"
+msgstr "Medio"
+
+msgid "OPT_RICH"
+msgstr "Rico"
+
+msgid "OPT_ALIEN_NONE"
+msgstr "Ninguno"
+
+msgid "OPT_RARE"
+msgstr "Raro"
+
+msgid "OPT_COMMON"
+msgstr "Frecuente"
+
+msgid "OPT_DURATION"
+msgstr "Duración:"
+
+msgid "OPT_SCORE"
+msgstr "Puntuación:"
+
+msgid "OPT_SHORT"
+msgstr "Corto"
+
+msgid "OPT_LONG"
+msgstr "Largo"
+
+msgid "OPT_LOW"
+msgstr "Bajo"
+
+msgid "OPT_HIGH"
+msgstr "Alto"
+
+msgid "OPT_TURNS"
+msgstr "Turnos"
+
+msgid "OPT_POINTS"
+msgstr "Puntos"
+
+msgid "TEAM_TITLE"
+msgstr "Menú Juego personalizado"
+
+msgid "TEAM_TEAM"
+msgstr "Equipo"
+
+msgid "TEAM_HUMAN"
+msgstr "Humano"
+
+msgid "TEAM_COMPUTER"
+msgstr "Ordenad."
+
+msgid "TEAM_NONE"
+msgstr "Ninguno"
+
+msgid "TEAM_CLAN"
+msgstr "Clan"
+
+msgid "TEAM_TOO_FEW"
+msgstr "Debe haber por lo menos dos jugadores para dar comienzo a un juego nuevo."
+
+# eigene Übersetzung (nicht im Original)
+msgid "TEAM_NO_HUMAN"
+msgstr "Debe haber un jugador humano para empezar una partida nueva."
+
+msgid "PURCHASE_TITLE"
+msgstr "Menú Compras"
+
+msgid "PURCHASE_DESCRIPTION"
+msgstr "Descripción"
+
+msgid "PURCHASE_COST"
+msgstr "Coste"
+
+msgid "PURCHASE_CREDIT"
+msgstr "Crédito"
+
+msgid "PURCHASE_CARGO"
+msgstr "Carga"
+
+msgid "PURCHASE_PURCHASED"
+msgstr "Comprado"
+
+msgid "PURCHASE_AVAILABLE"
+msgstr "Disponible"
+
+msgid "PURCHASE_DELETE"
+msgstr "Suprimir"
+
+msgid "PURCHASE_BUY"
+msgstr "Comprar"
+
+msgid "PURCHASE_BUY_UNITS"
+msgstr "Comprar unidades"
+
+msgid "PURCHASE_UPGRADES"
+msgstr "Mejoras"
+
+# eigene Übersetzung (nicht im Original)
+msgid "PURCHASE_CARGO_RAW"
+msgstr "(%d Mat.)"
+
+# eigene Übersetzung (nicht im Original)
+msgid "PURCHASE_CARGO_FUEL"
+msgstr "(%d Comb.)"
+
+# eigene Übersetzung (nicht im Original)
+msgid "PURCHASE_CARGO_GOLD"
+msgstr "(%d Oro)"
+
+msgid "PURCHASE_FULL"
+msgstr "\n(Lleno)"
+
+msgid "PURCHASE_EMPTY"
+msgstr "\n(Vacío)"
+
+msgid "PLANET_TITLE"
+msgstr "Menú Elección de planeta"
+
+msgid "PLANET_RANDOM"
+msgstr "Al azar"
+
+msgid "PLANET_NAME_0"
+msgstr "Cangrejo de la nieve"
+
+msgid "PLANET_NAME_1"
+msgstr "Frigia"
+
+msgid "PLANET_NAME_2"
+msgstr "Iceberg"
+
+msgid "PLANET_NAME_3"
+msgstr "La nevera"
+
+msgid "PLANET_NAME_4"
+msgstr "Ultima Thule"
+
+msgid "PLANET_NAME_5"
+msgstr "Hielo Interminable"
+
+msgid "PLANET_NAME_6"
+msgstr "Cruz de hierro"
+
+msgid "PLANET_NAME_7"
+msgstr "Paisaje salpicado"
+
+msgid "PLANET_NAME_8"
+msgstr "Veo, veo"
+
+msgid "PLANET_NAME_9"
+msgstr "Planeta de Valentín"
+
+msgid "PLANET_NAME_10"
+msgstr "Tres anillos"
+
+msgid "PLANET_NAME_11"
+msgstr "Gran frontera"
+
+msgid "PLANET_NAME_12"
+msgstr "Nueva Luzón"
+
+msgid "PLANET_NAME_13"
+msgstr "Mar central"
+
+msgid "PLANET_NAME_14"
+msgstr "Impacto total"
+
+msgid "PLANET_NAME_15"
+msgstr "Santuario"
+
+msgid "PLANET_NAME_16"
+msgstr "Islandia"
+
+msgid "PLANET_NAME_17"
+msgstr "Cabeza de martillo"
+
+msgid "PLANET_NAME_18"
+msgstr "Pecas"
+
+msgid "PLANET_NAME_19"
+msgstr "Hoyo en la arena"
+
+msgid "PLANET_NAME_20"
+msgstr "El gran círculo"
+
+msgid "PLANET_NAME_21"
+msgstr "El gran pasaje"
+
+msgid "PLANET_NAME_22"
+msgstr "Punto de ignición"
+
+msgid "PLANET_NAME_23"
+msgstr "Cuello de botella"
+
+msgid "PLANET_DESC_0"
+msgstr "Este mundo debe su nombre a la forma de su única masa continental. Si los participantes se colocan demasiado cerca entre sí, es poco probable que funcionen las estrategias de producción.\nNúmero de participantes: Es preferible que participen dos o tres jugadores.\nTiempo de juego: Los juegos en esta extensión de tierra suelen ser cortos."
+
+msgid "PLANET_DESC_1"
+msgstr "Aquí se necesita un despliegue completo de las fuerzas de tierra, mar y aire. Una fuerza que empiece en el mismo continente que otra puede abandonar su base e ir a otro continente donde empezar de nuevo.\nNúmero de participantes: Se pueden instalar fácilmente entre dos y cuatro jugadores .\nTiempo de juego: En esta zona las partidas suelen durar mucho."
+
+msgid "PLANET_DESC_2"
+msgstr "La distancia entre estos icebergs que salen del mar congelado es suficiente para que los participantes tengan tiempo de poner a punto unas fuerzas aéreas y navales que faciliten sus objetivos.\nNúmero de participantes: Se pueden instalar fácilmente entre dos y cuatro jugadores.\nTiempo de juego: En esta zona las partidas suelen durar mucho."
+
+msgid "PLANET_DESC_3"
+msgstr "Este continente rodeado de islas es tan pequeño que es probable que dos participantes que empiecen aquí hagancontacto inmediato con el enemigo. Empieza en una de las islas periféricas para tener tiempo de desarrollar tus fuerzas.\nNúmero de participantes: Es preferible que participen dos o tres jugadores.\nTiempo de juego: En esta zona las partidas suelen durar poco."
+
+msgid "PLANET_DESC_4"
+msgstr "Los participantes que aterricen en los continentes más pequeños tendrán bastante tiempo para poner en marcha la producción antes de encontrarse con un oponente. Si dos coinciden en el mismo continente habrá un combate instantáneo.\nNúmero de participantes: Se pueden instalar entre dos y cuatro jugadores."
+
+msgid "PLANET_DESC_5"
+msgstr "A causa de la naturaleza de este continente se impone la construcción de plataformas de agua, necesarias para la colonización. La probabilidad de un ataque preventivo por parte de un oponente es alta, pero no tanto como en otros continentes aislados.\nNúmero de participantes: Es preferible que participen dos o tres jugadores."
+
+msgid "PLANET_DESC_6"
+msgstr "Si se comienza desde una de las islas exteriores se tiene casi asegurado el tiempo necesario para contar con refuerzos antes de entrar en contacto con el enemigo.\nNúmero de participantes: Se pueden instalar fácilmente entre dos y cuatro jugadores.\nTiempo de juego: Largo."
+
+msgid "PLANET_DESC_7"
+msgstr "Este archipiélago de islas vecinas podría ser el escenario de  una campaña terrestre basada en puentes, aunque podrían ser útiles los efectivos aéreos y navales.\nNúmero de participantes: Se pueden instalar fácilmente entre dos y cuatro jugadores.\nTiempo de juego: Tiende a ser largo."
+
+msgid "PLANET_DESC_8"
+msgstr "Sólo unas pocas islas emergen del mar fangoso omnipresente en este mundo. Las islas están suficientemente dispersas como para que se hagan necesarios elementos navales y aéreos para la victoria.\nNúmero de participantes: Se pueden instalar fácilmente entre dos y cuatro jugadores.\nTiempo de juego: Ésta tiende a ser una campaña larga."
+
+msgid "PLANET_DESC_9"
+msgstr "Debe su nombre al gran lago en forma de corazón existente en el centro de su continente. Este mundo se puede conquistar solamente con elementos aéreos y terrestres, pero se impone el uso de fuerzas navales en el lago central.\nNúmero de participantes: Se pueden instalar fácilmente entre dos y cuatro jugadores.\nTiempo de juego: Ésta tiende a ser una campaña larga."
+
+msgid "PLANET_DESC_10"
+msgstr "El nombre de este mundo se debe a los tres lagos repartidos en la masa continental. Una estrategia basada principalmente en la producción podría encontrarse con un ataque preventivo de otro jugador.\nNúmero de participantes: Es preferible que participen dos o tres jugadores.\nTiempo de juego: Probablemente corto."
+
+msgid "PLANET_DESC_11"
+msgstr "Este mundo posee mucho espacio, y la prácticatotalidad de las masas continentales puede albergar grandes ejércitos. Dependiendo de los emplazamientos iniciales, las islas podrían permanecer inactivas. Si todo acaba poblado, cuenta con intensas batallas navales.\nNúmero de participantes: Se pueden instalar entre dos y cuatro jugadores."
+
+msgid "PLANET_DESC_12"
+msgstr "Este denso archipiélago existe en medio del mar planetario. Este entorno es propicio para los cuantiosos recursos aéreos y navales, aunque podría tener éxito una campaña enteramente aérea y terrestre.\nNúmero de participantes: Es preferible que participen dos o tres jugadores.\nTiempo de juego: Muy variable, dependiendo de los puntos de aterrizaje."
+
+msgid "PLANET_DESC_13"
+msgstr "Las partes útiles de este mundo están divididas por un mar central. Es esencial el control de este mar mediante efectivos navales. a no ser que todos los participantes aterricen en el mismo continente.\nNúmero de participantes: Se pueden instalar fácilmente entre dos y cuatro jugadores.\nTiempo de juego: Largo."
+
+msgid "PLANET_DESC_14"
+msgstr "Este mundo carece prácticamente de recursos, a excepción de la zona que bordea el cráter de un impacto de asteroide. Se puede obtener la victoria usando solamente fuerzas aéreas y terrestres. Sin embargo, el control del mar interior podría ser importante.\nNúmero de participantes: Se pueden instalar entre dos y cuatro jugadores."
+
+msgid "PLANET_DESC_15"
+msgstr "Este archipiélago con una banda de terreno es adecuado para una fuerza combinada y equilibrada, apoyada por recursos extensos. Por supuesto, es legítimo refugiarse en la banda de tierra para escapar a la incesante acción naval .\nNúmero de participantes: Es preferible que participen dos o tres jugadores."
+
+msgid "PLANET_DESC_16"
+msgstr "Archipiélago que propicia la concentración de fuerzas navales. Se hace muy necesaria la ingeniería para crear áreas de explotación de los recursos planetarios.\nNúmero de participantes: Se pueden instalar fácilmente entre dos y cuatro jugadores.\nTiempo de juego: Largo."
+
+msgid "PLANET_DESC_17"
+msgstr "La gran zona de tierra de este planeta favorece el uso abundante de fuerzas terrestres. Los efectivos navales desempeñan un papel secundario, aunque pueden resultar necesarios dependiendo de la colocación inicial.\nNúmero de participantes: Se pueden instalar fácilmente entre dos y cuatro jugadores.\nTiempo de juego: Probablemente largo."
+
+msgid "PLANET_DESC_18"
+msgstr "Este planeta debe su nombre a la apariencia que presenta desde el espacio. Las montañas, al sobresalir del desierto, hacen que el terreno tenga un aspecto pecoso. Es posible que resulte necesario el uso exhaustivo de efectivos navales o que no haga falta.\nNúmero de participantes: Se pueden instalar entre dos y cuatro jugadores."
+
+msgid "PLANET_DESC_19"
+msgstr "En este planeta surgen unas pocas masas de arena del océano. Su situación exige un uso exhaustivo de plataformas de agua y efectivos navales. No es probable que dos participantes coincidan en un mismo continente.\nNúmero de participantes: Es preferible que participen dos o tres jugadores.\nTiempo de juego: Largo."
+
+msgid "PLANET_DESC_20"
+msgstr "Como todos los planetas en los que la tierra está conectada, éste puede ser bastante arriesgado para planear una producción masiva. Sin embargo, su tamaño permite cierta protección contra un ataque preventivo de otro participante.\nNúmero de participantes: Se pueden instalar entre dos y cuatro jugadores."
+
+msgid "PLANET_DESC_21"
+msgstr "El estrecho que separa los dos continentes principales implica una batalla naval. Aquéllos que planeen unaestrategia de producción deberían aterrizar en la isla, al noreste..\nNúmero de participantes: Se pueden instalar fácilmente entre dos y cuatro jugadores.\nTiempo de juego: Esta partida suele ser larga."
+
+msgid "PLANET_DESC_22"
+msgstr "La isla central de este planeta es un campo de batalla natural para todos los participantes, tanto si empiezandesde ella como si no. Parte de una de las esquinas para tener tiempo de crear una fuerza estratégica.\nNúmero de participantes: Se pueden instalar fácilmente entre dos y cuatro jugadores.\nTiempo de juego: Aquí las partidas suelen ser largas."
+
+msgid "PLANET_DESC_23"
+msgstr "Este mundo debe su nombre al cuello de botella terrestre controlable por fuerzas navales y al cuello de botella marítimo controlable por fuerzas terrestres. Ambos están en el centro del mapa. Se recomienda un uso exhaustivo de todos los efectivos.\nNúmero de participantes: Se pueden instalar entre dos y cuatro jugadores."
+
+msgid "ACTION_PLACE_MINE"
+msgstr "COLOCAR"
+
+msgid "ACTION_REMOVE_MINE"
+msgstr "QUITAR"
+
+msgid "MSG_MINELAYER_EMPTY"
+msgstr "Colocador de minas vacío, rellénalo con materiales de un camión de suministro o estación minera."
+
+msgid "MSG_MINELAYER_FULL"
+msgstr "Colocador de minas lleno, imposible recoger más minas."
+
+msgid "MSG_SABOTAGE_UNABLE_CAPTURE"
+msgstr "Imposible capturar unidad enemiga."
+
+msgid "MSG_SABOTAGE_UNABLE_DISABLE"
+msgstr "Imposible neutralizar unidad enemiga."
+
+msgid "ACTION_DISABLE"
+msgstr "ANULAR"
+
+msgid "ACTION_STEAL"
+msgstr "ROBAR"
+
+msgid "MSG_SABOTAGE_CAPTURED"
+msgstr "Unidad enemiga capturada."
+
+msgid "MSG_SABOTAGE_DISABLED_1"
+msgstr "Unidad enemiga desactivada durante 1 turno."
+
+# eigene Übersetzung (nicht im Original)
+msgid "MSG_SABOTAGE_DISABLED_N"
+msgstr "Unidad enemiga inutilizada durante %d turnos."
+
+msgid "MSG_SABOTAGE_NO_CAPTURE"
+msgstr "Imposible capturar unidad enemiga."
+
+msgid "MSG_SABOTAGE_NO_DISABLE"
+msgstr "Imposible neutralizar unidad enemiga."
+
+msgid "MSG_UNIT_CAPTURED"
+msgstr "¡%s ha/n sido capturado/s!"
+
+msgid "MSG_UNIT_DISABLED"
+msgstr "¡%s ha/n sido neutralizado/s!"
+
+msgid "MSG_UNIT_CAPTURE_TRY"
+msgstr "¡Intento de captura de %s!"
+
+msgid "MSG_UNIT_DISABLE_TRY"
+msgstr "¡Intento de neutralización de %s!"
+
+msgid "STATUS_DISABLED"
+msgstr "Neutralizado"
+
+# eigene Übersetzung (nicht im Original)
+msgid "CLAN_1"
+msgstr "Los Elegidos"
+
+# eigene Übersetzung (nicht im Original)
+msgid "CLAN_1_DESC"
+msgstr "Mejores unidades aéreas:"
+
+# eigene Übersetzung (nicht im Original)
+msgid "CLAN_2"
+msgstr "Senda Carmesí"
+
+# eigene Übersetzung (nicht im Original)
+msgid "CLAN_2_DESC"
+msgstr "Mejores unidades navales:"
+
+# eigene Übersetzung (nicht im Original)
+msgid "CLAN_3"
+msgstr "Von Griffin"
+
+# eigene Übersetzung (nicht im Original)
+msgid "CLAN_3_DESC"
+msgstr "Espionaje mejorado:"
+
+# eigene Übersetzung (nicht im Original)
+msgid "CLAN_4"
+msgstr "Mano de Ayer"
+
+# eigene Übersetzung (nicht im Original)
+msgid "CLAN_4_DESC"
+msgstr "Mejores unidades de misiles:"
+
+# eigene Übersetzung (nicht im Original)
+msgid "CLAN_5"
+msgstr "Musashi"
+
+# eigene Übersetzung (nicht im Original)
+msgid "CLAN_5_DESC"
+msgstr "Mejores vehículos blindados:"
+
+# eigene Übersetzung (nicht im Original)
+msgid "CLAN_6"
+msgstr "Ochos Sagrados"
+
+# eigene Übersetzung (nicht im Original)
+msgid "CLAN_6_DESC"
+msgstr "Mejores unidades rápidas:"
+
+# eigene Übersetzung (nicht im Original)
+msgid "CLAN_7"
+msgstr "7 Caballeros"
+
+# eigene Übersetzung (nicht im Original)
+msgid "CLAN_7_DESC"
+msgstr "Mejor defensa:"
+
+# eigene Übersetzung (nicht im Original)
+msgid "CLAN_8"
+msgstr "Axis Inc."
+
+# eigene Übersetzung (nicht im Original)
+msgid "CLAN_8_DESC"
+msgstr "Constructores e ingenieros extra (según el presupuesto):"
+
+msgid "CLAN_TITLE"
+msgstr "Menú Elección de clan"
+
+msgid "CLAN_RANDOM"
+msgstr "Al azar"
+
+msgid "CLAN_STAT_TURNS"
+msgstr "Turnos"
+
+msgid "CLAN_STAT_HITS"
+msgstr "Impactos"
+
+msgid "CLAN_STAT_ARMOR"
+msgstr "blindaje"
+
+msgid "CLAN_STAT_ATTACK"
+msgstr "ataque"
+
+msgid "CLAN_STAT_SPEED"
+msgstr "rapidez"
+
+msgid "CLAN_STAT_RANGE"
+msgstr "alcance"
+
+msgid "CLAN_STAT_SCAN"
+msgstr "escaneo"
+
+msgid "CLAN_STAT_AGENT"
+msgstr "neutralización"
+
+msgid "ACTION_SELF_DESTRUCT"
+msgstr "QUITAR"
+
+msgid "SELF_DESTRUCT_ARM"
+msgstr "Arma"
+
+msgid "SETTINGS_TAB_CONTROLS"
+msgstr "Controles"
+
+msgid "SETTINGS_TAB_HELPERS"
+msgstr "Ayudas"
+
+msgid "SETTINGS_TAB_SOUND"
+msgstr "Sonido"
+
+msgid "SETTINGS_TAB_DISPLAY"
+msgstr "Pantalla"
+
+msgid "SETTINGS_PRESET"
+msgstr "Ajuste:"
+
+msgid "PRESET_ORIGINAL"
+msgstr "M.A.X. original"
+
+msgid "PRESET_MODERN"
+msgstr "Moderno"
+
+msgid "PRESET_CHANGED"
+msgstr "(cambiado)"
+
+msgid "PRESET_SAVE"
+msgstr "Guardar"
+
+msgid "PRESET_DELETE"
+msgstr "Borrar"
+
+msgid "PRESET_SURE"
+msgstr "¿Seguro?"
+
+msgid "PRESET_NAME"
+msgstr "Nombre:"
+
+msgid "SETTINGS_MOUSE"
+msgstr "Ratón"
+
+msgid "CONTROLS_STRATEGY"
+msgstr "Estrategia (der. mueve)"
+
+msgid "SETTINGS_GROUP_LIMIT"
+msgstr "Marco de selección: máx. 10 unidades (original)"
+
+msgid "SETTINGS_PATHS_AT_END"
+msgstr "Continuar rutas solo al terminar el turno"
+
+msgid "SETTINGS_SEEN_BUILDINGS"
+msgstr "Seguir mostrando edificios enemigos ya vistos"
+
+msgid "SETTINGS_TAB_KEYS"
+msgstr "Teclas"
+
+msgid "BIND_HELP"
+msgstr "Pulsa una fila y luego una tecla o botón. Esc cancela, Supr borra."
+
+msgid "BIND_RESET"
+msgstr "Estándar"
+
+msgid "BIND_PRESS"
+msgstr "Pulsa una tecla …"
+
+msgid "BIND_EMPTY"
+msgstr "–"
+
+msgid "BIND_SWAPPED"
+msgstr "Cambiado con: %s"
+
+msgid "BIND_REFUSED"
+msgstr "No es posible: «%s» quedaría sin tecla válida."
+
+msgid "BIND_MOUSE_ONLY"
+msgstr "Esta acción necesita un botón del ratón."
+
+msgid "BIND_NEEDED"
+msgstr "Esta acción necesita una tecla."
+
+msgid "BIND_MOUSE_LEFT"
+msgstr "Ratón izq."
+
+msgid "BIND_MOUSE_RIGHT"
+msgstr "Ratón der."
+
+msgid "BIND_MOUSE_MIDDLE"
+msgstr "Ratón central"
+
+msgid "BIND_WHEEL_UP"
+msgstr "Rueda arriba"
+
+msgid "BIND_WHEEL_DOWN"
+msgstr "Rueda abajo"
+
+msgid "BIND_MOUSE_X1"
+msgstr "Ratón pulgar 1"
+
+msgid "BIND_MOUSE_X2"
+msgstr "Ratón pulgar 2"
+
+msgid "BIND_COMMAND"
+msgstr "Orden (mover, atacar)"
+
+msgid "BIND_SELECT"
+msgstr "Selección, marco"
+
+msgid "BIND_MENU"
+msgstr "Menú de unidad"
+
+msgid "BIND_CAMERA_DRAG"
+msgstr "Arrastrar mapa"
+
+msgid "BIND_CAMERA_LEFT"
+msgstr "Mapa a la izq."
+
+msgid "BIND_CAMERA_RIGHT"
+msgstr "Mapa a la der."
+
+msgid "BIND_CAMERA_UP"
+msgstr "Mapa arriba"
+
+msgid "BIND_CAMERA_DOWN"
+msgstr "Mapa abajo"
+
+msgid "BIND_ZOOM_IN"
+msgstr "Acercar"
+
+msgid "BIND_ZOOM_OUT"
+msgstr "Alejar"
+
+msgid "BIND_MINIMAP"
+msgstr "Minimapa"
+
+msgid "BIND_GRID"
+msgstr "Rejilla"
+
+msgid "BIND_RESOURCES"
+msgstr "Recursos"
+
+msgid "BIND_CONSOLE"
+msgstr "Consola"
+
+msgid "BIND_JUMP"
+msgstr "Ir al mensaje"
+
+msgid "BIND_SCREENSHOT"
+msgstr "Captura"
+
+msgid "BIND_GROUP"
+msgstr "Grupo %d (Ctrl guarda)"
+
+msgid "ACTION_ENTER"
+msgstr "ENTRAR"
+
+msgid "BIND_END_TURN"
+msgstr "Fin de turno"
+
+msgid "BIND_CENTER_UNIT"
+msgstr "Centrar en la unidad"
+
+msgid "BIND_ENTER"
+msgstr "Entrar"
+
+msgid "BIND_CAMERA_POS"
+msgstr "Cámara %d (Alt guarda)"
+
+msgid "MSG_CAMERA_SAVED"
+msgstr "Posición de cámara %d guardada."
+
+msgid "EXIT_NEVER_SAVED"
+msgstr "Esta partida aún no se ha guardado."
+
+msgid "EXIT_SAVED_ONE_MINUTE"
+msgstr "Guardado por última vez hace 1 minuto."
+
+msgid "EXIT_SAVED_MINUTES"
+msgstr "Guardado por última vez hace %d minutos."
+
+msgid "EXIT_SAVED_HOURS"
+msgstr "Guardado por última vez hace %d:%02d horas."
+
+msgid "CREDITS_0A6F"
+msgstr "Dirección del proyecto"
+
+msgid "CREDITS_A980"
+msgstr "Productores"
+
+msgid "CREDITS_095F"
+msgstr "Diseño del juego"
+
+msgid "CREDITS_F482"
+msgstr "Programador principal"
+
+msgid "CREDITS_80F9"
+msgstr "Inteligencia artificial"
+
+msgid "CREDITS_8BC0"
+msgstr "Diseño y programación"
+
+msgid "CREDITS_C663"
+msgstr "Programación de red y módem"
+
+msgid "CREDITS_BEFB"
+msgstr "Programación de la instalación en DOS y Windows"
+
+msgid "CREDITS_662E"
+msgstr "Artistas 2D"
+
+msgid "CREDITS_41CD"
+msgstr "Artistas 3D"
+
+msgid "CREDITS_7891"
+msgstr "Concepto visual y storyboards"
+
+msgid "CREDITS_C82A"
+msgstr "Concepción de los mundos originales"
+
+msgid "CREDITS_68E0"
+msgstr "Creación de mundos"
+
+msgid "CREDITS_2519"
+msgstr "Diseño de mapas"
+
+msgid "CREDITS_8850"
+msgstr "Diseño de escenarios"
+
+msgid "CREDITS_9AD1"
+msgstr "Director de sonido"
+
+msgid "CREDITS_0FD1"
+msgstr "Guionista principal"
+
+msgid "CREDITS_FE3D"
+msgstr "Guionistas"
+
+msgid "CREDITS_936A"
+msgstr "Editor"
+
+msgid "CREDITS_1331"
+msgstr "Diseño de la cubierta"
+
+msgid "CREDITS_E06F"
+msgstr "Director de control de calidad"
+
+msgid "CREDITS_919B"
+msgstr "Director auxiliar de control de calidad"
+
+msgid "CREDITS_C35A"
+msgstr "Comprobador principal"
+
+msgid "CREDITS_0674"
+msgstr "Comprobadores"
+
+msgid "CREDITS_498A"
+msgstr "Gerente de Producto Internacional"
+
+msgid "CREDITS_6FBD"
+msgstr "Traducción"
+
+msgid "CREDITS_364B"
+msgstr "Traducción adicional"
+
+msgid "CREDITS_A8A5"
+msgstr "Técnicos de I.S."
+
+msgid "CREDITS_0853"
+msgstr "Director de compatibilidad"
+
+msgid "CREDITS_09FB"
+msgstr "Técnicos de compatibilidad"
+
+msgid "CREDITS_51C9"
+msgstr "Compresión de vídeo y tecnología playback"
+
+msgid "CREDITS_9DC7"
+msgstr "Compresión de vídeo"
+
+msgid "CREDITS_F6A7"
+msgstr "Director de márketing"
+
+msgid "CREDITS_ABC4"
+msgstr "Director asociado  de márketing"
+
+msgid "CREDITS_0AE1"
+msgstr "Director PR"
+
+msgid "CREDITS_8EAD"
+msgstr "Voces"
+
+msgid "CREDITS_FAB6"
+msgstr "Director VO"
+
+msgid "CREDITS_1795"
+msgstr "Supervisión VO"
+
+msgid "CREDITS_B291"
+msgstr "Mastering VO"
+
+msgid "CREDITS_31F7"
+msgstr "Edición VO"
+
+msgid "CREDITS_B23A"
+msgstr "Música durante el juego"
+
+msgid "CREDITS_F0F9"
+msgstr "Música adicional durante el juego"
+
+msgid "CREDITS_D040"
+msgstr "Mastering musical"
+
+msgid "CREDITS_9964"
+msgstr "Efectos de sonido del juego"
+
+msgid "CREDITS_177B"
+msgstr "Mastering de efectos de sonido"
+
+msgid "CREDITS_67E6"
+msgstr "Secuencia de introducción"
+
+msgid "CREDITS_C5AF"
+msgstr "Música de secuencias"
+
+msgid "CREDITS_9376"
+msgstr "Diseño de sonido de secuencias"
+
+msgid "CREDITS_387D"
+msgstr "Mezcladores de secuencias"
+
+msgid "CREDITS_99E0"
+msgstr "Supervisión de sonido de secuencias"
+
+msgid "CREDITS_12F1"
+msgstr "Voces ambientales de secuencias"
+
+msgid "CREDITS_85C8"
+msgstr "Proceso de voces de secuencias"
+
+msgid "CREDITS_F813"
+msgstr "Mezclado en Dolby Surround en"
+
+msgid "CREDITS_11AE"
+msgstr "EFX Systems, Burbank"
+
+msgid "CREDITS_06D1"
+msgstr "Dolby y la doble D son marcas registradas de"
+
+msgid "CREDITS_B2A8"
+msgstr "Dolby Laboratories Licensing Corporation."
+
+msgid "CREDITS_7A22"
+msgstr "Gracias a Tim Cain y Chris Jones por GNW,"
+
+msgid "CREDITS_EFB3"
+msgstr "a Jay Patel y Paul Edelstein"
+
+msgid "CREDITS_FDA7"
+msgstr "por la asistencia técnica,"
+
+msgid "CREDITS_AB0A"
+msgstr "a Sanjay Bala-Krishnan por todo su apoyo,"
+
+msgid "CREDITS_163C"
+msgstr "a James Thomas por los elementos de la trama"
+
+msgid "CREDITS_REMAX"
+msgstr "re-m.a.x – reinterpretación 2026"
+
+msgid "CREDITS_REMAX_BY"
+msgstr "Realización"
+
+msgid "CREDITS_REMAX_THANKS"
+msgstr "Nada de esto habría sido posible sin:"
+
+msgid "CREDITS_REMAX_THANKS_FOR"
+msgstr "por el port de M.A.X. y su investigación"
+
+# eigene Übersetzung (nicht im Original)
+msgid "CREDITS_LICENSES"
+msgstr "Licencias"
+
+# eigene Übersetzung (nicht im Original)
+msgid "CREDITS_LICENSE_TEXTS"
+msgstr "Textos de las licencias"
+
+# eigene Übersetzung (nicht im Original)
+msgid "CREDITS_FAN_PROJECT"
+msgstr "Proyecto de fans, sin relación con Interplay"
+
+msgid "SETTINGS_INTRO"
+msgstr "Intro al iniciar"
+
+msgid "ACTION_ATTACK"
+msgstr "ATACAR"
+
+msgid "UNIT_LAUNCH_PAD"
+msgstr "Plataforma de lanzamiento"
+
+msgid "UNIT_LAUNCH_PAD_DESC"
+msgstr "Plataforma para cohetes satélite. Un cohete tarda siempre 10 turnos en construirse y consume por turno 4 de material, 6 de combustible y 2 de oro del complejo. El cohete terminado permanece en la plataforma hasta que lo lance. Cada equipo solo puede tener una plataforma. Una plataforma necesita energía."
+
+msgid "UNIT_SATELLITE_ROCKET"
+msgstr "Cohete satélite"
+
+msgid "UNIT_SATELLITE_ROCKET_DESC"
+msgstr "Pone en órbita un satélite de reconocimiento. Mientras tenga combustible – tantos turnos como tarda en construirse un nuevo cohete –, todo el mapa es visible. Las unidades sigilosas siguen ocultas. Construya enseguida el siguiente cohete para tener siempre un satélite. Cuesta 8 de materia prima, 12 de combustible y 5 de oro por turno, de la red."
+
+msgid "OPT_ROCKETS"
+msgstr "Plataforma de lanzamiento:"
+
+msgid "OPT_ON"
+msgstr "Sí"
+
+msgid "OPT_OFF"
+msgstr "No"
+
+msgid "ACTION_LAUNCH"
+msgstr "LANZAR"
+
+msgid "MSG_SATELLITE_LAUNCHED"
+msgstr "Satélite en órbita: todo el mapa es visible durante %d turnos."
+
+msgid "MSG_ENEMY_SATELLITE"
+msgstr "¡Un enemigo ha lanzado un satélite!"
+
+msgid "MSG_SATELLITE_LOW"
+msgstr "Combustible del satélite casi agotado: queda un turno."
+
+msgid "MSG_SATELLITE_ENDED"
+msgstr "El satélite se ha desintegrado: la visión vuelve a ser limitada."
+
+msgid "HUD_PAUSED"
+msgstr "PAUSA"
+
+msgid "ROW_SATELLITE"
+msgstr "SATÉLITE"
+
+# Startdialog: Original-Dateien einrichten
+
+# eigene Übersetzung (nicht im Original)
+msgid "SETUP_TITLE"
+msgstr "Configurar los archivos originales"
+
+# eigene Übersetzung (nicht im Original)
+msgid "SETUP_INTRO"
+msgstr "re-m.a.x necesita los gráficos, sonidos y mapas de tu M.A.X. (Steam, GOG o CD). Se leen una sola vez de la instalación y se preparan para este juego; después el juego se reinicia."
+
+# eigene Übersetzung (nicht im Original)
+msgid "SETUP_FOUND"
+msgstr "Elige la instalación y haz clic en «Configurar»."
+
+# eigene Übersetzung (nicht im Original)
+msgid "SETUP_NONE_FOUND"
+msgstr "No se encontró ninguna instalación. Elige la carpeta de M.A.X. o el CD."
+
+# eigene Übersetzung (nicht im Original)
+msgid "SETUP_NOT_INSTALL"
+msgstr "%s no contiene una instalación de M.A.X. (falta MAX.RES)."
+
+# eigene Übersetzung (nicht im Original)
+msgid "SETUP_CHOOSE"
+msgstr "Elegir carpeta …"
+
+# eigene Übersetzung (nicht im Original)
+msgid "SETUP_BUILD"
+msgstr "Configurar"
+
+# eigene Übersetzung (nicht im Original)
+msgid "SETUP_QUIT"
+msgstr "Salir"
+
+# eigene Übersetzung (nicht im Original)
+msgid "SETUP_BUILDING"
+msgstr "Preparando archivos …"
+
+# eigene Übersetzung (nicht im Original)
+msgid "SETUP_WRITING"
+msgstr "Guardando paquete …"
+
+# eigene Übersetzung (nicht im Original)
+msgid "SETUP_DONE"
+msgstr "Listo. El juego se reinicia."
+
+# eigene Übersetzung (nicht im Original)
+msgid "SETUP_ERROR"
+msgstr "Error: %s"
+
+# eigene Übersetzung (nicht im Original)
+msgid "SETUP_SOURCE_OWN"
+msgstr "Carpeta junto al juego"
+
+# eigene Übersetzung (nicht im Original)
+msgid "SETUP_SOURCE_STEAM"
+msgstr "Steam"
+
+# eigene Übersetzung (nicht im Original)
+msgid "SETUP_SOURCE_GOG"
+msgstr "GOG"
+
+# eigene Übersetzung (nicht im Original)
+msgid "SETUP_SOURCE_DISC"
+msgstr "Disco (CD)"
+
+# eigene Übersetzung (nicht im Original)
+msgid "SETUP_SOURCE_CHOSEN"
+msgstr "Carpeta elegida"

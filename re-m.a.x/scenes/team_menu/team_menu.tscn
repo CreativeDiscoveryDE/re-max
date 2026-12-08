@@ -1,0 +1,476 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scenes/team_menu/team_menu.gd" id="1_script"]
+[ext_resource type="FontVariation" uid="uid://bunb23e00w1o7" path="res://assets/fonts/rokkitt_bold.tres" id="2_rokkitt"]
+[ext_resource type="FontFile" path="res://assets/fonts/RobotoSlab-VariableFont_wght.ttf" id="3_roboto"]
+[ext_resource type="Texture2D" path="res://scenes/team_menu/img/CHOSPLYR.png" id="t_FRAME"]
+[ext_resource type="Texture2D" path="res://scenes/team_menu/img/CLN0LOGO.png" id="t_LOGO"]
+[ext_resource type="Texture2D" path="res://scenes/options_menu/img/MNUBTN4U.png" id="t_B4U"]
+[ext_resource type="Texture2D" path="res://scenes/options_menu/img/MNUBTN4D.png" id="t_B4D"]
+[ext_resource type="Texture2D" path="res://scenes/options_menu/img/MNUBTN5U.png" id="t_B5U"]
+[ext_resource type="Texture2D" path="res://scenes/options_menu/img/MNUBTN5D.png" id="t_B5D"]
+[ext_resource type="Texture2D" path="res://scenes/options_menu/img/MNUBTN6U.png" id="t_B6U"]
+[ext_resource type="Texture2D" path="res://scenes/options_menu/img/MNUBTN6D.png" id="t_B6D"]
+[ext_resource type="Texture2D" path="res://scenes/team_menu/img/CH_HUM_U.png" id="t_HUM_U"]
+[ext_resource type="Texture2D" path="res://scenes/team_menu/img/CH_HUM_D.png" id="t_HUM_D"]
+[ext_resource type="Texture2D" path="res://scenes/team_menu/img/CH_CMP_U.png" id="t_CMP_U"]
+[ext_resource type="Texture2D" path="res://scenes/team_menu/img/CH_CMP_D.png" id="t_CMP_D"]
+[ext_resource type="Texture2D" path="res://scenes/team_menu/img/CH_NON_U.png" id="t_NON_U"]
+[ext_resource type="Texture2D" path="res://scenes/team_menu/img/CH_NON_D.png" id="t_NON_D"]
+[ext_resource type="Texture2D" path="res://scenes/team_menu/img/CH_TM1_U.png" id="t_TM1_U"]
+[ext_resource type="Texture2D" path="res://scenes/team_menu/img/CH_TM1_D.png" id="t_TM1_D"]
+[ext_resource type="Texture2D" path="res://scenes/team_menu/img/CH_TM2_U.png" id="t_TM2_U"]
+[ext_resource type="Texture2D" path="res://scenes/team_menu/img/CH_TM2_D.png" id="t_TM2_D"]
+[ext_resource type="Texture2D" path="res://scenes/team_menu/img/CH_TM3_U.png" id="t_TM3_U"]
+[ext_resource type="Texture2D" path="res://scenes/team_menu/img/CH_TM3_D.png" id="t_TM3_D"]
+[ext_resource type="Texture2D" path="res://scenes/team_menu/img/CH_TM4_U.png" id="t_TM4_U"]
+[ext_resource type="Texture2D" path="res://scenes/team_menu/img/CH_TM4_D.png" id="t_TM4_D"]
+
+[sub_resource type="LabelSettings" id="LS_title"]
+font = ExtResource("2_rokkitt")
+font_size = 44
+font_color = Color(0.3, 0.95, 0.3, 1)
+
+[sub_resource type="LabelSettings" id="LS_button"]
+font = ExtResource("2_rokkitt")
+font_size = 40
+font_color = Color(0.9019608, 0.79607844, 0.6117647, 1)
+outline_size = 4
+outline_color = Color(0, 0, 0, 1)
+
+[sub_resource type="LabelSettings" id="LS_message"]
+font = ExtResource("3_roboto")
+font_size = 44
+font_color = Color(1, 0.95, 0.25, 1)
+outline_size = 6
+outline_color = Color(0, 0, 0, 1)
+
+[sub_resource type="StyleBoxFlat" id="SB_message"]
+content_margin_left = 40.0
+content_margin_top = 30.0
+content_margin_right = 40.0
+content_margin_bottom = 30.0
+bg_color = Color(0.08, 0.07, 0.05, 0.92)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0.6, 0.5, 0.35, 1)
+
+[sub_resource type="ButtonGroup" id="BG_team0"]
+
+[sub_resource type="ButtonGroup" id="BG_team1"]
+
+[sub_resource type="ButtonGroup" id="BG_team2"]
+
+[sub_resource type="ButtonGroup" id="BG_team3"]
+
+[node name="TeamMenu" type="Control"]
+process_mode = 3
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_script")
+
+[node name="Dim" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.6)
+
+[node name="Frame" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -1440.0
+offset_top = -1080.0
+offset_right = 1440.0
+offset_bottom = 1080.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("t_FRAME")
+
+[node name="Title" type="Label" parent="Frame"]
+layout_mode = 0
+offset_left = 1035.0
+offset_top = 27.0
+offset_right = 1845.0
+offset_bottom = 117.0
+text = "TEAM_TITLE"
+label_settings = SubResource("LS_title")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TeamHeader" type="Label" parent="Frame"]
+layout_mode = 0
+offset_left = 274.5
+offset_top = 139.5
+offset_right = 634.5
+offset_bottom = 229.5
+text = "TEAM_TEAM"
+label_settings = SubResource("LS_title")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="HumanHeader" type="Label" parent="Frame"]
+layout_mode = 0
+offset_left = 729.0
+offset_top = 139.5
+offset_right = 1084.5
+offset_bottom = 229.5
+text = "TEAM_HUMAN"
+label_settings = SubResource("LS_title")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ComputerHeader" type="Label" parent="Frame"]
+layout_mode = 0
+offset_left = 1224.0
+offset_top = 139.5
+offset_right = 1579.5
+offset_bottom = 229.5
+text = "TEAM_COMPUTER"
+label_settings = SubResource("LS_title")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="NoneHeader" type="Label" parent="Frame"]
+layout_mode = 0
+offset_left = 1710.0
+offset_top = 139.5
+offset_right = 2065.5
+offset_bottom = 229.5
+text = "TEAM_NONE"
+label_settings = SubResource("LS_title")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ClanHeader" type="Label" parent="Frame"]
+layout_mode = 0
+offset_left = 2236.5
+offset_top = 139.5
+offset_right = 2592.0
+offset_bottom = 229.5
+text = "TEAM_CLAN"
+label_settings = SubResource("LS_title")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Team1" type="Control" parent="Frame"]
+layout_mode = 0
+mouse_filter = 2
+
+[node name="Human" type="TextureButton" parent="Frame/Team1"]
+layout_mode = 0
+offset_left = 787.5
+offset_top = 301.5
+offset_right = 1035.0
+offset_bottom = 621.0
+toggle_mode = true
+button_group = SubResource("BG_team0")
+texture_normal = ExtResource("t_HUM_U")
+texture_pressed = ExtResource("t_HUM_D")
+
+[node name="Computer" type="TextureButton" parent="Frame/Team1"]
+layout_mode = 0
+offset_left = 1282.5
+offset_top = 301.5
+offset_right = 1530.0
+offset_bottom = 621.0
+toggle_mode = true
+button_group = SubResource("BG_team0")
+texture_normal = ExtResource("t_CMP_U")
+texture_pressed = ExtResource("t_CMP_D")
+
+[node name="None" type="TextureButton" parent="Frame/Team1"]
+layout_mode = 0
+offset_left = 1773.0
+offset_top = 301.5
+offset_right = 2020.5
+offset_bottom = 621.0
+toggle_mode = true
+button_group = SubResource("BG_team0")
+texture_normal = ExtResource("t_NON_U")
+texture_pressed = ExtResource("t_NON_D")
+
+[node name="Clan" type="TextureRect" parent="Frame/Team1"]
+layout_mode = 0
+offset_left = 2227.5
+offset_top = 274.5
+offset_right = 2646.0
+offset_bottom = 675.0
+texture = ExtResource("t_TM1_U")
+mouse_filter = 0
+
+[node name="Logo" type="TextureRect" parent="Frame/Team1/Clan"]
+layout_mode = 0
+offset_left = 90.0
+offset_top = 36.0
+offset_right = 279.0
+offset_bottom = 328.5
+texture = ExtResource("t_LOGO")
+mouse_filter = 2
+
+[node name="Team2" type="Control" parent="Frame"]
+layout_mode = 0
+mouse_filter = 2
+
+[node name="Human" type="TextureButton" parent="Frame/Team2"]
+layout_mode = 0
+offset_left = 787.5
+offset_top = 715.5
+offset_right = 1035.0
+offset_bottom = 1035.0
+toggle_mode = true
+button_group = SubResource("BG_team1")
+texture_normal = ExtResource("t_HUM_U")
+texture_pressed = ExtResource("t_HUM_D")
+
+[node name="Computer" type="TextureButton" parent="Frame/Team2"]
+layout_mode = 0
+offset_left = 1282.5
+offset_top = 715.5
+offset_right = 1530.0
+offset_bottom = 1035.0
+toggle_mode = true
+button_group = SubResource("BG_team1")
+texture_normal = ExtResource("t_CMP_U")
+texture_pressed = ExtResource("t_CMP_D")
+
+[node name="None" type="TextureButton" parent="Frame/Team2"]
+layout_mode = 0
+offset_left = 1773.0
+offset_top = 715.5
+offset_right = 2020.5
+offset_bottom = 1035.0
+toggle_mode = true
+button_group = SubResource("BG_team1")
+texture_normal = ExtResource("t_NON_U")
+texture_pressed = ExtResource("t_NON_D")
+
+[node name="Clan" type="TextureRect" parent="Frame/Team2"]
+layout_mode = 0
+offset_left = 2227.5
+offset_top = 688.5
+offset_right = 2646.0
+offset_bottom = 1089.0
+texture = ExtResource("t_TM2_U")
+mouse_filter = 0
+
+[node name="Logo" type="TextureRect" parent="Frame/Team2/Clan"]
+layout_mode = 0
+offset_left = 90.0
+offset_top = 36.0
+offset_right = 279.0
+offset_bottom = 328.5
+texture = ExtResource("t_LOGO")
+mouse_filter = 2
+
+[node name="Team3" type="Control" parent="Frame"]
+layout_mode = 0
+mouse_filter = 2
+
+[node name="Human" type="TextureButton" parent="Frame/Team3"]
+layout_mode = 0
+offset_left = 787.5
+offset_top = 1129.5
+offset_right = 1035.0
+offset_bottom = 1449.0
+toggle_mode = true
+button_group = SubResource("BG_team2")
+texture_normal = ExtResource("t_HUM_U")
+texture_pressed = ExtResource("t_HUM_D")
+
+[node name="Computer" type="TextureButton" parent="Frame/Team3"]
+layout_mode = 0
+offset_left = 1282.5
+offset_top = 1129.5
+offset_right = 1530.0
+offset_bottom = 1449.0
+toggle_mode = true
+button_group = SubResource("BG_team2")
+texture_normal = ExtResource("t_CMP_U")
+texture_pressed = ExtResource("t_CMP_D")
+
+[node name="None" type="TextureButton" parent="Frame/Team3"]
+layout_mode = 0
+offset_left = 1773.0
+offset_top = 1129.5
+offset_right = 2020.5
+offset_bottom = 1449.0
+toggle_mode = true
+button_group = SubResource("BG_team2")
+texture_normal = ExtResource("t_NON_U")
+texture_pressed = ExtResource("t_NON_D")
+
+[node name="Clan" type="TextureRect" parent="Frame/Team3"]
+layout_mode = 0
+offset_left = 2227.5
+offset_top = 1102.5
+offset_right = 2646.0
+offset_bottom = 1503.0
+texture = ExtResource("t_TM3_U")
+mouse_filter = 0
+
+[node name="Logo" type="TextureRect" parent="Frame/Team3/Clan"]
+layout_mode = 0
+offset_left = 90.0
+offset_top = 36.0
+offset_right = 279.0
+offset_bottom = 328.5
+texture = ExtResource("t_LOGO")
+mouse_filter = 2
+
+[node name="Team4" type="Control" parent="Frame"]
+layout_mode = 0
+mouse_filter = 2
+
+[node name="Human" type="TextureButton" parent="Frame/Team4"]
+layout_mode = 0
+offset_left = 787.5
+offset_top = 1543.5
+offset_right = 1035.0
+offset_bottom = 1863.0
+toggle_mode = true
+button_group = SubResource("BG_team3")
+texture_normal = ExtResource("t_HUM_U")
+texture_pressed = ExtResource("t_HUM_D")
+
+[node name="Computer" type="TextureButton" parent="Frame/Team4"]
+layout_mode = 0
+offset_left = 1282.5
+offset_top = 1543.5
+offset_right = 1530.0
+offset_bottom = 1863.0
+toggle_mode = true
+button_group = SubResource("BG_team3")
+texture_normal = ExtResource("t_CMP_U")
+texture_pressed = ExtResource("t_CMP_D")
+
+[node name="None" type="TextureButton" parent="Frame/Team4"]
+layout_mode = 0
+offset_left = 1773.0
+offset_top = 1543.5
+offset_right = 2020.5
+offset_bottom = 1863.0
+toggle_mode = true
+button_group = SubResource("BG_team3")
+texture_normal = ExtResource("t_NON_U")
+texture_pressed = ExtResource("t_NON_D")
+
+[node name="Clan" type="TextureRect" parent="Frame/Team4"]
+layout_mode = 0
+offset_left = 2227.5
+offset_top = 1516.5
+offset_right = 2646.0
+offset_bottom = 1917.0
+texture = ExtResource("t_TM4_U")
+mouse_filter = 0
+
+[node name="Logo" type="TextureRect" parent="Frame/Team4/Clan"]
+layout_mode = 0
+offset_left = 90.0
+offset_top = 36.0
+offset_right = 279.0
+offset_bottom = 328.5
+texture = ExtResource("t_LOGO")
+mouse_filter = 2
+
+[node name="Cancel" type="TextureButton" parent="Frame"]
+layout_mode = 0
+offset_left = 1593.0
+offset_top = 1971.0
+offset_right = 2083.5
+offset_bottom = 2151.0
+unique_name_in_owner = true
+texture_normal = ExtResource("t_B4U")
+texture_pressed = ExtResource("t_B4D")
+
+[node name="Label" type="Label" parent="Frame/Cancel"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "BUILD_CANCEL"
+label_settings = SubResource("LS_button")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Help" type="TextureButton" parent="Frame"]
+layout_mode = 0
+offset_left = 2092.5
+offset_top = 1971.0
+offset_right = 2308.5
+offset_bottom = 2151.0
+unique_name_in_owner = true
+texture_normal = ExtResource("t_B5U")
+texture_pressed = ExtResource("t_B5D")
+
+[node name="Label" type="Label" parent="Frame/Help"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "?"
+label_settings = SubResource("LS_button")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Done" type="TextureButton" parent="Frame"]
+layout_mode = 0
+offset_left = 2313.0
+offset_top = 1971.0
+offset_right = 2803.5
+offset_bottom = 2151.0
+unique_name_in_owner = true
+texture_normal = ExtResource("t_B6U")
+texture_pressed = ExtResource("t_B6D")
+
+[node name="Label" type="Label" parent="Frame/Done"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "BUILD_DONE"
+label_settings = SubResource("LS_button")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Message" type="Control" parent="Frame"]
+layout_mode = 0
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 2880.0
+offset_bottom = 2160.0
+unique_name_in_owner = true
+visible = false
+mouse_filter = 0
+
+[node name="MessageText" type="Label" parent="Frame/Message"]
+layout_mode = 0
+offset_left = 765.0
+offset_top = 855.0
+offset_right = 2115.0
+offset_bottom = 1305.0
+unique_name_in_owner = true
+theme_override_styles/normal = SubResource("SB_message")
+text = "TEAM_TOO_FEW"
+label_settings = SubResource("LS_message")
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3

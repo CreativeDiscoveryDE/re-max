@@ -1,0 +1,159 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scenes/storage_menu/storage_slot.gd" id="1_script"]
+[ext_resource type="Script" path="res://scenes/game_world/hud/unit_info/stat_row.gd" id="2_row"]
+[ext_resource type="FontVariation" uid="uid://bunb23e00w1o7" path="res://assets/fonts/rokkitt_bold.tres" id="3_rokkitt"]
+[ext_resource type="FontFile" path="res://assets/fonts/RobotoSlab-VariableFont_wght.ttf" id="4_roboto"]
+[ext_resource type="Texture2D" path="res://scenes/storage_menu/img/DPTBAYUP.png" id="t_BAYUP"]
+[ext_resource type="Texture2D" path="res://scenes/storage_menu/img/DPTBAYDN.png" id="t_BAYDN"]
+
+[sub_resource type="LabelSettings" id="LS_button"]
+font = ExtResource("3_rokkitt")
+font_size = 36
+font_color = Color(0.9019608, 0.79607844, 0.6117647, 1)
+outline_size = 4
+outline_color = Color(0, 0, 0, 1)
+
+[sub_resource type="LabelSettings" id="LS_name"]
+font = ExtResource("4_roboto")
+font_size = 36
+font_color = Color(0.91, 0.86, 0.75, 1)
+outline_size = 6
+outline_color = Color(0, 0, 0, 1)
+
+[node name="StorageSlot" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 576.0
+offset_bottom = 1053.0
+mouse_filter = 2
+script = ExtResource("1_script")
+
+[node name="Bay" type="TextureRect" parent="."]
+unique_name_in_owner = true
+layout_mode = 0
+offset_right = 576.0
+offset_bottom = 576.0
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Picture" type="TextureRect" parent="."]
+unique_name_in_owner = true
+layout_mode = 0
+offset_right = 576.0
+offset_bottom = 576.0
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 6
+
+[node name="UnitName" type="Label" parent="."]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 45.0
+offset_top = 13.5
+offset_right = 531.0
+offset_bottom = 562.5
+label_settings = SubResource("LS_name")
+autowrap_mode = 3
+
+[node name="Hits" type="Control" parent="."]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 13.5
+offset_top = 630.0
+offset_right = 562.5
+offset_bottom = 697.5
+mouse_filter = 2
+script = ExtResource("2_row")
+
+[node name="Ammo" type="Control" parent="."]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 13.5
+offset_top = 697.5
+offset_right = 562.5
+offset_bottom = 765.0
+mouse_filter = 2
+script = ExtResource("2_row")
+separator = false
+
+[node name="Activate" type="TextureButton" parent="."]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = -40.5
+offset_top = 819.0
+offset_right = 297.5
+offset_bottom = 931.0
+texture_normal = ExtResource("t_BAYUP")
+texture_pressed = ExtResource("t_BAYDN")
+texture_disabled = ExtResource("t_BAYDN")
+
+[node name="Label" type="Label" parent="Activate"]
+layout_mode = 0
+offset_right = 315.0
+offset_bottom = 94.5
+text = "STORE_ACTIVATE"
+label_settings = SubResource("LS_button")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Reload" type="TextureButton" parent="."]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = -40.5
+offset_top = 931.5
+offset_right = 297.5
+offset_bottom = 1043.5
+texture_normal = ExtResource("t_BAYUP")
+texture_pressed = ExtResource("t_BAYDN")
+texture_disabled = ExtResource("t_BAYDN")
+
+[node name="Label" type="Label" parent="Reload"]
+layout_mode = 0
+offset_right = 315.0
+offset_bottom = 94.5
+text = "STORE_RELOAD"
+label_settings = SubResource("LS_button")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Repair" type="TextureButton" parent="."]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 297.0
+offset_top = 819.0
+offset_right = 635.0
+offset_bottom = 931.0
+texture_normal = ExtResource("t_BAYUP")
+texture_pressed = ExtResource("t_BAYDN")
+texture_disabled = ExtResource("t_BAYDN")
+
+[node name="Label" type="Label" parent="Repair"]
+layout_mode = 0
+offset_right = 315.0
+offset_bottom = 94.5
+text = "STORE_REPAIR"
+label_settings = SubResource("LS_button")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Upgrade" type="TextureButton" parent="."]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 297.0
+offset_top = 931.5
+offset_right = 635.0
+offset_bottom = 1043.5
+texture_normal = ExtResource("t_BAYUP")
+texture_pressed = ExtResource("t_BAYDN")
+texture_disabled = ExtResource("t_BAYDN")
+
+[node name="Label" type="Label" parent="Upgrade"]
+layout_mode = 0
+offset_right = 315.0
+offset_bottom = 94.5
+text = "STORE_UPGRADE"
+label_settings = SubResource("LS_button")
+horizontal_alignment = 1
+vertical_alignment = 1

@@ -1,0 +1,408 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scenes/planet_menu/planet_menu.gd" id="1_script"]
+[ext_resource type="FontVariation" uid="uid://bunb23e00w1o7" path="res://assets/fonts/rokkitt_bold.tres" id="2_rokkitt"]
+[ext_resource type="FontFile" path="res://assets/fonts/RobotoSlab-VariableFont_wght.ttf" id="3_roboto"]
+[ext_resource type="Texture2D" path="res://scenes/planet_menu/img/PLANETSE.png" id="t_FRAME"]
+[ext_resource type="Texture2D" path="res://scenes/planet_menu/img/SNOW_PIC.png" id="t_GLOBE"]
+[ext_resource type="Texture2D" path="res://scenes/planet_menu/img/MNULAROU.png" id="t_LU"]
+[ext_resource type="Texture2D" path="res://scenes/planet_menu/img/MNULAROD.png" id="t_LD"]
+[ext_resource type="Texture2D" path="res://scenes/planet_menu/img/MNURAROU.png" id="t_RU"]
+[ext_resource type="Texture2D" path="res://scenes/planet_menu/img/MNURAROD.png" id="t_RD"]
+[ext_resource type="Texture2D" path="res://scenes/options_menu/img/MNUBTN4U.png" id="t_B4U"]
+[ext_resource type="Texture2D" path="res://scenes/options_menu/img/MNUBTN4D.png" id="t_B4D"]
+[ext_resource type="Texture2D" path="res://scenes/options_menu/img/MNUBTN5U.png" id="t_B5U"]
+[ext_resource type="Texture2D" path="res://scenes/options_menu/img/MNUBTN5D.png" id="t_B5D"]
+[ext_resource type="Texture2D" path="res://scenes/options_menu/img/MNUBTN6U.png" id="t_B6U"]
+[ext_resource type="Texture2D" path="res://scenes/options_menu/img/MNUBTN6D.png" id="t_B6D"]
+[ext_resource type="Texture2D" path="res://scenes/planet_menu/img/STAR_PIC.png" id="t_STARS"]
+
+[sub_resource type="LabelSettings" id="LS_title"]
+font = ExtResource("2_rokkitt")
+font_size = 44
+font_color = Color(0.3, 0.95, 0.3, 1)
+
+[sub_resource type="LabelSettings" id="LS_description"]
+font = ExtResource("3_roboto")
+font_size = 40
+font_color = Color(0.3, 0.95, 0.3, 1)
+
+[sub_resource type="LabelSettings" id="LS_button"]
+font = ExtResource("2_rokkitt")
+font_size = 40
+font_color = Color(0.9019608, 0.79607844, 0.6117647, 1)
+outline_size = 4
+outline_color = Color(0, 0, 0, 1)
+
+[node name="PlanetMenu" type="Control"]
+process_mode = 3
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_script")
+
+[node name="Dim" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.6)
+
+[node name="Frame" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -1440.0
+offset_top = -1080.0
+offset_right = 1440.0
+offset_bottom = 1080.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("t_FRAME")
+
+[node name="Title" type="Label" parent="Frame"]
+layout_mode = 0
+offset_left = 1035.0
+offset_top = 27.0
+offset_right = 1845.0
+offset_bottom = 117.0
+text = "PLANET_TITLE"
+label_settings = SubResource("LS_title")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="PlanetName" type="Label" parent="Frame"]
+layout_mode = 0
+offset_left = 72.0
+offset_top = 274.5
+offset_right = 742.5
+offset_bottom = 360.0
+unique_name_in_owner = true
+text = "PLANET_NAME_0"
+label_settings = SubResource("LS_title")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Globe" type="TextureRect" parent="Frame"]
+layout_mode = 0
+offset_left = 117.0
+offset_top = 441.0
+offset_right = 693.0
+offset_bottom = 1017.0
+unique_name_in_owner = true
+texture = ExtResource("t_GLOBE")
+mouse_filter = 2
+
+[node name="GlobeStrip" type="Control" parent="Frame"]
+unique_name_in_owner = true
+visible = false
+clip_contents = true
+layout_mode = 0
+offset_left = 117.0
+offset_top = 441.0
+offset_right = 693.0
+offset_bottom = 1017.0
+mouse_filter = 2
+
+[node name="Row" type="HBoxContainer" parent="Frame/GlobeStrip"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_right = 1728.0
+offset_bottom = 576.0
+mouse_filter = 2
+theme_override_constants/separation = 0
+
+[node name="First" type="TextureRect" parent="Frame/GlobeStrip/Row"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(576, 576)
+layout_mode = 2
+mouse_filter = 2
+
+[node name="Stars" type="TextureRect" parent="Frame/GlobeStrip/Row"]
+custom_minimum_size = Vector2(576, 576)
+layout_mode = 2
+texture = ExtResource("t_STARS")
+mouse_filter = 2
+
+[node name="Last" type="TextureRect" parent="Frame/GlobeStrip/Row"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(576, 576)
+layout_mode = 2
+mouse_filter = 2
+
+[node name="Previous" type="TextureButton" parent="Frame"]
+layout_mode = 0
+offset_left = 270.0
+offset_top = 1116.0
+offset_right = 396.0
+offset_bottom = 1246.5
+unique_name_in_owner = true
+texture_normal = ExtResource("t_LU")
+texture_pressed = ExtResource("t_LD")
+
+[node name="Next" type="TextureButton" parent="Frame"]
+layout_mode = 0
+offset_left = 414.0
+offset_top = 1116.0
+offset_right = 540.0
+offset_bottom = 1246.5
+unique_name_in_owner = true
+texture_normal = ExtResource("t_RU")
+texture_pressed = ExtResource("t_RD")
+
+[node name="Slots" type="Control" parent="Frame"]
+layout_mode = 0
+mouse_filter = 2
+
+[node name="Slot0" type="TextureRect" parent="Frame/Slots"]
+layout_mode = 0
+offset_left = 864.0
+offset_top = 229.5
+offset_right = 1368.0
+offset_bottom = 733.5
+texture_filter = 1
+expand_mode = 1
+stretch_mode = 0
+mouse_filter = 0
+
+[node name="Selection" type="ReferenceRect" parent="Frame/Slots/Slot0"]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+border_color = Color(0.9, 0.1, 0.1, 1)
+border_width = 9.0
+editor_only = false
+
+[node name="Slot1" type="TextureRect" parent="Frame/Slots"]
+layout_mode = 0
+offset_left = 1485.0
+offset_top = 229.5
+offset_right = 1989.0
+offset_bottom = 733.5
+texture_filter = 1
+expand_mode = 1
+stretch_mode = 0
+mouse_filter = 0
+
+[node name="Selection" type="ReferenceRect" parent="Frame/Slots/Slot1"]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+border_color = Color(0.9, 0.1, 0.1, 1)
+border_width = 9.0
+editor_only = false
+
+[node name="Slot2" type="TextureRect" parent="Frame/Slots"]
+layout_mode = 0
+offset_left = 2110.5
+offset_top = 229.5
+offset_right = 2614.5
+offset_bottom = 733.5
+texture_filter = 1
+expand_mode = 1
+stretch_mode = 0
+mouse_filter = 0
+
+[node name="Selection" type="ReferenceRect" parent="Frame/Slots/Slot2"]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+border_color = Color(0.9, 0.1, 0.1, 1)
+border_width = 9.0
+editor_only = false
+
+[node name="Slot3" type="TextureRect" parent="Frame/Slots"]
+layout_mode = 0
+offset_left = 864.0
+offset_top = 850.5
+offset_right = 1368.0
+offset_bottom = 1354.5
+texture_filter = 1
+expand_mode = 1
+stretch_mode = 0
+mouse_filter = 0
+
+[node name="Selection" type="ReferenceRect" parent="Frame/Slots/Slot3"]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+border_color = Color(0.9, 0.1, 0.1, 1)
+border_width = 9.0
+editor_only = false
+
+[node name="Slot4" type="TextureRect" parent="Frame/Slots"]
+layout_mode = 0
+offset_left = 1485.0
+offset_top = 850.5
+offset_right = 1989.0
+offset_bottom = 1354.5
+texture_filter = 1
+expand_mode = 1
+stretch_mode = 0
+mouse_filter = 0
+
+[node name="Selection" type="ReferenceRect" parent="Frame/Slots/Slot4"]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+border_color = Color(0.9, 0.1, 0.1, 1)
+border_width = 9.0
+editor_only = false
+
+[node name="Slot5" type="TextureRect" parent="Frame/Slots"]
+layout_mode = 0
+offset_left = 2110.5
+offset_top = 850.5
+offset_right = 2614.5
+offset_bottom = 1354.5
+texture_filter = 1
+expand_mode = 1
+stretch_mode = 0
+mouse_filter = 0
+
+[node name="Selection" type="ReferenceRect" parent="Frame/Slots/Slot5"]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+border_color = Color(0.9, 0.1, 0.1, 1)
+border_width = 9.0
+editor_only = false
+
+[node name="Description" type="Label" parent="Frame"]
+layout_mode = 0
+offset_left = 184.5
+offset_top = 1575.0
+offset_right = 2700.0
+offset_bottom = 1840.5
+unique_name_in_owner = true
+text = "PLANET_DESC_0"
+label_settings = SubResource("LS_description")
+vertical_alignment = 1
+autowrap_mode = 3
+mouse_filter = 2
+
+[node name="Random" type="TextureButton" parent="Frame"]
+layout_mode = 0
+offset_left = 1093.5
+offset_top = 1971.0
+offset_right = 1584.0
+offset_bottom = 2151.0
+unique_name_in_owner = true
+texture_normal = ExtResource("t_B4U")
+texture_pressed = ExtResource("t_B4D")
+
+[node name="Label" type="Label" parent="Frame/Random"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "PLANET_RANDOM"
+label_settings = SubResource("LS_button")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Cancel" type="TextureButton" parent="Frame"]
+layout_mode = 0
+offset_left = 1593.0
+offset_top = 1971.0
+offset_right = 2083.5
+offset_bottom = 2151.0
+unique_name_in_owner = true
+texture_normal = ExtResource("t_B4U")
+texture_pressed = ExtResource("t_B4D")
+
+[node name="Label" type="Label" parent="Frame/Cancel"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "BUILD_CANCEL"
+label_settings = SubResource("LS_button")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Help" type="TextureButton" parent="Frame"]
+layout_mode = 0
+offset_left = 2092.5
+offset_top = 1971.0
+offset_right = 2308.5
+offset_bottom = 2151.0
+unique_name_in_owner = true
+texture_normal = ExtResource("t_B5U")
+texture_pressed = ExtResource("t_B5D")
+
+[node name="Label" type="Label" parent="Frame/Help"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "?"
+label_settings = SubResource("LS_button")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Done" type="TextureButton" parent="Frame"]
+layout_mode = 0
+offset_left = 2313.0
+offset_top = 1971.0
+offset_right = 2803.5
+offset_bottom = 2151.0
+unique_name_in_owner = true
+texture_normal = ExtResource("t_B6U")
+texture_pressed = ExtResource("t_B6D")
+
+[node name="Label" type="Label" parent="Frame/Done"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "BUILD_DONE"
+label_settings = SubResource("LS_button")
+horizontal_alignment = 1
+vertical_alignment = 1

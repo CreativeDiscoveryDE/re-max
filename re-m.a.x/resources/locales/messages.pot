@@ -1,0 +1,1447 @@
+# LANGUAGE translation for ReM.A.X. for the following files:
+#
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: ReM.A.X.\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8-bit\n"
+
+msgid "New Code Region"
+msgstr ""
+
+msgid "Linear"
+msgstr ""
+
+msgid "Pick a color from the screen."
+msgstr ""
+
+msgid "Pick a color from the application window."
+msgstr ""
+
+msgid "Alpha"
+msgstr ""
+
+msgid "Intensity"
+msgstr ""
+
+msgid "Expr"
+msgstr ""
+
+msgid "Hex"
+msgstr ""
+
+msgid "Enter a hex code (\"#ff0000\") or named color (\"red\")."
+msgstr ""
+
+msgid "Load Color Palette"
+msgstr ""
+
+msgid "Save Color Palette"
+msgstr ""
+
+msgid "The changes to this palette have not been saved to a file."
+msgstr ""
+
+msgid "Save"
+msgstr ""
+
+msgid "Save the current color palette to reuse later."
+msgstr ""
+
+msgid "Save As"
+msgstr ""
+
+msgid "Save the current color palette as a new to reuse later."
+msgstr ""
+
+msgid "Load"
+msgstr ""
+
+msgid "Load existing color palette."
+msgstr ""
+
+msgid "Clear"
+msgstr ""
+
+msgid "Clear the currently loaded color palettes in the picker."
+msgstr ""
+
+msgid "Pick"
+msgstr ""
+
+msgid "Select a picker shape."
+msgstr ""
+
+msgid "Select a picker mode."
+msgstr ""
+
+msgid "Colorized Sliders"
+msgstr ""
+
+msgid "Hexadecimal Values"
+msgstr ""
+
+msgid "Hex code or named color"
+msgstr ""
+
+msgid "Swatches"
+msgstr ""
+
+msgid "Show all options available."
+msgstr ""
+
+msgid "Recent Colors"
+msgstr ""
+
+msgid "Add current color as a preset."
+msgstr ""
+
+msgid "Screen Recording permission missing!"
+msgstr ""
+
+msgid ""
+"Screen Recording permission is required to pick colors from the other application windows.\n"
+"Click here to request access..."
+msgstr ""
+
+msgid ""
+"Color: %s\n"
+"LMB: Apply color"
+msgstr ""
+
+msgid ""
+"Color: %s\n"
+"LMB: Apply color\n"
+"RMB: Remove preset"
+msgstr ""
+
+msgid "Color: %s"
+msgstr ""
+
+msgid "HSV Rectangle"
+msgstr ""
+
+msgid "OK HS Rectangle"
+msgstr ""
+
+msgid "OK HL Rectangle"
+msgstr ""
+
+msgid "HSV Wheel"
+msgstr ""
+
+msgid "VHS Circle"
+msgstr ""
+
+msgid "OKHSL Circle"
+msgstr ""
+
+msgid "Cancel"
+msgstr ""
+
+msgid "OK"
+msgstr ""
+
+msgid "Alert!"
+msgstr ""
+
+msgid "Please Confirm..."
+msgstr ""
+
+msgid "Network"
+msgstr ""
+
+msgid ""
+"File \"%s\" already exists.\n"
+"Do you want to overwrite it?"
+msgstr ""
+
+msgid "Open"
+msgstr ""
+
+msgid "Select Current Folder"
+msgstr ""
+
+msgid "Select This Folder"
+msgstr ""
+
+msgid "Copy Path"
+msgstr ""
+
+msgid "Delete"
+msgstr ""
+
+msgid "New Folder..."
+msgstr ""
+
+msgid "Refresh"
+msgstr ""
+
+msgid "Open in File Manager"
+msgstr ""
+
+msgid "Show in File Manager"
+msgstr ""
+
+msgid "Show Package Contents"
+msgstr ""
+
+msgid "You don't have permission to access contents of this folder."
+msgstr ""
+
+msgid "All Recognized"
+msgstr ""
+
+msgid "All Files"
+msgstr ""
+
+msgid "Open a File"
+msgstr ""
+
+msgid "Open File(s)"
+msgstr ""
+
+msgid "Open a Directory"
+msgstr ""
+
+msgid "Open a File or Directory"
+msgstr ""
+
+msgid "Save a File"
+msgstr ""
+
+msgid "Go to previous folder."
+msgstr ""
+
+msgid "Go to next folder."
+msgstr ""
+
+msgid "Go to parent folder."
+msgstr ""
+
+msgid "Path:"
+msgstr ""
+
+msgid "Drive"
+msgstr ""
+
+msgid "Refresh files."
+msgstr ""
+
+msgid "(Un)favorite current folder."
+msgstr ""
+
+msgid "Create a new folder."
+msgstr ""
+
+msgid "Favorites:"
+msgstr ""
+
+msgid "Recent:"
+msgstr ""
+
+msgid "Directories & Files:"
+msgstr ""
+
+msgid "Toggle the visibility of hidden files."
+msgstr ""
+
+msgid "View items as a grid of thumbnails."
+msgstr ""
+
+msgid "View items as a list."
+msgstr ""
+
+msgid "Toggle the visibility of the filter for file names."
+msgstr ""
+
+msgid "Sort files"
+msgstr ""
+
+msgid "Sort by Name (Ascending)"
+msgstr ""
+
+msgid "Sort by Name (Descending)"
+msgstr ""
+
+msgid "Sort by Type (Ascending)"
+msgstr ""
+
+msgid "Sort by Type (Descending)"
+msgstr ""
+
+msgid "Sort by Modified Time (Newest First)"
+msgstr ""
+
+msgid "Sort by Modified Time (Oldest First)"
+msgstr ""
+
+msgid "Filter:"
+msgstr ""
+
+msgid "Filename Filter:"
+msgstr ""
+
+msgid "File:"
+msgstr ""
+
+msgid ""
+"Delete the selected file?\n"
+"Depending on your filesystem configuration, the files will either be moved to the system trash or deleted permanently."
+msgstr ""
+
+msgid "Create Folder"
+msgstr ""
+
+msgid "Name:"
+msgstr ""
+
+msgid "Could not create folder."
+msgstr ""
+
+msgid "Invalid extension, or empty filename."
+msgstr ""
+
+msgid "connection to %s (%s) port %d"
+msgstr ""
+
+msgid "connection from %s (%s) port %d"
+msgstr ""
+
+msgid "Zoom Out"
+msgstr ""
+
+msgid "Zoom Reset"
+msgstr ""
+
+msgid "Zoom In"
+msgstr ""
+
+msgid "Toggle the visual grid."
+msgstr ""
+
+msgid "Toggle snapping to the grid."
+msgstr ""
+
+msgid "Change the snapping distance."
+msgstr ""
+
+msgid "Toggle the graph minimap."
+msgstr ""
+
+msgid "Automatically arrange selected nodes."
+msgstr ""
+
+msgid "graph node %s (%s)"
+msgstr ""
+
+msgid "slot %d of %d"
+msgstr ""
+
+msgid "input port, type: %s"
+msgstr ""
+
+msgid "input port, type: %d"
+msgstr ""
+
+msgid "no connections"
+msgstr ""
+
+msgid "output port, type: %s"
+msgstr ""
+
+msgid "output port, type: %d"
+msgstr ""
+
+msgid "currently selecting target port"
+msgstr ""
+
+msgid "has %d slots"
+msgstr ""
+
+msgid "Edit Input Port Connection"
+msgstr ""
+
+msgid "Edit Output Port Connection"
+msgstr ""
+
+msgid "Follow Input Port Connection"
+msgstr ""
+
+msgid "Follow Output Port Connection"
+msgstr ""
+
+msgid ", in slot %d of graph node %s (%s)"
+msgstr ""
+
+msgid "Same as Layout Direction"
+msgstr ""
+
+msgid "Auto-Detect Direction"
+msgstr ""
+
+msgid "Left-to-Right"
+msgstr ""
+
+msgid "Right-to-Left"
+msgstr ""
+
+msgid "Left-to-Right Mark (LRM)"
+msgstr ""
+
+msgid "Right-to-Left Mark (RLM)"
+msgstr ""
+
+msgid "Start of Left-to-Right Embedding (LRE)"
+msgstr ""
+
+msgid "Start of Right-to-Left Embedding (RLE)"
+msgstr ""
+
+msgid "Start of Left-to-Right Override (LRO)"
+msgstr ""
+
+msgid "Start of Right-to-Left Override (RLO)"
+msgstr ""
+
+msgid "Pop Direction Formatting (PDF)"
+msgstr ""
+
+msgid "Arabic Letter Mark (ALM)"
+msgstr ""
+
+msgid "Left-to-Right Isolate (LRI)"
+msgstr ""
+
+msgid "Right-to-Left Isolate (RLI)"
+msgstr ""
+
+msgid "First Strong Isolate (FSI)"
+msgstr ""
+
+msgid "Pop Direction Isolate (PDI)"
+msgstr ""
+
+msgid "Zero-Width Joiner (ZWJ)"
+msgstr ""
+
+msgid "Zero-Width Non-Joiner (ZWNJ)"
+msgstr ""
+
+msgid "Word Joiner (WJ)"
+msgstr ""
+
+msgid "Soft Hyphen (SHY)"
+msgstr ""
+
+msgid "Emoji & Symbols"
+msgstr ""
+
+msgid "Cut"
+msgstr ""
+
+msgid "Copy"
+msgstr ""
+
+msgid "Paste"
+msgstr ""
+
+msgid "Select All"
+msgstr ""
+
+msgid "Undo"
+msgstr ""
+
+msgid "Redo"
+msgstr ""
+
+msgid "Text Writing Direction"
+msgstr ""
+
+msgid "Display Control Characters"
+msgstr ""
+
+msgid "Insert Control Character"
+msgstr ""
+
+msgid "ReM.A.X."
+msgstr ""
+
+# Einheitenmenü
+msgid "SETTINGS_MENU_LEFT_CLICK"
+msgstr ""
+
+msgid "ACTION_AUTO"
+msgstr ""
+
+msgid "ACTION_STOP"
+msgstr ""
+
+msgid "ACTION_START"
+msgstr ""
+
+msgid "ACTION_SENTRY"
+msgstr ""
+
+msgid "ACTION_DONE"
+msgstr ""
+
+# Status der Einheit (Infofeld)
+msgid "STATUS_MOVING"
+msgstr ""
+
+msgid "STATUS_AWAITING"
+msgstr ""
+
+msgid "STATUS_ATTACKING"
+msgstr ""
+
+msgid "STATUS_SENTRY"
+msgstr ""
+
+msgid "STATUS_SURVEYING"
+msgstr ""
+
+msgid "STATUS_POWER_ON"
+msgstr ""
+
+msgid "STATUS_POWER_OFF"
+msgstr ""
+
+# Meldungen (Announcer)
+msgid "MSG_NO_PATH"
+msgstr ""
+
+msgid "MSG_PATH_BLOCKED"
+msgstr ""
+
+msgid "MSG_AMMO_LOW"
+msgstr ""
+
+msgid "MSG_ENEMY_SPOTTED"
+msgstr ""
+
+msgid "MSG_UNIT_FIRING"
+msgstr ""
+
+msgid "MSG_TIME_20"
+msgstr ""
+
+msgid "ACTION_CLEAR"
+msgstr ""
+
+msgid "ACTION_XFER"
+msgstr ""
+
+msgid "MSG_XFER_RAW"
+msgstr ""
+
+msgid "MSG_XFER_FUEL"
+msgstr ""
+
+msgid "MSG_XFER_GOLD"
+msgstr ""
+
+msgid "STATUS_CLEARING"
+msgstr ""
+
+msgid "RUBBLE_INFO"
+msgstr ""
+
+msgid "MSG_GAME_SAVED"
+msgstr ""
+
+msgid "MSG_SAVE_FAILED"
+msgstr ""
+
+msgid "MSG_LOAD_FAILED"
+msgstr ""
+
+msgid "OK_BUTTON"
+msgstr ""
+
+msgid "EXIT_GAME_CONFIRM"
+msgstr ""
+
+msgid "SAVE_AUTO_DESCRIPTION"
+msgstr ""
+
+msgid "ECO_ADJUSTMENTS"
+msgstr ""
+
+msgid "ECO_MORE_ON"
+msgstr ""
+
+msgid "ECO_MORE_OFF"
+msgstr ""
+
+msgid "ECO_CANT_ON"
+msgstr ""
+
+msgid "ECO_POWER"
+msgstr ""
+
+msgid "ECO_FUEL"
+msgstr ""
+
+msgid "ECO_MINING_RAW_DOWN"
+msgstr ""
+
+msgid "ECO_MINING_RAW_UP"
+msgstr ""
+
+msgid "ECO_MINING_FUEL_DOWN"
+msgstr ""
+
+msgid "ECO_MINING_FUEL_UP"
+msgstr ""
+
+msgid "ECO_MINING_GOLD_DOWN"
+msgstr ""
+
+msgid "ECO_MINING_GOLD_UP"
+msgstr ""
+
+msgid "UNIT_MINING_STATION_DESC"
+msgstr ""
+
+msgid "UNIT_POWER_GENERATOR_DESC"
+msgstr ""
+
+msgid "ACTION_BUILD"
+msgstr ""
+
+msgid "BUILD_TITLE"
+msgstr ""
+
+msgid "BUILD_DESCRIPTION"
+msgstr ""
+
+msgid "BUILD_TURNS"
+msgstr ""
+
+msgid "BUILD_COST"
+msgstr ""
+
+msgid "BUILD_X1"
+msgstr ""
+
+msgid "BUILD_X2"
+msgstr ""
+
+msgid "BUILD_X4"
+msgstr ""
+
+msgid "BUILD_PATH"
+msgstr ""
+
+msgid "BUILD_DONE"
+msgstr ""
+
+msgid "BUILD_SORT_TIP"
+msgstr ""
+
+msgid "BUILD_CANCEL"
+msgstr ""
+
+msgid "FACTORY_TITLE"
+msgstr ""
+
+msgid "FACTORY_DELETE"
+msgstr ""
+
+msgid "FACTORY_BUILD"
+msgstr ""
+
+msgid "FACTORY_REPEAT"
+msgstr ""
+
+msgid "MSG_BUILD_NO_MATERIAL"
+msgstr ""
+
+msgid "STAT_ATTACK"
+msgstr ""
+
+msgid "STAT_SHOTS"
+msgstr ""
+
+msgid "STAT_RANGE"
+msgstr ""
+
+msgid "STAT_AMMO"
+msgstr ""
+
+msgid "STAT_CARGO"
+msgstr ""
+
+msgid "STAT_PRODUCES"
+msgstr ""
+
+msgid "STAT_USES"
+msgstr ""
+
+msgid "STAT_ARMOR"
+msgstr ""
+
+msgid "STAT_HITS"
+msgstr ""
+
+msgid "STAT_SCAN"
+msgstr ""
+
+msgid "STAT_SPEED"
+msgstr ""
+
+msgid "STAT_COST"
+msgstr ""
+
+msgid "MSG_BUILD_PLACE_TAPE"
+msgstr ""
+
+msgid "MSG_BUILD_AVAILABLE"
+msgstr ""
+
+msgid "MSG_BUILD_INVALID_SQUARE"
+msgstr ""
+
+msgid "MSG_TURN_BEGIN"
+msgstr ""
+
+msgid "MSG_NEW_UNIT_0"
+msgstr ""
+
+msgid "MSG_NEW_UNIT_1"
+msgstr ""
+
+msgid "MSG_NEW_UNIT_2"
+msgstr ""
+
+msgid "MSG_NEW_UNITS_0"
+msgstr ""
+
+msgid "MSG_NEW_UNITS_1"
+msgstr ""
+
+msgid "MSG_NEW_UNITS_2"
+msgstr ""
+
+msgid "MSG_AND"
+msgstr ""
+
+msgid "MSG_LIST_SEP"
+msgstr ""
+
+msgid "MSG_IS"
+msgstr ""
+
+msgid "MSG_ARE"
+msgstr ""
+
+msgid "MSG_AVAILABLE_ONE"
+msgstr ""
+
+msgid "MSG_AVAILABLE_MANY"
+msgstr ""
+
+msgid "MSG_BUILD_FINISHED_0"
+msgstr ""
+
+msgid "MSG_BUILD_FINISHED_1"
+msgstr ""
+
+msgid "MSG_BUILD_FINISHED_2"
+msgstr ""
+
+msgid "MSG_BUILDING"
+msgstr ""
+
+msgid "STATUS_BUILDING"
+msgstr ""
+
+msgid "SIGN_NEW_UNIT_0"
+msgstr ""
+
+msgid "SIGN_NEW_UNIT_1"
+msgstr ""
+
+msgid "SIGN_NEW_UNIT_2"
+msgstr ""
+
+msgid "UNIT_ROAD_DESC"
+msgstr ""
+
+msgid "UNIT_WATER_PLATFORM_DESC"
+msgstr ""
+
+msgid "CONTROLS_MODERN"
+msgstr ""
+
+msgid "CONTROLS_ORIGINAL"
+msgstr ""
+
+msgid "UNIT_CONNECTOR_DESC"
+msgstr ""
+
+msgid "UNIT_STORAGE_UNIT_DESC"
+msgstr ""
+
+msgid "UNIT_FUEL_TANK_DESC"
+msgstr ""
+
+msgid "UNIT_GOLD_VAULT_DESC"
+msgstr ""
+
+msgid "UNIT_BRIDGE_DESC"
+msgstr ""
+
+msgid "UNIT_STATS_TITLE"
+msgstr ""
+
+msgid "UNIT_COMM_TOWER_DESC"
+msgstr ""
+
+msgid "UNIT_POWER_STATION_DESC"
+msgstr ""
+
+msgid "UNIT_BARRACKS_DESC"
+msgstr ""
+
+msgid "UNIT_SHIELD_GENERATOR_DESC"
+msgstr ""
+
+msgid "UNIT_RADAR_DESC"
+msgstr ""
+
+msgid "UNIT_DEPOT_DESC"
+msgstr ""
+
+msgid "UNIT_HANGAR_DESC"
+msgstr ""
+
+msgid "UNIT_DOCK_DESC"
+msgstr ""
+
+msgid "UNIT_LANDING_PAD_DESC"
+msgstr ""
+
+msgid "UNIT_SHIPYARD_DESC"
+msgstr ""
+
+msgid "UNIT_LIGHT_VEHICLE_PLANT_DESC"
+msgstr ""
+
+msgid "UNIT_HEAVY_VEHICLE_PLANT_DESC"
+msgstr ""
+
+msgid "UNIT_AIR_UNIT_PLANT_DESC"
+msgstr ""
+
+msgid "UNIT_HABITAT_DESC"
+msgstr ""
+
+msgid "UNIT_RESEARCH_CENTER_DESC"
+msgstr ""
+
+msgid "UNIT_ECO_SPHERE_DESC"
+msgstr ""
+
+msgid "UNIT_TRAINING_HALL_DESC"
+msgstr ""
+
+msgid "UNIT_GUN_TURRET_DESC"
+msgstr ""
+
+msgid "UNIT_ANTI_AIRCRAFT_DESC"
+msgstr ""
+
+msgid "UNIT_ARTILLERY_TURRET_DESC"
+msgstr ""
+
+msgid "UNIT_MISSILE_TURRET_DESC"
+msgstr ""
+
+msgid "UNIT_CONCRETE_BLOCK_DESC"
+msgstr ""
+
+msgid "UNIT_LAND_MINE_DESC"
+msgstr ""
+
+msgid "UNIT_SEA_MINE_DESC"
+msgstr ""
+
+msgid "UNIT_CONSTRUCTOR_DESC"
+msgstr ""
+
+msgid "UNIT_SCOUT_DESC"
+msgstr ""
+
+msgid "UNIT_TANK_DESC"
+msgstr ""
+
+msgid "UNIT_ASSAULT_GUN_DESC"
+msgstr ""
+
+msgid "UNIT_ROCKET_LAUNCHER_DESC"
+msgstr ""
+
+msgid "UNIT_MISSILE_CRAWLER_DESC"
+msgstr ""
+
+msgid "UNIT_MOBILE_ANTI_AIRCRAFT_DESC"
+msgstr ""
+
+msgid "UNIT_MINE_LAYER_DESC"
+msgstr ""
+
+msgid "UNIT_SURVEYOR_DESC"
+msgstr ""
+
+msgid "UNIT_SCANNER_DESC"
+msgstr ""
+
+msgid "UNIT_SUPPLY_TRUCK_DESC"
+msgstr ""
+
+msgid "UNIT_GOLD_TRUCK_DESC"
+msgstr ""
+
+msgid "UNIT_ENGINEER_DESC"
+msgstr ""
+
+msgid "UNIT_BULLDOZER_DESC"
+msgstr ""
+
+msgid "UNIT_REPAIR_UNIT_DESC"
+msgstr ""
+
+msgid "UNIT_FUEL_TRUCK_DESC"
+msgstr ""
+
+msgid "UNIT_PERSONNEL_CARRIER_DESC"
+msgstr ""
+
+msgid "UNIT_INFILTRATOR_DESC"
+msgstr ""
+
+msgid "UNIT_INFANTRY_DESC"
+msgstr ""
+
+msgid "UNIT_ESCORT_DESC"
+msgstr ""
+
+msgid "UNIT_CORVETTE_DESC"
+msgstr ""
+
+msgid "UNIT_GUNBOAT_DESC"
+msgstr ""
+
+msgid "UNIT_SUBMARINE_DESC"
+msgstr ""
+
+msgid "UNIT_SEA_TRANSPORT_DESC"
+msgstr ""
+
+msgid "UNIT_MISSILE_CRUISER_DESC"
+msgstr ""
+
+msgid "UNIT_SEA_MINE_LAYER_DESC"
+msgstr ""
+
+msgid "UNIT_CARGO_SHIP_DESC"
+msgstr ""
+
+msgid "UNIT_FIGHTER_DESC"
+msgstr ""
+
+msgid "UNIT_GROUND_ATTACK_PLANE_DESC"
+msgstr ""
+
+msgid "UNIT_AIR_TRANSPORT_DESC"
+msgstr ""
+
+msgid "UNIT_AWAC_DESC"
+msgstr ""
+
+msgid "UNIT_ALIEN_GUNBOAT_DESC"
+msgstr ""
+
+msgid "UNIT_ALIEN_TANK_DESC"
+msgstr ""
+
+msgid "UNIT_ALIEN_ASSAULT_GUN_DESC"
+msgstr ""
+
+msgid "UNIT_ALIEN_ATTACK_PLANE_DESC"
+msgstr ""
+
+msgid "ACTION_ALLOCATE"
+msgstr ""
+
+msgid "ALLOC_TITLE"
+msgstr ""
+
+msgid "ALLOC_RAW"
+msgstr ""
+
+msgid "ALLOC_USAGE"
+msgstr ""
+
+msgid "ALLOC_RESERVE"
+msgstr ""
+
+msgid "ALLOC_FUEL"
+msgstr ""
+
+msgid "ALLOC_GOLD"
+msgstr ""
+
+msgid "ALLOC_PER_TURN"
+msgstr ""
+
+msgid "ECO_RAW"
+msgstr ""
+
+msgid "SETTINGS_TAB_CONTROLS"
+msgstr ""
+
+msgid "SETTINGS_TAB_HELPERS"
+msgstr ""
+
+msgid "SETTINGS_TAB_SOUND"
+msgstr ""
+
+msgid "SETTINGS_TAB_DISPLAY"
+msgstr ""
+
+msgid "SETTINGS_PRESET"
+msgstr ""
+
+msgid "PRESET_ORIGINAL"
+msgstr ""
+
+msgid "PRESET_MODERN"
+msgstr ""
+
+msgid "PRESET_CHANGED"
+msgstr ""
+
+msgid "PRESET_SAVE"
+msgstr ""
+
+msgid "PRESET_DELETE"
+msgstr ""
+
+msgid "PRESET_SURE"
+msgstr ""
+
+msgid "PRESET_NAME"
+msgstr ""
+
+msgid "SETTINGS_MOUSE"
+msgstr ""
+
+msgid "CONTROLS_STRATEGY"
+msgstr ""
+
+msgid "SETTINGS_GROUP_LIMIT"
+msgstr ""
+
+msgid "SETTINGS_PATHS_AT_END"
+msgstr ""
+
+msgid "SETTINGS_SEEN_BUILDINGS"
+msgstr ""
+
+msgid "SETTINGS_TAB_KEYS"
+msgstr ""
+
+msgid "BIND_HELP"
+msgstr ""
+
+msgid "BIND_RESET"
+msgstr ""
+
+msgid "BIND_PRESS"
+msgstr ""
+
+msgid "BIND_EMPTY"
+msgstr ""
+
+msgid "BIND_SWAPPED"
+msgstr ""
+
+msgid "BIND_REFUSED"
+msgstr ""
+
+msgid "BIND_MOUSE_ONLY"
+msgstr ""
+
+msgid "BIND_NEEDED"
+msgstr ""
+
+msgid "BIND_MOUSE_LEFT"
+msgstr ""
+
+msgid "BIND_MOUSE_RIGHT"
+msgstr ""
+
+msgid "BIND_MOUSE_MIDDLE"
+msgstr ""
+
+msgid "BIND_WHEEL_UP"
+msgstr ""
+
+msgid "BIND_WHEEL_DOWN"
+msgstr ""
+
+msgid "BIND_MOUSE_X1"
+msgstr ""
+
+msgid "BIND_MOUSE_X2"
+msgstr ""
+
+msgid "BIND_COMMAND"
+msgstr ""
+
+msgid "BIND_SELECT"
+msgstr ""
+
+msgid "BIND_MENU"
+msgstr ""
+
+msgid "BIND_CAMERA_DRAG"
+msgstr ""
+
+msgid "BIND_CAMERA_LEFT"
+msgstr ""
+
+msgid "BIND_CAMERA_RIGHT"
+msgstr ""
+
+msgid "BIND_CAMERA_UP"
+msgstr ""
+
+msgid "BIND_CAMERA_DOWN"
+msgstr ""
+
+msgid "BIND_ZOOM_IN"
+msgstr ""
+
+msgid "BIND_ZOOM_OUT"
+msgstr ""
+
+msgid "BIND_MINIMAP"
+msgstr ""
+
+msgid "BIND_GRID"
+msgstr ""
+
+msgid "BIND_RESOURCES"
+msgstr ""
+
+msgid "BIND_CONSOLE"
+msgstr ""
+
+msgid "BIND_JUMP"
+msgstr ""
+
+msgid "BIND_SCREENSHOT"
+msgstr ""
+
+msgid "BIND_GROUP"
+msgstr ""
+
+msgid "ACTION_ENTER"
+msgstr ""
+
+msgid "BIND_END_TURN"
+msgstr ""
+
+msgid "BIND_CENTER_UNIT"
+msgstr ""
+
+msgid "BIND_ENTER"
+msgstr ""
+
+msgid "BIND_CAMERA_POS"
+msgstr ""
+
+msgid "MSG_CAMERA_SAVED"
+msgstr ""
+
+msgid "EXIT_NEVER_SAVED"
+msgstr ""
+
+msgid "EXIT_SAVED_ONE_MINUTE"
+msgstr ""
+
+msgid "EXIT_SAVED_MINUTES"
+msgstr ""
+
+msgid "EXIT_SAVED_HOURS"
+msgstr ""
+
+msgid "CREDITS_0A6F"
+msgstr ""
+
+msgid "CREDITS_A980"
+msgstr ""
+
+msgid "CREDITS_095F"
+msgstr ""
+
+msgid "CREDITS_F482"
+msgstr ""
+
+msgid "CREDITS_80F9"
+msgstr ""
+
+msgid "CREDITS_8BC0"
+msgstr ""
+
+msgid "CREDITS_C663"
+msgstr ""
+
+msgid "CREDITS_BEFB"
+msgstr ""
+
+msgid "CREDITS_662E"
+msgstr ""
+
+msgid "CREDITS_41CD"
+msgstr ""
+
+msgid "CREDITS_7891"
+msgstr ""
+
+msgid "CREDITS_C82A"
+msgstr ""
+
+msgid "CREDITS_68E0"
+msgstr ""
+
+msgid "CREDITS_2519"
+msgstr ""
+
+msgid "CREDITS_8850"
+msgstr ""
+
+msgid "CREDITS_9AD1"
+msgstr ""
+
+msgid "CREDITS_0FD1"
+msgstr ""
+
+msgid "CREDITS_FE3D"
+msgstr ""
+
+msgid "CREDITS_936A"
+msgstr ""
+
+msgid "CREDITS_1331"
+msgstr ""
+
+msgid "CREDITS_E06F"
+msgstr ""
+
+msgid "CREDITS_919B"
+msgstr ""
+
+msgid "CREDITS_C35A"
+msgstr ""
+
+msgid "CREDITS_0674"
+msgstr ""
+
+msgid "CREDITS_498A"
+msgstr ""
+
+msgid "CREDITS_6FBD"
+msgstr ""
+
+msgid "CREDITS_364B"
+msgstr ""
+
+msgid "CREDITS_A8A5"
+msgstr ""
+
+msgid "CREDITS_0853"
+msgstr ""
+
+msgid "CREDITS_09FB"
+msgstr ""
+
+msgid "CREDITS_51C9"
+msgstr ""
+
+msgid "CREDITS_9DC7"
+msgstr ""
+
+msgid "CREDITS_F6A7"
+msgstr ""
+
+msgid "CREDITS_ABC4"
+msgstr ""
+
+msgid "CREDITS_0AE1"
+msgstr ""
+
+msgid "CREDITS_8EAD"
+msgstr ""
+
+msgid "CREDITS_FAB6"
+msgstr ""
+
+msgid "CREDITS_1795"
+msgstr ""
+
+msgid "CREDITS_B291"
+msgstr ""
+
+msgid "CREDITS_31F7"
+msgstr ""
+
+msgid "CREDITS_B23A"
+msgstr ""
+
+msgid "CREDITS_F0F9"
+msgstr ""
+
+msgid "CREDITS_D040"
+msgstr ""
+
+msgid "CREDITS_9964"
+msgstr ""
+
+msgid "CREDITS_177B"
+msgstr ""
+
+msgid "CREDITS_67E6"
+msgstr ""
+
+msgid "CREDITS_C5AF"
+msgstr ""
+
+msgid "CREDITS_9376"
+msgstr ""
+
+msgid "CREDITS_387D"
+msgstr ""
+
+msgid "CREDITS_99E0"
+msgstr ""
+
+msgid "CREDITS_12F1"
+msgstr ""
+
+msgid "CREDITS_85C8"
+msgstr ""
+
+msgid "CREDITS_F813"
+msgstr ""
+
+msgid "CREDITS_11AE"
+msgstr ""
+
+msgid "CREDITS_06D1"
+msgstr ""
+
+msgid "CREDITS_B2A8"
+msgstr ""
+
+msgid "CREDITS_7A22"
+msgstr ""
+
+msgid "CREDITS_EFB3"
+msgstr ""
+
+msgid "CREDITS_FDA7"
+msgstr ""
+
+msgid "CREDITS_AB0A"
+msgstr ""
+
+msgid "CREDITS_163C"
+msgstr ""
+
+msgid "CREDITS_REMAX"
+msgstr ""
+
+msgid "CREDITS_REMAX_BY"
+msgstr ""
+
+msgid "CREDITS_REMAX_THANKS"
+msgstr ""
+
+msgid "CREDITS_REMAX_THANKS_FOR"
+msgstr ""
+
+msgid "CREDITS_LICENSES"
+msgstr ""
+
+msgid "CREDITS_LICENSE_TEXTS"
+msgstr ""
+
+msgid "CREDITS_FAN_PROJECT"
+msgstr ""
+
+msgid "SETTINGS_INTRO"
+msgstr ""
+
+msgid "ACTION_ATTACK"
+msgstr ""
+
+msgid "SETUP_TITLE"
+msgstr ""
+
+msgid "SETUP_INTRO"
+msgstr ""
+
+msgid "SETUP_FOUND"
+msgstr ""
+
+msgid "SETUP_NONE_FOUND"
+msgstr ""
+
+msgid "SETUP_NOT_INSTALL"
+msgstr ""
+
+msgid "SETUP_CHOOSE"
+msgstr ""
+
+msgid "SETUP_BUILD"
+msgstr ""
+
+msgid "SETUP_QUIT"
+msgstr ""
+
+msgid "SETUP_BUILDING"
+msgstr ""
+
+msgid "SETUP_WRITING"
+msgstr ""
+
+msgid "SETUP_DONE"
+msgstr ""
+
+msgid "SETUP_ERROR"
+msgstr ""
+
+msgid "SETUP_SOURCE_OWN"
+msgstr ""
+
+msgid "SETUP_SOURCE_STEAM"
+msgstr ""
+
+msgid "SETUP_SOURCE_GOG"
+msgstr ""
+
+msgid "SETUP_SOURCE_DISC"
+msgstr ""
+
+msgid "SETUP_SOURCE_CHOSEN"
+msgstr ""

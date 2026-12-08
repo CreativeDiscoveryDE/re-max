@@ -1,0 +1,28 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scenes/units/unit.gd" id="1_unit"]
+
+[node name="Unit" type="Node2D"]
+script = ExtResource("1_unit")
+
+[node name="Slab" type="Sprite2D" parent="."]
+visible = false
+
+[node name="Shadow" type="Sprite2D" parent="."]
+visible = false
+modulate = Color(1, 1, 1, 0.45)
+
+[node name="Sprite" type="Sprite2D" parent="."]
+
+[node name="Turret" type="Sprite2D" parent="."]
+visible = false
+
+[node name="Engine" type="AudioStreamPlayer2D" parent="."]
+max_distance = 3000.0
+attenuation = 0.6
+bus = &"SFX"
+
+[node name="Effect" type="AudioStreamPlayer2D" parent="."]
+max_distance = 3000.0
+attenuation = 0.6
+bus = &"SFX"

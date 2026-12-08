@@ -1,0 +1,97 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scenes/allocate_menu/allocate_menu.gd" id="1_script"]
+[ext_resource type="FontVariation" uid="uid://bunb23e00w1o7" path="res://assets/fonts/rokkitt_bold.tres" id="2_rokkitt"]
+[ext_resource type="FontFile" path="res://assets/fonts/RobotoSlab-VariableFont_wght.ttf" id="3_roboto"]
+[ext_resource type="Texture2D" path="res://scenes/allocate_menu/img/ALLOCFRM.png" id="4_bg"]
+[ext_resource type="Texture2D" path="res://scenes/save_load/img/mnubtn6u.png" id="5_done_u"]
+[ext_resource type="Texture2D" path="res://scenes/save_load/img/mnubtn6d.png" id="6_done_d"]
+
+[sub_resource type="LabelSettings" id="LS_title"]
+font = ExtResource("2_rokkitt")
+font_size = 52
+font_color = Color(0.3, 0.95, 0.3, 1)
+
+[sub_resource type="LabelSettings" id="LS_row"]
+font = ExtResource("2_rokkitt")
+font_size = 40
+font_color = Color(0.3, 0.95, 0.3, 1)
+
+[sub_resource type="LabelSettings" id="LS_number"]
+font = ExtResource("3_roboto")
+font_size = 52
+font_color = Color(1, 1, 1, 1)
+outline_size = 10
+outline_color = Color(0, 0, 0, 1)
+
+[sub_resource type="LabelSettings" id="LS_button"]
+font = ExtResource("2_rokkitt")
+font_size = 54
+font_color = Color(0.9, 0.8, 0.61, 1)
+
+[node name="AllocateMenu" type="Control"]
+process_mode = 3
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_script")
+title_settings = SubResource("LS_row")
+number_settings = SubResource("LS_number")
+
+[node name="Dim" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.6)
+
+[node name="Frame" type="TextureRect" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -1440.0
+offset_top = -1080.0
+offset_right = 1440.0
+offset_bottom = 1080.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("4_bg")
+
+[node name="Title" type="Label" parent="Frame"]
+layout_mode = 0
+offset_left = 1035.0
+offset_top = 27.0
+offset_right = 1845.0
+offset_bottom = 117.0
+text = "ALLOC_TITLE"
+label_settings = SubResource("LS_title")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Done" type="TextureButton" parent="Frame"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 2313.0
+offset_top = 1971.0
+offset_right = 2803.0
+offset_bottom = 2151.0
+texture_normal = ExtResource("5_done_u")
+texture_pressed = ExtResource("6_done_d")
+
+[node name="Label" type="Label" parent="Frame/Done"]
+layout_mode = 0
+offset_right = 490.0
+offset_bottom = 180.0
+text = "BUILD_DONE"
+label_settings = SubResource("LS_button")
+horizontal_alignment = 1
+vertical_alignment = 1

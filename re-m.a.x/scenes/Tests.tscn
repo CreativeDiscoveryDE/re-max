@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://77ln1tfvwgv0"]
+
+[ext_resource type="Texture2D" uid="uid://bc38s850v6xij" path="res://assets/units/sprites/engineer.png" id="1_b63rd"]
+[ext_resource type="FontFile" uid="uid://cw84rmhbkwcdo" path="res://assets/fonts/RobotoSlab-VariableFont_wght.ttf" id="2_uj06v"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wjauc"]
+atlas = ExtResource("1_b63rd")
+region = Rect2(543, 288, 64, 64)
+
+[sub_resource type="LabelSettings" id="LabelSettings_wjauc"]
+font = ExtResource("2_uj06v")
+font_size = 10
+font_color = Color(0.3149501, 0.8663206, 1.6714094e-06, 1)
+outline_color = Color(1, 0, 0, 1)
+
+[node name="Tests" type="Node2D" unique_id=1598115285]
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1286345697]
+offset_right = 40.0
+offset_bottom = 40.0
+texture = SubResource("AtlasTexture_wjauc")
+
+[node name="Label" type="Label" parent="TextureRect" unique_id=112921259]
+custom_minimum_size = Vector2(64, 64)
+clip_contents = true
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+text = "New Power Generator available."
+label_settings = SubResource("LabelSettings_wjauc")
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3

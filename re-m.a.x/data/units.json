@@ -1,0 +1,3201 @@
+{
+ "_source": "Werte aus ATTRIBS (MAX.RES, M.A.X. 1996). Erzeugt mit tools/attribs2json.py, danach von Hand gepflegt.",
+ "units": {
+  "comm_tower": {
+   "original_name": "COMM_TOWER",
+   "res_name": "COMMTWR",
+   "name": "UNIT_COMM_TOWER",
+   "portrait": "P_TRANSP",
+   "description": "UNIT_COMM_TOWER_DESC",
+   "gender": 2,
+   "animation": {
+	"file": "comm_tower.png",
+	"frame_ms": 71
+   },
+   "slab": "large",
+   "connector_frame": 2,
+   "shadow_cell": 192,
+   "built_by": "constructor",
+   "size": 2,
+   "turns_to_build": 12,
+   "hit_points": 56,
+   "armor": 8,
+   "scan": 3,
+   "storage": 0,
+   "sounds": {
+	"building": {
+	 "file": "monop17.wav",
+	 "volume": 60
+	},
+	"hit": {
+	 "file": "hitlarge.wav",
+	 "volume": 60
+	},
+	"explode": {
+	 "file": "explbld2.wav",
+	 "volume": 80
+	},
+	"power_on": {
+	 "file": "monop17.wav",
+	 "volume": 60
+	},
+	"power_off": {
+	 "file": "monop18.wav",
+	 "volume": 60
+	}
+   }
+  },
+  "power_station": {
+   "original_name": "POWER_STN",
+   "res_name": "POWERSTN",
+   "name": "UNIT_POWER_STATION",
+   "portrait": "P_POWSTN",
+   "description": "UNIT_POWER_STATION_DESC",
+   "gender": 2,
+   "slab": "large",
+   "connector_frame": 2,
+   "shadow_cell": 256,
+   "built_by": "constructor",
+   "animation": {
+	"file": "power_station.png",
+	"frame_ms": 71
+   },
+   "size": 2,
+   "turns_to_build": 12,
+   "hit_points": 56,
+   "armor": 8,
+   "scan": 3,
+   "storage": 0,
+   "sounds": {
+	"building": {
+	 "file": "powgn17.wav",
+	 "volume": 80
+	},
+	"hit": {
+	 "file": "hitlarge.wav",
+	 "volume": 60
+	},
+	"explode": {
+	 "file": "explbuld.wav",
+	 "volume": 80
+	},
+	"power_on": {
+	 "file": "powgn17.wav",
+	 "volume": 80
+	},
+	"power_off": {
+	 "file": "powgn18.wav",
+	 "volume": 80
+	}
+   }
+  },
+  "power_generator": {
+   "original_name": "POWER_GEN",
+   "res_name": "POWGEN",
+   "name": "UNIT_POWER_GENERATOR",
+   "connector_frame": 2,
+   "gender": 1,
+   "built_by": "engineer",
+   "portrait": "P_POWGEN",
+   "description": "UNIT_POWER_GENERATOR_DESC",
+   "animation": {
+	"file": "power_generator.png",
+	"frame_ms": 71
+   },
+   "size": 1,
+   "slab": "small",
+   "turns_to_build": 4,
+   "hit_points": 14,
+   "armor": 8,
+   "scan": 3,
+   "storage": 0,
+   "sounds": {
+	"building": {
+	 "file": "powgn17.wav",
+	 "volume": 40
+	},
+	"hit": {
+	 "file": "hitlarge.wav",
+	 "volume": 60
+	},
+	"explode": {
+	 "file": "bldexplg.wav",
+	 "volume": 80
+	},
+	"power_on": {
+	 "file": "powgn17.wav",
+	 "volume": 40
+	},
+	"power_off": {
+	 "file": "powgn18.wav",
+	 "volume": 40
+	}
+   }
+  },
+  "barracks": {
+   "original_name": "BARRACKS",
+   "res_name": "BARRACKS",
+   "name": "UNIT_BARRACKS",
+   "portrait": "P_BARRCK",
+   "description": "UNIT_BARRACKS_DESC",
+   "gender": 2,
+   "animation": {
+	"file": "barracks.png",
+	"frame_ms": 71
+   },
+   "slab": "large",
+   "connector_frame": 2,
+   "shadow_cell": 192,
+   "built_by": "constructor",
+   "size": 2,
+   "turns_to_build": 5,
+   "hit_points": 56,
+   "armor": 12,
+   "scan": 3,
+   "storage": 12,
+   "sounds": {
+	"building": {
+	 "file": "barra17.wav",
+	 "volume": 60
+	},
+	"hit": {
+	 "file": "hitlarge.wav",
+	 "volume": 60
+	},
+	"explode": {
+	 "file": "expbuld6.wav",
+	 "volume": 80
+	},
+	"power_on": {
+	 "file": "barra17.wav",
+	 "volume": 60
+	},
+	"power_off": {
+	 "file": "barra18.wav",
+	 "volume": 60
+	}
+   }
+  },
+  "shield_generator": {
+   "original_name": "SHIELD_GEN",
+   "res_name": "SHIELDGN",
+   "name": "UNIT_SHIELD_GENERATOR",
+   "sprite_cell": 128,
+   "connector_frame": 2,
+   "slab": "large",
+   "portrait": "P_SHIELD",
+   "description": "UNIT_SHIELD_GENERATOR_DESC",
+   "size": 2,
+   "turns_to_build": 30,
+   "hit_points": 56,
+   "armor": 8,
+   "scan": 3,
+   "storage": 0,
+   "sounds": {
+	"building": {
+	 "file": "goldr17.wav",
+	 "volume": 60
+	},
+	"hit": {
+	 "file": "hitlarge.wav",
+	 "volume": 60
+	},
+	"explode": {
+	 "file": "explbuld.wav",
+	 "volume": 80
+	},
+	"power_on": {
+	 "file": "goldr17.wav",
+	 "volume": 60
+	},
+	"power_off": {
+	 "file": "goldr18.wav",
+	 "volume": 60
+	}
+   }
+  },
+  "radar": {
+   "original_name": "RADAR",
+   "res_name": "RADAR",
+   "name": "UNIT_RADAR",
+   "portrait": "P_RADAR",
+   "description": "UNIT_RADAR_DESC",
+   "animation": {
+	"file": "radar.png",
+	"frame_ms": 71
+   },
+   "slab": "small",
+   "connector_frame": 16,
+   "sprite_cell": 128,
+   "idle_frames": 16,
+   "built_by": "engineer",
+   "size": 1,
+   "turns_to_build": 9,
+   "hit_points": 24,
+   "armor": 8,
+   "scan": 18,
+   "storage": 0,
+   "sounds": {
+	"building": {
+	 "file": "radar13.wav",
+	 "volume": 40
+	},
+	"explode": {
+	 "file": "bldexplg.wav",
+	 "volume": 80
+	}
+   }
+  },
+  "storage_unit": {
+   "original_name": "SMALL STORAGE",
+   "res_name": "ADUMP",
+   "name": "UNIT_STORAGE_UNIT",
+   "gender": 2,
+   "portrait": "P_SMSTOR",
+   "description": "UNIT_STORAGE_UNIT_DESC",
+   "shadow_cell": 192,
+   "animation": {
+	"file": "storage_unit.png",
+	"frame_ms": 71
+   },
+   "slab": "small",
+   "connector_frame": 2,
+   "built_by": "engineer",
+   "size": 1,
+   "turns_to_build": 2,
+   "hit_points": 14,
+   "armor": 8,
+   "scan": 3,
+   "storage": 50,
+   "cargo": "raw",
+   "sounds": {
+	"hit": {
+	 "file": "hitsmal.wav",
+	 "volume": 60
+	},
+	"explode": {
+	 "file": "bldexplg.wav",
+	 "volume": 80
+	}
+   }
+  },
+  "fuel_tank": {
+   "original_name": "SMALL FUEL_TANK",
+   "res_name": "FDUMP",
+   "name": "UNIT_FUEL_TANK",
+   "gender": 1,
+   "portrait": "P_SMFUEL",
+   "description": "UNIT_FUEL_TANK_DESC",
+   "animation": {
+	"file": "fuel_tank.png",
+	"frame_ms": 71
+   },
+   "slab": "small",
+   "connector_frame": 2,
+   "built_by": "engineer",
+   "size": 1,
+   "turns_to_build": 2,
+   "hit_points": 14,
+   "armor": 8,
+   "scan": 3,
+   "storage": 50,
+   "cargo": "fuel",
+   "sounds": {
+	"hit": {
+	 "file": "hitsmal.wav",
+	 "volume": 60
+	},
+	"explode": {
+	 "file": "expllrge.wav",
+	 "volume": 80
+	}
+   }
+  },
+  "gold_vault": {
+   "original_name": "SMALL GOLD VAULT",
+   "res_name": "GOLDSM",
+   "name": "UNIT_GOLD_VAULT",
+   "gender": 1,
+   "portrait": "P_SMVLT",
+   "description": "UNIT_GOLD_VAULT_DESC",
+   "animation": {
+	"file": "gold_vault.png",
+	"frame_ms": 71
+   },
+   "slab": "small",
+   "connector_frame": 2,
+   "built_by": "engineer",
+   "size": 1,
+   "turns_to_build": 2,
+   "hit_points": 14,
+   "armor": 8,
+   "scan": 3,
+   "storage": 50,
+   "cargo": "gold",
+   "sounds": {
+	"hit": {
+	 "file": "hitsmal.wav",
+	 "volume": 60
+	},
+	"explode": {
+	 "file": "bldexplg.wav",
+	 "volume": 80
+	}
+   }
+  },
+  "depot": {
+   "original_name": "DEPOT",
+   "res_name": "DEPOT",
+   "name": "UNIT_DEPOT",
+   "portrait": "P_DEPOT",
+   "description": "UNIT_DEPOT_DESC",
+   "animation": {
+	"file": "depot.png",
+	"frame_ms": 71
+   },
+   "slab": "large",
+   "connector_frame": 2,
+   "built_by": "constructor",
+   "size": 2,
+   "turns_to_build": 6,
+   "hit_points": 56,
+   "armor": 12,
+   "scan": 3,
+   "storage": 12,
+   "sounds": {
+	"hit": {
+	 "file": "hitlarge.wav",
+	 "volume": 60
+	},
+	"explode": {
+	 "file": "expbuld6.wav",
+	 "volume": 80
+	}
+   }
+  },
+  "hangar": {
+   "original_name": "HANGAR",
+   "res_name": "HANGAR",
+   "name": "UNIT_HANGAR",
+   "portrait": "P_HANGAR",
+   "description": "UNIT_HANGAR_DESC",
+   "shadow_cell": 256,
+   "gender": 1,
+   "animation": {
+	"file": "hangar.png",
+	"frame_ms": 71
+   },
+   "slab": "large",
+   "connector_frame": 2,
+   "built_by": "constructor",
+   "size": 2,
+   "turns_to_build": 8,
+   "hit_points": 56,
+   "armor": 12,
+   "scan": 3,
+   "storage": 12,
+   "sounds": {
+	"building": {
+	 "file": "hangr17.wav",
+	 "volume": 60
+	},
+	"hit": {
+	 "file": "hitlarge.wav",
+	 "volume": 60
+	},
+	"explode": {
+	 "file": "expbuld6.wav",
+	 "volume": 80
+	},
+	"power_on": {
+	 "file": "hangr17.wav",
+	 "volume": 60
+	},
+	"power_off": {
+	 "file": "hangr18.wav",
+	 "volume": 60
+	}
+   }
+  },
+  "dock": {
+   "original_name": "DOCK",
+   "res_name": "DOCK",
+   "name": "UNIT_DOCK",
+   "portrait": "P_DOCK",
+   "description": "UNIT_DOCK_DESC",
+   "animation": {
+	"file": "dock.png",
+	"frame_ms": 71
+   },
+   "build_on": "water",
+   "connector_frame": 2,
+   "built_by": "constructor",
+   "size": 2,
+   "turns_to_build": 6,
+   "hit_points": 56,
+   "armor": 12,
+   "scan": 3,
+   "storage": 6,
+   "sounds": {
+	"building": {
+	 "file": "dock17.wav",
+	 "volume": 60
+	},
+	"hit": {
+	 "file": "hitlarge.wav",
+	 "volume": 60
+	},
+	"explode": {
+	 "file": "cbldexp1.wav",
+	 "volume": 80
+	},
+	"power_on": {
+	 "file": "dock17.wav",
+	 "volume": 60
+	},
+	"power_off": {
+	 "file": "dock18.wav",
+	 "volume": 60
+	}
+   }
+  },
+  "connector": {
+   "original_name": "CONNECTOR_4W",
+   "res_name": "CNCT_4W",
+   "name": "UNIT_CONNECTOR",
+   "gender": 2,
+   "portrait": "P_CONNEC",
+   "description": "UNIT_CONNECTOR_DESC",
+   "animation": {
+	"file": "connector.png",
+	"frame_ms": 71
+   },
+   "connector": true,
+   "connector_frame": 2,
+   "built_by": "engineer",
+   "size": 1,
+   "turns_to_build": 1,
+   "hit_points": 14,
+   "armor": 8,
+   "scan": 1,
+   "storage": 0
+  },
+  "road": {
+   "original_name": "ROAD",
+   "res_name": "ROAD",
+   "name": "UNIT_ROAD",
+   "gender": 2,
+   "portrait": "P_ROAD",
+   "description": "UNIT_ROAD_DESC",
+   "animation": {
+	"file": "road.png",
+	"frame_ms": 71
+   },
+   "ground_cover": true,
+   "built_by": "engineer",
+   "size": 1,
+   "turns_to_build": 1,
+   "hit_points": 2,
+   "armor": 0,
+   "scan": 0,
+   "storage": 0
+  },
+  "landing_pad": {
+   "original_name": "LANDING_PAD",
+   "res_name": "LANDPAD",
+   "name": "UNIT_LANDING_PAD",
+   "portrait": "P_LANDPD",
+   "description": "UNIT_LANDING_PAD_DESC",
+   "gender": 2,
+   "ground_cover": true,
+   "sprite_cell": 128,
+   "built_by": "engineer",
+   "size": 1,
+   "turns_to_build": 2,
+   "hit_points": 14,
+   "armor": 8,
+   "scan": 3,
+   "storage": 0,
+   "sounds": {
+	"hit": {
+	 "file": "hitsmal.wav",
+	 "volume": 60
+	},
+	"explode": {
+	 "file": "bldexplg.wav",
+	 "volume": 80
+	}
+   }
+  },
+  "shipyard": {
+   "original_name": "SHIPYARD",
+   "res_name": "SHIPYARD",
+   "name": "UNIT_SHIPYARD",
+   "portrait": "P_SHIPYD",
+   "description": "UNIT_SHIPYARD_DESC",
+   "shadow_cell": 256,
+   "gender": 2,
+   "animation": {"file": "shipyard.png", "frame_ms": 71},
+   "connector_frame": 2,
+   "build_on": "water",
+   "built_by": "constructor",
+   "size": 2,
+   "turns_to_build": 20,
+   "hit_points": 56,
+   "armor": 8,
+   "scan": 3,
+   "storage": 0,
+   "sounds": {
+	"building": {
+	 "file": "sunit17.wav",
+	 "volume": 60
+	},
+	"hit": {
+	 "file": "hitlarge.wav",
+	 "volume": 60
+	},
+	"explode": {
+	 "file": "cbldexp2.wav",
+	 "volume": 80
+	},
+	"power_on": {
+	 "file": "sunit17.wav",
+	 "volume": 60
+	},
+	"power_off": {
+	 "file": "sunit18.wav",
+	 "volume": 60
+	}
+   }
+  },
+  "light_vehicle_plant": {
+   "original_name": "LIGHT_UNIT_PLANT",
+   "res_name": "LIGHTPLT",
+   "name": "UNIT_LIGHT_VEHICLE_PLANT",
+   "gender": 2,
+   "animation": {
+	"file": "light_vehicle_plant.png",
+	"frame_ms": 71
+   },
+   "slab": "large",
+   "connector_frame": 2,
+   "portrait": "P_LGHTPL",
+   "description": "UNIT_LIGHT_VEHICLE_PLANT_DESC",
+   "built_by": "constructor",
+   "size": 2,
+   "turns_to_build": 10,
+   "hit_points": 56,
+   "armor": 8,
+   "scan": 3,
+   "storage": 0,
+   "sounds": {
+	"building": {
+	 "file": "lvp17.wav",
+	 "volume": 60
+	},
+	"hit": {
+	 "file": "hitlarge.wav",
+	 "volume": 60
+	},
+	"explode": {
+	 "file": "explbld1.wav",
+	 "volume": 80
+	},
+	"power_on": {
+	 "file": "lvp17.wav",
+	 "volume": 60
+	},
+	"power_off": {
+	 "file": "lvp18.wav",
+	 "volume": 60
+	}
+   }
+  },
+  "heavy_vehicle_plant": {
+   "original_name": "LAND_UNIT_PLANT",
+   "res_name": "LANDPLT",
+   "name": "UNIT_HEAVY_VEHICLE_PLANT",
+   "gender": 2,
+   "animation": {
+	"file": "heavy_vehicle_plant.png",
+	"frame_ms": 71
+   },
+   "slab": "large",
+   "connector_frame": 2,
+   "portrait": "P_HVYPLT",
+   "description": "UNIT_HEAVY_VEHICLE_PLANT_DESC",
+   "built_by": "constructor",
+   "size": 2,
+   "turns_to_build": 20,
+   "hit_points": 56,
+   "armor": 8,
+   "scan": 3,
+   "storage": 0,
+   "sounds": {
+	"building": {
+	 "file": "hvp17.wav",
+	 "volume": 60
+	},
+	"hit": {
+	 "file": "hitlarge.wav",
+	 "volume": 60
+	},
+	"explode": {
+	 "file": "expbuld5.wav",
+	 "volume": 80
+	},
+	"power_on": {
+	 "file": "hvp17.wav",
+	 "volume": 60
+	},
+	"power_off": {
+	 "file": "hvp18.wav",
+	 "volume": 60
+	}
+   }
+  },
+  "support_plant": {
+   "original_name": "SUPPORT_PLANT",
+   "res_name": "SUPRTPLT",
+   "name": "UNIT_SUPPORT_PLANT",
+   "sprite_cell": 128,
+   "connector_frame": 2,
+   "slab": "large",
+   "portrait": "P_LIFESP",
+   "size": 2,
+   "turns_to_build": 15,
+   "hit_points": 56,
+   "armor": 8,
+   "scan": 3,
+   "storage": 0
+  },
+  "air_unit_plant": {
+   "original_name": "AIR_UNIT_PLANT",
+   "res_name": "AIRPLT",
+   "name": "UNIT_AIR_UNIT_PLANT",
+   "portrait": "P_AIRPLT",
+   "description": "UNIT_AIR_UNIT_PLANT_DESC",
+   "gender": 2,
+   "animation": {"file": "air_unit_plant.png", "frame_ms": 71},
+   "slab": "large",
+   "connector_frame": 2,
+   "sounds": {"building": {"file": "aunit17.wav", "volume": 60}, "hit": {"file": "hitlarge.wav", "volume": 60}, "explode": {"file": "explbld1.wav", "volume": 80}, "power_on": {"file": "aunit17.wav", "volume": 60}, "power_off": {"file": "aunit18.wav", "volume": 60}},
+   "built_by": "constructor",
+   "size": 2,
+   "turns_to_build": 20,
+   "hit_points": 56,
+   "armor": 8,
+   "scan": 3,
+   "storage": 0,
+   "sounds": {
+	"building": {
+	 "file": "aunit17.wav",
+	 "volume": 60
+	},
+	"hit": {
+	 "file": "hitlarge.wav",
+	 "volume": 60
+	},
+	"explode": {
+	 "file": "explbld1.wav",
+	 "volume": 80
+	},
+	"power_on": {
+	 "file": "aunit17.wav",
+	 "volume": 60
+	},
+	"power_off": {
+	 "file": "aunit18.wav",
+	 "volume": 60
+	}
+   }
+  },
+  "habitat": {
+   "original_name": "HABITAT",
+   "res_name": "HABITAT",
+   "name": "UNIT_HABITAT",
+   "portrait": "P_HABITA",
+   "description": "UNIT_HABITAT_DESC",
+   "gender": 2,
+   "animation": {
+	"file": "habitat.png",
+	"frame_ms": 71
+   },
+   "slab": "large",
+   "connector_frame": 2,
+   "shadow_cell": 256,
+   "built_by": "constructor",
+   "size": 2,
+   "turns_to_build": 10,
+   "hit_points": 56,
+   "armor": 8,
+   "scan": 3,
+   "storage": 0,
+   "sounds": {
+	"hit": {
+	 "file": "hitlarge.wav",
+	 "volume": 60
+	},
+	"explode": {
+	 "file": "explbld2.wav",
+	 "volume": 80
+	}
+   }
+  },
+  "research_center": {
+   "original_name": "RESEARCH_CENTER",
+   "res_name": "RESEARCH",
+   "name": "UNIT_RESEARCH_CENTER",
+   "portrait": "P_RESEAR",
+   "description": "UNIT_RESEARCH_CENTER_DESC",
+   "animation": {
+	"file": "research_center.png",
+	"frame_ms": 71
+   },
+   "slab": "large",
+   "connector_frame": 2,
+   "shadow_cell": 256,
+   "built_by": "constructor",
+   "size": 2,
+   "turns_to_build": 12,
+   "hit_points": 56,
+   "armor": 8,
+   "scan": 3,
+   "storage": 0,
+   "sounds": {
+	"building": {
+	 "file": "resear17.wav",
+	 "volume": 60
+	},
+	"hit": {
+	 "file": "hitlarge.wav",
+	 "volume": 60
+	},
+	"explode": {
+	 "file": "explbld2.wav",
+	 "volume": 80
+	},
+	"power_on": {
+	 "file": "resear17.wav",
+	 "volume": 60
+	},
+	"power_off": {
+	 "file": "resear18.wav",
+	 "volume": 60
+	}
+   }
+  },
+  "eco_sphere": {
+   "original_name": "GREEN HOUSE",
+   "res_name": "GREENHSE",
+   "name": "UNIT_ECO_SPHERE",
+   "portrait": "P_GREENH",
+   "description": "UNIT_ECO_SPHERE_DESC",
+   "gender": 2,
+   "animation": {
+	"file": "eco_sphere.png",
+	"frame_ms": 71
+   },
+   "slab": "large",
+   "connector_frame": 2,
+   "shadow_cell": 192,
+   "built_by": "constructor",
+   "size": 2,
+   "turns_to_build": 10,
+   "hit_points": 56,
+   "armor": 8,
+   "scan": 3,
+   "storage": 0,
+   "sounds": {
+		"building": {"file": "hvp17.wav", "volume": 60},
+		"power_on": {"file": "hvp17.wav", "volume": 60},
+		"power_off": {"file": "hvp18.wav", "volume": 60},
+	"hit": {
+	 "file": "hitlarge.wav",
+	 "volume": 60
+	},
+	"explode": {
+	 "file": "expbuld6.wav",
+	 "volume": 80
+	}
+   }
+  },
+  "launch_pad": {
+   "res_name": "LAUNCHPD",
+   "name": "UNIT_LAUNCH_PAD",
+   "portrait": "P_LAUNCH",
+   "description": "UNIT_LAUNCH_PAD_DESC",
+   "gender": 1,
+   "slab": "large",
+   "connector_frame": 2,
+   "built_by": "constructor",
+   "size": 2,
+   "turns_to_build": 20,
+   "hit_points": 56,
+   "armor": 8,
+   "scan": 3,
+   "storage": 0,
+   "sounds": {
+	"building": {"file": "hvp17.wav", "volume": 60},
+	"power_on": {"file": "hvp17.wav", "volume": 60},
+	"power_off": {"file": "hvp18.wav", "volume": 60},
+	"hit": {"file": "hitlarge.wav", "volume": 60},
+	"explode": {"file": "expbuld5.wav", "volume": 80}
+   }
+  },
+  "satellite_rocket": {
+   "res_name": "SATROCKT",
+   "name": "UNIT_SATELLITE_ROCKET",
+   "portrait": "P_SATROC",
+   "description": "UNIT_SATELLITE_ROCKET_DESC",
+   "gender": 2,
+   "sprite_cell": 64,
+   "built_by": "launch_pad",
+   "fixed_turns": true,
+   "size": 1,
+   "turns_to_build": 10,
+   "hit_points": 10,
+   "armor": 0,
+   "scan": 0,
+   "storage": 0
+  },
+  "recreation_center": {
+   "original_name": "REC CENTER",
+   "res_name": "RECCENTR",
+   "name": "UNIT_RECREATION_CENTER",
+   "sprite_cell": 128,
+   "connector_frame": 2,
+   "slab": "large",
+   "portrait": "P_RECCTR",
+   "size": 2,
+   "turns_to_build": 10,
+   "hit_points": 56,
+   "armor": 6,
+   "scan": 3,
+   "storage": 0
+  },
+  "training_hall": {
+   "original_name": "TRAINING HALL",
+   "res_name": "TRAINHAL",
+   "name": "UNIT_TRAINING_HALL",
+   "portrait": "P_TRNHLL",
+   "description": "UNIT_TRAINING_HALL_DESC",
+   "gender": 2,
+   "animation": {"file": "training_hall.png", "frame_ms": 71},
+   "slab": "large",
+   "connector_frame": 2,
+   "built_by": "constructor",
+   "size": 2,
+   "turns_to_build": 10,
+   "hit_points": 56,
+   "armor": 8,
+   "scan": 3,
+   "storage": 0,
+   "sounds": {
+	"building": {
+	 "file": "train17.wav",
+	 "volume": 60
+	},
+	"hit": {
+	 "file": "hitlarge.wav",
+	 "volume": 60
+	},
+	"explode": {
+	 "file": "expbuld5.wav",
+	 "volume": 80
+	},
+	"power_on": {
+	 "file": "train17.wav",
+	 "volume": 60
+	},
+	"power_off": {
+	 "file": "train18.wav",
+	 "volume": 60
+	}
+   }
+  },
+  "water_platform": {
+   "original_name": "SEA RIG",
+   "res_name": "WTRPLTFM",
+   "name": "UNIT_WATER_PLATFORM",
+   "gender": 2,
+   "portrait": "P_WATER",
+   "description": "UNIT_WATER_PLATFORM_DESC",
+   "animation": {
+	"file": "water_platform.png",
+	"frame_ms": 71
+   },
+   "ground_cover": true,
+   "built_by": "engineer",
+   "size": 1,
+   "turns_to_build": 1,
+   "hit_points": 10,
+   "armor": 6,
+   "scan": 1,
+   "storage": 0,
+   "sounds": {
+	"explode": {
+	 "file": "eplowet1.wav",
+	 "volume": 80
+	}
+   }
+  },
+  "gun_turret": {
+   "original_name": "GUN TURRET",
+   "res_name": "GUNTURRT",
+   "name": "UNIT_GUN_TURRET",
+   "portrait": "P_GUNTUR",
+   "description": "UNIT_GUN_TURRET_DESC",
+   "gender": 1,
+   "animation": {
+	"file": "gun_turret.png",
+	"frame_ms": 71
+   },
+   "slab": "small",
+   "connector_frame": 1,
+   "sprite_cell": 128,
+   "sprite_rows": ["body", "turret", "turret_fire"],
+   "built_by": "engineer",
+   "size": 1,
+   "turns_to_build": 4,
+   "hit_points": 24,
+   "armor": 12,
+   "scan": 4,
+   "storage": 0,
+   "weapon": {
+	"attack": 16,
+	"range": 6,
+	"shots": 2,
+	"ammo": 14,
+	"blast_radius": 0,
+	"move_and_fire": false,
+	"targets": ["land", "sea", "building"]
+   },
+   "sounds": {
+	"fire": {
+	 "file": "fgun14.wav",
+	 "volume": 60
+	},
+	"explode": {
+	 "file": "bldexplg.wav",
+	 "volume": 80
+	}
+   }
+  },
+  "anti_aircraft": {
+   "original_name": "ANTI_AIRCRAFT",
+   "res_name": "ANTIAIR",
+   "name": "UNIT_ANTI_AIRCRAFT",
+   "portrait": "P_FXAA",
+   "description": "UNIT_ANTI_AIRCRAFT_DESC",
+   "gender": 2,
+   "animation": {
+	"file": "anti_aircraft.png",
+	"frame_ms": 71
+   },
+   "slab": "small",
+   "connector_frame": 1,
+   "sprite_cell": 128,
+   "sprite_rows": ["body", "turret", "turret_fire", "turret_fire2"],
+   "built_by": "engineer",
+   "size": 1,
+   "turns_to_build": 6,
+   "hit_points": 24,
+   "armor": 8,
+   "scan": 4,
+   "storage": 0,
+   "weapon": {
+	"attack": 16,
+	"range": 8,
+	"shots": 2,
+	"ammo": 20,
+	"blast_radius": 0,
+	"move_and_fire": false,
+	"targets": ["air"]
+   },
+   "sounds": {
+	"fire": {
+	 "file": "fanti14.wav",
+	 "volume": 60
+	},
+	"explode": {
+	 "file": "bldexplg.wav",
+	 "volume": 80
+	}
+   }
+  },
+  "artillery_turret": {
+   "original_name": "ARTILLERY TURRET",
+   "res_name": "ARTYTRRT",
+   "name": "UNIT_ARTILLERY_TURRET",
+   "portrait": "P_ARTYTR",
+   "description": "UNIT_ARTILLERY_TURRET_DESC",
+   "gender": 2,
+   "animation": {
+	"file": "artillery_turret.png",
+	"frame_ms": 71
+   },
+   "slab": "small",
+   "connector_frame": 1,
+   "sprite_cell": 128,
+   "sprite_rows": ["body", "turret", "turret_fire"],
+   "built_by": "engineer",
+   "size": 1,
+   "turns_to_build": 8,
+   "hit_points": 24,
+   "armor": 9,
+   "scan": 4,
+   "storage": 0,
+   "weapon": {
+	"attack": 18,
+	"range": 8,
+	"shots": 2,
+	"ammo": 16,
+	"blast_radius": 0,
+	"move_and_fire": false,
+	"targets": ["land", "sea", "building"]
+   },
+   "sounds": {
+	"fire": {
+	 "file": "farty14.wav",
+	 "volume": 60
+	},
+	"explode": {
+	 "file": "bldexplg.wav",
+	 "volume": 80
+	}
+   }
+  },
+  "missile_turret": {
+   "original_name": "FIXED MISSILE LAUNCHER",
+   "res_name": "ANTIMSSL",
+   "name": "UNIT_MISSILE_TURRET",
+   "portrait": "P_FXROCK",
+   "description": "UNIT_MISSILE_TURRET_DESC",
+   "gender": 1,
+   "animation": {
+	"file": "missile_turret.png",
+	"frame_ms": 71
+   },
+   "slab": "small",
+   "connector_frame": 1,
+   "sprite_cell": 128,
+   "sprite_rows": ["body", "turret", "turret_fire"],
+   "built_by": "engineer",
+   "size": 1,
+   "turns_to_build": 12,
+   "hit_points": 24,
+   "armor": 6,
+   "scan": 4,
+   "storage": 0,
+   "weapon": {
+	"attack": 28,
+	"range": 11,
+	"shots": 1,
+	"ammo": 10,
+	"blast_radius": 0,
+	"projectile": "rocket",
+	"move_and_fire": false,
+	"targets": ["land", "sea", "building"]
+   },
+   "sounds": {
+	"fire": {
+	 "file": "mislfire.wav",
+	 "volume": 60
+	},
+	"explode": {
+	 "file": "bldexplg.wav",
+	 "volume": 80
+	}
+   }
+  },
+  "concrete_block": {
+   "original_name": "BLOCK",
+   "res_name": "BLOCK",
+   "name": "UNIT_CONCRETE_BLOCK",
+   "portrait": "P_BLOCK",
+   "description": "UNIT_CONCRETE_BLOCK_DESC",
+   "gender": 1,
+   "animation": {
+	"file": "concrete_block.png",
+	"frame_ms": 71
+   },
+   "connector_frame": 2,
+   "sprite_cell": 128,
+   "variants": 2,
+   "built_by": "engineer",
+   "size": 1,
+   "turns_to_build": 1,
+   "hit_points": 24,
+   "armor": 16,
+   "scan": 1,
+   "storage": 0,
+   "sounds": {
+	"explode": {
+	 "file": "block16.wav",
+	 "volume": 80
+	}
+   }
+  },
+  "bridge": {
+   "original_name": "BRIDGE",
+   "res_name": "BRIDGE",
+   "name": "UNIT_BRIDGE",
+   "gender": 2,
+   "portrait": "P_BRIDGE",
+   "description": "UNIT_BRIDGE_DESC",
+   "animation": {
+	"file": "bridge.png",
+	"frame_ms": 71
+   },
+   "ground_cover": true,
+   "sprite_cell": 80,
+   "built_by": "engineer",
+   "size": 1,
+   "turns_to_build": 1,
+   "hit_points": 20,
+   "armor": 8,
+   "scan": 1,
+   "storage": 0,
+   "sounds": {
+	"explode": {
+	 "file": "eplowet1.wav",
+	 "volume": 80
+	}
+   }
+  },
+  "mining_station": {
+   "original_name": "MINING_STATION",
+   "res_name": "MININGST",
+   "name": "UNIT_MINING_STATION",
+   "connector_frame": 16,
+   "gender": 0,
+   "built_by": "constructor",
+   "portrait": "P_MINING",
+   "description": "UNIT_MINING_STATION_DESC",
+   "animation": {
+	"file": "mining_station.png",
+	"frame_ms": 71
+   },
+   "size": 2,
+   "frames_per_clan": 2,
+   "slab": "large",
+   "turns_to_build": 12,
+   "hit_points": 56,
+   "armor": 8,
+   "scan": 3,
+   "storage": 25,
+   "cargo": "raw",
+   "sounds": {
+	"building": {
+	 "file": "mstat17.wav",
+	 "volume": 60
+	},
+	"hit": {
+	 "file": "hitlarge.wav",
+	 "volume": 60
+	},
+	"explode": {
+	 "file": "explbld1.wav",
+	 "volume": 80
+	},
+	"power_on": {
+	 "file": "mstat17.wav",
+	 "volume": 60
+	},
+	"power_off": {
+	 "file": "mstat18.wav",
+	 "volume": 60
+	}
+   }
+  },
+  "land_mine": {
+   "original_name": "LAND MINE",
+   "res_name": "LANDMINE",
+   "name": "UNIT_LAND_MINE",
+   "portrait": "P_LANDMN",
+   "description": "UNIT_LAND_MINE_DESC",
+   "gender": 2,
+   "ground_cover": true,
+   "size": 1,
+   "turns_to_build": 1,
+   "hit_points": 2,
+   "armor": 0,
+   "scan": 1,
+   "storage": 0,
+   "weapon": {
+	"attack": 28,
+	"range": 0,
+	"shots": 0,
+	"ammo": 0,
+	"blast_radius": 0,
+	"move_and_fire": false,
+	"targets": ["land", "sea"]
+   }
+  },
+  "sea_mine": {
+   "original_name": "SEA MINE",
+   "res_name": "SEAMINE",
+   "name": "UNIT_SEA_MINE",
+   "portrait": "P_SEAMIN",
+   "description": "UNIT_SEA_MINE_DESC",
+   "gender": 2,
+   "ground_cover": true,
+   "size": 1,
+   "turns_to_build": 1,
+   "hit_points": 2,
+   "armor": 0,
+   "scan": 1,
+   "storage": 0,
+   "weapon": {
+	"attack": 28,
+	"range": 0,
+	"shots": 0,
+	"ammo": 0,
+	"blast_radius": 0,
+	"move_and_fire": false,
+	"targets": ["land", "sea"]
+   },
+   "sounds": {
+	"explode": {
+	 "file": "cmine16.wav",
+	 "volume": 80
+	}
+   }
+  },
+  "master_builder": {
+   "original_name": "MASTER_UNIT",
+   "name": "UNIT_MASTER_BUILDER",
+   "size": 1,
+   "turns_to_build": 15,
+   "hit_points": 24,
+   "armor": 10,
+   "scan": 3,
+   "storage": 0,
+   "movement": {
+	"points": 6,
+	"fuel": 90,
+	"terrain": "land"
+   }
+  },
+  "constructor": {
+   "original_name": "CONSTRUCTOR",
+   "res_name": "CONSTRCT",
+   "name": "UNIT_CONSTRUCTOR",
+   "built_by": "heavy_vehicle_plant",
+   "portrait": "P_CONTRC",
+   "armory": "A_CONTRC",
+   "description": "UNIT_CONSTRUCTOR_DESC",
+   "gender": 1,
+   "animation": {
+	"file": "constructor.png",
+	"frame_ms": 71
+   },
+   "sprite_cell": 128,
+   "sprite_rows": ["body", "water", "build", "build", "build"],
+   "size": 1,
+   "turns_to_build": 8,
+   "hit_points": 24,
+   "armor": 6,
+   "scan": 3,
+   "storage": 60,
+   "cargo": "raw",
+   "movement": {
+	"points": 6,
+	"fuel": 50,
+	"terrain": "amphibious",
+	"surfaces": ["land", "coast", "water"]
+   },
+   "sounds": {
+	"idle": {
+	 "file": "const1.wav",
+	 "volume": 20
+	},
+	"idle_water": {
+	 "file": "const2.wav",
+	 "volume": 20
+	},
+	"drive": {
+	 "file": "const5.wav",
+	 "volume": 60
+	},
+	"drive_water": {
+	 "file": "const6.wav",
+	 "volume": 60
+	},
+	"stop": {
+	 "file": "const7.wav",
+	 "volume": 60
+	},
+	"stop_water": {
+	 "file": "const8.wav",
+	 "volume": 60
+	},
+	"building": {
+	 "file": "mastr17.wav",
+	 "volume": 60
+	},
+	"hit": {
+	 "file": "hitlarge.wav",
+	 "volume": 60
+	},
+	"explode": {
+	 "file": "expllrge.wav",
+	 "volume": 80
+	}
+   }
+  },
+  "scout": {
+   "original_name": "SCOUT",
+   "res_name": "SCOUT",
+   "name": "UNIT_SCOUT",
+   "built_by": "light_vehicle_plant",
+   "portrait": "P_SCOUT",
+   "armory": "A_SCOUT",
+   "description": "UNIT_SCOUT_DESC",
+   "gender": 1,
+   "animation": {
+	"file": "scout.png",
+	"frame_ms": 71
+   },
+   "sprite_cell": 128,
+   "sprite_rows": ["body", "water", "fire", "fire_water"],
+   "size": 1,
+   "turns_to_build": 3,
+   "hit_points": 16,
+   "armor": 4,
+   "scan": 9,
+   "storage": 0,
+   "movement": {
+	"points": 12,
+	"fuel": 95,
+	"terrain": "land",
+	"surfaces": ["land", "coast", "water"]
+   },
+   "weapon": {
+	"attack": 12,
+	"range": 3,
+	"shots": 1,
+	"ammo": 10,
+	"blast_radius": 0,
+	"move_and_fire": true,
+	"targets": ["land", "sea", "building"]
+   },
+   "sounds": {
+	"idle": {
+	 "file": "scout1.wav",
+	 "volume": 20
+	},
+	"idle_water": {
+	 "file": "scout2.wav",
+	 "volume": 20
+	},
+	"drive": {
+	 "file": "scout5.wav",
+	 "volume": 40
+	},
+	"drive_water": {
+	 "file": "scout6.wav",
+	 "volume": 40
+	},
+	"stop": {
+	 "file": "scout7.wav",
+	 "volume": 40
+	},
+	"stop_water": {
+	 "file": "scout8.wav",
+	 "volume": 40
+	}
+   }
+  },
+  "tank": {
+   "original_name": "TANK",
+   "res_name": "TANK",
+   "name": "UNIT_TANK",
+   "built_by": "heavy_vehicle_plant",
+   "portrait": "P_TANK",
+   "armory": "A_TANK",
+   "description": "UNIT_TANK_DESC",
+   "animation": {
+	"file": "tank.png",
+	"frame_ms": 71
+   },
+   "sprite_cell": 128,
+   "sprite_rows": ["body", "turret", "turret_fire"],
+   "turret_offsets": [[0, 7], [-7, 7], [-8, 0], [-8, -7], [0, -8], [6, -8], [7, 0], [7, 6]],
+   "size": 1,
+   "turns_to_build": 4,
+   "hit_points": 24,
+   "armor": 10,
+   "scan": 4,
+   "storage": 0,
+   "movement": {
+	"points": 6,
+	"fuel": 80,
+	"terrain": "land",
+	"surfaces": ["land"]
+   },
+   "weapon": {
+	"attack": 16,
+	"range": 4,
+	"shots": 2,
+	"ammo": 14,
+	"blast_radius": 0,
+	"move_and_fire": false,
+	"targets": ["land", "sea", "building"]
+   },
+   "sounds": {
+	"idle": {
+	 "file": "tank1.wav",
+	 "volume": 20
+	},
+	"drive": {
+	 "file": "tank5.wav",
+	 "volume": 50
+	},
+	"stop": {
+	 "file": "tank7.wav",
+	 "volume": 50
+	},
+	"fire": {
+	 "file": "canfire.wav",
+	 "volume": 60
+	}
+   }
+  },
+  "assault_gun": {
+   "original_name": "ASSUALT GUN",
+   "res_name": "ARTILLRY",
+   "name": "UNIT_ASSAULT_GUN",
+   "built_by": "heavy_vehicle_plant",
+   "portrait": "P_ARTY",
+   "armory": "A_ARTY",
+   "description": "UNIT_ASSAULT_GUN_DESC",
+   "animation": {
+	"file": "assault_gun.png",
+	"frame_ms": 71
+   },
+   "sprite_cell": 128,
+   "sprite_rows": ["body", "fire"],
+   "size": 1,
+   "turns_to_build": 8,
+   "hit_points": 24,
+   "armor": 4,
+   "scan": 5,
+   "storage": 0,
+   "movement": {
+	"points": 12,
+	"fuel": 60,
+	"terrain": "land",
+	"surfaces": ["land"]
+   },
+   "weapon": {
+	"attack": 18,
+	"range": 6,
+	"shots": 2,
+	"ammo": 14,
+	"blast_radius": 0,
+	"move_and_fire": false,
+	"targets": ["land", "sea", "building"]
+   },
+   "sounds": {
+	"fire": {
+	 "file": "asgun14.wav",
+	 "volume": 60
+	}
+   }
+  },
+  "rocket_launcher": {
+   "original_name": "ROCKET LAUNCHER",
+   "res_name": "ROCKTLCH",
+   "name": "UNIT_ROCKET_LAUNCHER",
+   "built_by": "heavy_vehicle_plant",
+   "portrait": "P_ROCKET",
+   "armory": "A_ROCKET",
+   "description": "UNIT_ROCKET_LAUNCHER_DESC",
+   "gender": 1,
+   "animation": {
+	"file": "rocket_launcher.png",
+	"frame_ms": 71
+   },
+   "sprite_cell": 128,
+   "sprite_rows": ["body", "fire"],
+   "size": 1,
+   "turns_to_build": 8,
+   "hit_points": 24,
+   "armor": 4,
+   "scan": 4,
+   "storage": 0,
+   "movement": {
+	"points": 6,
+	"fuel": 60,
+	"terrain": "land",
+	"surfaces": ["land"]
+   },
+   "weapon": {
+	"attack": 15,
+	"range": 7,
+	"shots": 2,
+	"ammo": 16,
+	"blast_radius": 2,
+	"projectile": "rocket",
+	"move_and_fire": false,
+	"targets": ["land", "sea", "building"]
+   },
+   "sounds": {
+	"fire": {
+	 "file": "mislfire.wav",
+	 "volume": 60
+	}
+   }
+  },
+  "missile_crawler": {
+   "original_name": "MISSLE_LAUNCHER",
+   "res_name": "MISSLLCH",
+   "name": "UNIT_MISSILE_CRAWLER",
+   "built_by": "heavy_vehicle_plant",
+   "portrait": "P_MISSIL",
+   "armory": "A_MISSIL",
+   "description": "UNIT_MISSILE_CRAWLER_DESC",
+   "gender": 1,
+   "animation": {
+	"file": "missile_crawler.png",
+	"frame_ms": 71
+   },
+   "sprite_cell": 128,
+   "sprite_rows": ["body", "fire"],
+   "size": 1,
+   "turns_to_build": 12,
+   "hit_points": 24,
+   "armor": 4,
+   "scan": 4,
+   "storage": 0,
+   "movement": {
+	"points": 6,
+	"fuel": 60,
+	"terrain": "land",
+	"surfaces": ["land"]
+   },
+   "weapon": {
+	"attack": 22,
+	"range": 10,
+	"shots": 1,
+	"ammo": 6,
+	"blast_radius": 0,
+	"projectile": "rocket",
+	"move_and_fire": false,
+	"targets": ["land", "sea", "building"]
+   },
+   "sounds": {
+	"fire": {
+	 "file": "mislfire.wav",
+	 "volume": 60
+	}
+   }
+  },
+  "mobile_anti_aircraft": {
+   "original_name": "MOBILE ANTI AIRCRAFT",
+   "res_name": "SP_FLAK",
+   "name": "UNIT_MOBILE_ANTI_AIRCRAFT",
+   "built_by": "light_vehicle_plant",
+   "portrait": "P_AA",
+   "armory": "A_AA",
+   "description": "UNIT_MOBILE_ANTI_AIRCRAFT_DESC",
+   "animation": {
+	"file": "mobile_anti_aircraft.png",
+	"frame_ms": 71
+   },
+   "sprite_cell": 128,
+   "sprite_rows": ["body", "turret", "turret_fire", "turret_fire2"],
+   "turret_offsets": [[0, -11], [8, -9], [11, -1], [7, 7], [0, 10], [-7, 7], [-9, -1], [-7, -7]],
+   "size": 1,
+   "turns_to_build": 6,
+   "hit_points": 24,
+   "armor": 4,
+   "scan": 4,
+   "storage": 0,
+   "movement": {
+	"points": 7,
+	"fuel": 90,
+	"terrain": "land",
+	"surfaces": ["land"]
+   },
+   "weapon": {
+	"attack": 22,
+	"range": 7,
+	"shots": 1,
+	"ammo": 10,
+	"blast_radius": 0,
+	"move_and_fire": false,
+	"targets": ["air"]
+   },
+   "sounds": {
+	"idle": {
+	 "file": "apc1.wav",
+	 "volume": 20
+	},
+	"drive": {
+	 "file": "apc5.wav",
+	 "volume": 60
+	},
+	"stop": {
+	 "file": "apc7.wav",
+	 "volume": 60
+	},
+	"fire": {
+	 "file": "manti14.wav",
+	 "volume": 60
+	}
+   }
+  },
+  "mine_layer": {
+   "original_name": "MINE_LAYER",
+   "res_name": "MINELAYR",
+   "name": "UNIT_MINE_LAYER",
+   "built_by": "light_vehicle_plant",
+   "portrait": "P_MNELAY",
+   "armory": "A_MNELAY",
+   "description": "UNIT_MINE_LAYER_DESC",
+   "gender": 1,
+   "animation": {"file": "mine_layer.png", "frame_ms": 71},
+   "sprite_cell": 128,
+   "sprite_rows": ["body"],
+   "size": 1,
+   "turns_to_build": 3,
+   "hit_points": 24,
+   "armor": 4,
+   "scan": 4,
+   "storage": 16,
+   "cargo": "raw",
+   "movement": {
+	"points": 7,
+	"fuel": 70,
+	"terrain": "land",
+	"surfaces": ["land"]
+   },
+   "sounds": {
+	"idle": {
+	 "file": "tankc_1.wav",
+	 "volume": 20
+	},
+	"drive": {
+	 "file": "tankc_5.wav",
+	 "volume": 60
+	},
+	"stop": {
+	 "file": "tankc_7.wav",
+	 "volume": 60
+	},
+	"power_on": {
+	 "file": "mlayer17.wav",
+	 "volume": 60
+	},
+	"power_off": {
+	 "file": "mlayer18.wav",
+	 "volume": 60
+	}
+   }
+  },
+  "surveyor": {
+   "original_name": "SURVEYOR",
+   "res_name": "SURVEYOR",
+   "name": "UNIT_SURVEYOR",
+   "built_by": "light_vehicle_plant",
+   "description": "UNIT_SURVEYOR_DESC",
+   "portrait": "P_SURVEY",
+   "armory": "A_SURVEY",
+   "animation": {
+	"file": "surveyor.png",
+	"frame_ms": 71
+   },
+   "size": 1,
+   "turns_to_build": 3,
+   "hit_points": 16,
+   "armor": 4,
+   "scan": 3,
+   "storage": 0,
+   "survey": 1,
+   "movement": {
+	"points": 7,
+	"fuel": 60,
+	"terrain": "amphibious",
+	"surfaces": ["land", "coast", "water"]
+   },
+   "sounds": {
+	"idle": {
+	 "file": "survy1.wav",
+	 "volume": 20
+	},
+	"idle_water": {
+	 "file": "survy2.wav",
+	 "volume": 20
+	},
+	"drive": {
+	 "file": "survy5.wav",
+	 "volume": 40
+	},
+	"drive_water": {
+	 "file": "survy6.wav",
+	 "volume": 40
+	},
+	"stop": {
+	 "file": "survy7.wav",
+	 "volume": 40
+	},
+	"stop_water": {
+	 "file": "survy8.wav",
+	 "volume": 40
+	}
+   }
+  },
+  "scanner": {
+   "original_name": "SCANNER",
+   "res_name": "SCANNER",
+   "name": "UNIT_SCANNER",
+   "built_by": "heavy_vehicle_plant",
+   "portrait": "P_SCANNR",
+   "armory": "A_SCANNR",
+   "description": "UNIT_SCANNER_DESC",
+   "gender": 1,
+   "animation": {
+	"file": "scanner.png",
+	"frame_ms": 71
+   },
+   "sprite_cell": 128,
+   "sprite_rows": ["body", "spin", "spin"],
+   "size": 1,
+   "turns_to_build": 4,
+   "hit_points": 24,
+   "armor": 4,
+   "scan": 14,
+   "storage": 0,
+   "movement": {
+	"points": 7,
+	"fuel": 60,
+	"terrain": "land",
+	"surfaces": ["land"]
+   },
+   "sounds": {
+	"idle": {
+	 "file": "scan1.wav",
+	 "volume": 20
+	},
+	"drive": {
+	 "file": "scan5.wav",
+	 "volume": 60
+	},
+	"stop": {
+	 "file": "scan7.wav",
+	 "volume": 60
+	}
+   }
+  },
+  "supply_truck": {
+   "original_name": "SUPPLY TRUCK",
+   "res_name": "SPLYTRCK",
+   "name": "UNIT_SUPPLY_TRUCK",
+   "built_by": "light_vehicle_plant",
+   "portrait": "P_SPLYTR",
+   "armory": "A_SPLYTR",
+   "description": "UNIT_SUPPLY_TRUCK_DESC",
+   "gender": 1,
+   "animation": {
+	"file": "supply_truck.png",
+	"frame_ms": 71
+   },
+   "sprite_cell": 128,
+   "sprite_rows": ["body"],
+   "size": 1,
+   "turns_to_build": 4,
+   "hit_points": 24,
+   "armor": 4,
+   "scan": 3,
+   "storage": 50,
+   "cargo": "raw",
+   "movement": {
+	"points": 7,
+	"fuel": 80,
+	"terrain": "land",
+	"surfaces": ["land"]
+   },
+   "sounds": {
+	"idle": {
+	 "file": "truckidl.wav",
+	 "volume": 20
+	},
+	"drive": {
+	 "file": "truckmve.wav",
+	 "volume": 60
+	},
+	"stop": {
+	 "file": "truckstp.wav",
+	 "volume": 60
+	},
+	"power_on": {
+	 "file": "ftruck17.wav",
+	 "volume": 60
+	}
+   }
+  },
+  "gold_truck": {
+   "original_name": "GOLD TRUCK",
+   "res_name": "GOLDTRCK",
+   "name": "UNIT_GOLD_TRUCK",
+   "built_by": "light_vehicle_plant",
+   "portrait": "P_GOLDTR",
+   "armory": "A_GOLDTR",
+   "description": "UNIT_GOLD_TRUCK_DESC",
+   "gender": 1,
+   "animation": {
+	"file": "gold_truck.png",
+	"frame_ms": 71
+   },
+   "sprite_cell": 128,
+   "sprite_rows": ["body"],
+   "size": 1,
+   "turns_to_build": 4,
+   "hit_points": 24,
+   "armor": 4,
+   "scan": 3,
+   "storage": 50,
+   "cargo": "gold",
+   "movement": {
+	"points": 7,
+	"fuel": 80,
+	"terrain": "land",
+	"surfaces": ["land"]
+   },
+   "sounds": {
+	"idle": {
+	 "file": "truckidl.wav",
+	 "volume": 20
+	},
+	"drive": {
+	 "file": "truckmve.wav",
+	 "volume": 60
+	},
+	"stop": {
+	 "file": "truckstp.wav",
+	 "volume": 60
+	},
+	"power_on": {
+	 "file": "ftruck17.wav",
+	 "volume": 60
+	}
+   }
+  },
+  "engineer": {
+   "original_name": "ENGINEER",
+   "res_name": "ENGINEER",
+   "name": "UNIT_ENGINEER",
+   "built_by": "light_vehicle_plant",
+   "portrait": "P_ENGINR",
+   "armory": "A_ENGINR",
+   "description": "UNIT_ENGINEER_DESC",
+   "gender": 0,
+   "animation": {
+	"file": "engineer.png",
+	"frame_ms": 71
+   },
+   "sprite_cell": 128,
+   "sprite_rows": ["body", "water", "build", "build_water"],
+   "size": 1,
+   "turns_to_build": 6,
+   "hit_points": 14,
+   "armor": 4,
+   "scan": 3,
+   "storage": 40,
+   "cargo": "raw",
+   "movement": {
+	"points": 6,
+	"fuel": 60,
+	"terrain": "amphibious",
+	"surfaces": ["land", "coast", "water"]
+   },
+   "sounds": {
+	"idle": {
+	 "file": "engin1.wav",
+	 "volume": 20
+	},
+	"idle_water": {
+	 "file": "engin2.wav",
+	 "volume": 20
+	},
+	"drive": {
+	 "file": "engin5.wav",
+	 "volume": 60
+	},
+	"drive_water": {
+	 "file": "engin6.wav",
+	 "volume": 60
+	},
+	"stop": {
+	 "file": "engin7.wav",
+	 "volume": 60
+	},
+	"stop_water": {
+	 "file": "engin8.wav",
+	 "volume": 60
+	},
+	"building": {
+	 "file": "mastr17.wav",
+	 "volume": 60
+	}
+   }
+  },
+  "bulldozer": {
+   "original_name": "BULLDOZER",
+   "res_name": "BULLDOZR",
+   "name": "UNIT_BULLDOZER",
+   "built_by": "light_vehicle_plant",
+   "portrait": "P_BULLDZ",
+   "armory": "A_BULLDZ",
+   "description": "UNIT_BULLDOZER_DESC",
+   "animation": {
+	"file": "bulldozer.png",
+	"frame_ms": 71
+   },
+   "sprite_cell": 128,
+   "sprite_rows": ["body", "work"],
+   "clears_rubble": true,
+   "size": 1,
+   "turns_to_build": 5,
+   "hit_points": 14,
+   "armor": 4,
+   "scan": 3,
+   "storage": 30,
+   "cargo": "raw",
+   "movement": {
+	"points": 7,
+	"fuel": 60,
+	"terrain": "land",
+	"surfaces": ["land"]
+   },
+   "sounds": {
+	"idle": {
+	 "file": "bull1.wav",
+	 "volume": 20
+	},
+	"drive": {
+	 "file": "bull5.wav",
+	 "volume": 40
+	},
+	"stop": {
+	 "file": "bull7.wav",
+	 "volume": 40
+	},
+	"building": {
+	 "file": "bull17.wav",
+	 "volume": 40
+	}
+   }
+  },
+  "repair_unit": {
+   "original_name": "REPAIR",
+   "res_name": "REPAIR",
+   "name": "UNIT_REPAIR_UNIT",
+   "built_by": "light_vehicle_plant",
+   "portrait": "P_REPAIR",
+   "armory": "A_REPAIR",
+   "description": "UNIT_REPAIR_UNIT_DESC",
+   "gender": 2,
+   "animation": {
+	"file": "repair_unit.png",
+	"frame_ms": 71
+   },
+   "sprite_cell": 128,
+   "sprite_rows": ["body"],
+   "size": 1,
+   "turns_to_build": 5,
+   "hit_points": 20,
+   "armor": 4,
+   "scan": 3,
+   "storage": 30,
+   "cargo": "raw",
+   "movement": {
+	"points": 7,
+	"fuel": 70,
+	"terrain": "land",
+	"surfaces": ["land"]
+   },
+   "sounds": {
+	"idle": {
+	 "file": "repair1.wav",
+	 "volume": 20
+	},
+	"drive": {
+	 "file": "repair5.wav",
+	 "volume": 40
+	},
+	"stop": {
+	 "file": "repair7.wav",
+	 "volume": 40
+	},
+	"power_on": {
+	 "file": "repair17.wav",
+	 "volume": 40
+	}
+   }
+  },
+  "fuel_truck": {
+   "original_name": "FUEL TRUCK",
+   "res_name": "FUELTRCK",
+   "name": "UNIT_FUEL_TRUCK",
+   "built_by": "light_vehicle_plant",
+   "portrait": "P_FUELTR",
+   "armory": "A_FUELTR",
+   "description": "UNIT_FUEL_TRUCK_DESC",
+   "gender": 1,
+   "animation": {
+	"file": "fuel_truck.png",
+	"frame_ms": 71
+   },
+   "sprite_cell": 128,
+   "sprite_rows": ["body"],
+   "size": 1,
+   "turns_to_build": 4,
+   "hit_points": 20,
+   "armor": 4,
+   "scan": 3,
+   "storage": 50,
+   "cargo": "fuel",
+   "movement": {
+	"points": 7,
+	"fuel": 90,
+	"terrain": "land",
+	"surfaces": ["land"]
+   },
+   "sounds": {
+	"idle": {
+	 "file": "truckidl.wav",
+	 "volume": 20
+	},
+	"drive": {
+	 "file": "truckmve.wav",
+	 "volume": 60
+	},
+	"stop": {
+	 "file": "truckstp.wav",
+	 "volume": 60
+	},
+	"power_on": {
+	 "file": "ftruck17.wav",
+	 "volume": 60
+	}
+   }
+  },
+  "personnel_carrier": {
+   "original_name": "COLONIST TRANSPORT",
+   "res_name": "CLNTRANS",
+   "name": "UNIT_PERSONNEL_CARRIER",
+   "built_by": "light_vehicle_plant",
+   "portrait": "P_COLNST",
+   "armory": "A_COLNST",
+   "description": "UNIT_PERSONNEL_CARRIER_DESC",
+   "gender": 1,
+   "animation": {
+	"file": "personnel_carrier.png",
+	"frame_ms": 71
+   },
+   "sprite_cell": 128,
+   "sprite_rows": ["water", "body"],
+   "size": 1,
+   "turns_to_build": 4,
+   "hit_points": 24,
+   "armor": 8,
+   "scan": 4,
+   "storage": 6,
+   "movement": {
+	"points": 10,
+	"fuel": 90,
+	"terrain": "land",
+	"surfaces": ["land", "coast", "water"]
+   },
+   "sounds": {
+	"idle": {
+	 "file": "apc1.wav",
+	 "volume": 20
+	},
+	"idle_water": {
+	 "file": "apc1.wav",
+	 "volume": 20
+	},
+	"drive": {
+	 "file": "apc5.wav",
+	 "volume": 60
+	},
+	"drive_water": {
+	 "file": "apc5.wav",
+	 "volume": 60
+	},
+	"stop": {
+	 "file": "apc7.wav",
+	 "volume": 60
+	},
+	"stop_water": {
+	 "file": "apc7.wav",
+	 "volume": 60
+	},
+	"power_on": {
+	 "file": "apc17.wav",
+	 "volume": 60
+	},
+	"power_off": {
+	 "file": "apc18.wav",
+	 "volume": 60
+	}
+   }
+  },
+  "infiltrator": {
+   "original_name": "COMMANDO",
+   "res_name": "COMMANDO",
+   "name": "UNIT_INFILTRATOR",
+   "gender": 1,
+   "animation": {"file": "infiltrator.png", "frame_ms": 71},
+   "sprite_cell": 128,
+   "sprite_rows": ["body", "walk", "walk", "walk", "walk", "walk", "walk", "walk", "walk", "walk", "walk", "walk", "walk", "fire", "fire", "fire", "fire", "fire", "fire", "fire", "fire", "death", "death", "death", "death", "hidden"],
+   "built_by": "training_hall",
+   "portrait": "P_COMMAN",
+   "armory": "A_COMMAN",
+   "description": "UNIT_INFILTRATOR_DESC",
+   "shadow_cell": 256,
+   "size": 1,
+   "turns_to_build": 9,
+   "hit_points": 8,
+   "armor": 2,
+   "scan": 4,
+   "storage": 0,
+   "movement": {
+	"points": 5,
+	"fuel": 95,
+	"terrain": "land",
+	"surfaces": ["land", "coast"]
+   },
+   "weapon": {
+	"attack": 6,
+	"range": 4,
+	"shots": 1,
+	"ammo": 12,
+	"blast_radius": 0,
+	"move_and_fire": true,
+	"targets": ["land", "sea", "building"]
+   },
+   "sounds": {
+	"drive": {
+	 "file": "manmove.wav",
+	 "volume": 20
+	},
+	"fire": {
+	 "file": "infil14.wav",
+	 "volume": 60
+	},
+	"hit": {
+	 "file": "infil15.wav",
+	 "volume": 60
+	},
+	"explode": {
+	 "file": "infil16.wav",
+	 "volume": 80
+	},
+	"power_on": {
+	 "file": "infil17.wav",
+	 "volume": 60
+	}
+   }
+  },
+  "infantry": {
+   "original_name": "INFANTRY",
+   "res_name": "INFANTRY",
+   "name": "UNIT_INFANTRY",
+   "gender": 2,
+   "animation": {"file": "infantry.png", "frame_ms": 71},
+   "sprite_cell": 128,
+   "sprite_rows": ["body", "walk", "walk", "walk", "walk", "walk", "walk", "walk", "walk", "walk", "walk", "walk", "walk", "fire", "fire", "fire", "fire", "fire", "fire", "fire", "fire", "death", "death", "death", "death"],
+   "built_by": "training_hall",
+   "portrait": "P_INFANT",
+   "armory": "A_INFANT",
+   "description": "UNIT_INFANTRY_DESC",
+   "shadow_cell": 256,
+   "size": 1,
+   "turns_to_build": 2,
+   "hit_points": 8,
+   "armor": 2,
+   "scan": 4,
+   "storage": 0,
+   "movement": {
+	"points": 5,
+	"fuel": 95,
+	"terrain": "land",
+	"surfaces": ["land", "coast"]
+   },
+   "weapon": {
+	"attack": 16,
+	"range": 4,
+	"shots": 1,
+	"ammo": 4,
+	"blast_radius": 0,
+	"move_and_fire": false,
+	"targets": ["land", "sea", "building"]
+   },
+   "sounds": {
+	"drive": {
+	 "file": "manmove.wav",
+	 "volume": 20
+	},
+	"fire": {
+	 "file": "infan14.wav",
+	 "volume": 60
+	},
+	"hit": {
+	 "file": "infan15.wav",
+	 "volume": 60
+	},
+	"explode": {
+	 "file": "infan16.wav",
+	 "volume": 80
+	}
+   }
+  },
+  "escort": {
+   "original_name": "AA BOAT",
+   "res_name": "FASTBOAT",
+   "name": "UNIT_ESCORT",
+   "gender": 2,
+   "animation": {"file": "escort.png", "frame_ms": 71},
+   "sprite_cell": 128,
+   "sprite_rows": ["body", "turret", "turret_fire", "turret_fire2"],
+   "turret_offsets": [[0, -5], [2, -6], [4, 0], [2, 5], [0, 4], [-6, 2], [-5, 0], [-3, -6]],
+   "built_by": "shipyard",
+   "portrait": "P_ESCORT",
+   "armory": "A_ESCORT",
+   "description": "UNIT_ESCORT_DESC",
+   "size": 1,
+   "turns_to_build": 6,
+   "hit_points": 32,
+   "armor": 6,
+   "scan": 9,
+   "storage": 0,
+   "movement": {
+	"points": 9,
+	"fuel": 80,
+	"terrain": "water",
+	"surfaces": ["water"]
+   },
+   "weapon": {
+	"attack": 22,
+	"range": 7,
+	"shots": 1,
+	"ammo": 24,
+	"blast_radius": 0,
+	"move_and_fire": false,
+	"targets": ["air"]
+   },
+   "sounds": {
+	"idle_water": {
+	 "file": "sboatidl.wav",
+	 "volume": 20
+	},
+	"drive_water": {
+	 "file": "sboatmve.wav",
+	 "volume": 60
+	},
+	"stop_water": {
+	 "file": "sboatstp.wav",
+	 "volume": 60
+	},
+	"fire": {
+	 "file": "manti14.wav",
+	 "volume": 60
+	},
+	"explode": {
+	 "file": "eplowet2.wav",
+	 "volume": 80
+	}
+   }
+  },
+  "corvette": {
+   "original_name": "CORVETTE",
+   "res_name": "CORVETTE",
+   "name": "UNIT_CORVETTE",
+   "gender": 2,
+   "animation": {"file": "corvette.png", "frame_ms": 71},
+   "sprite_cell": 128,
+   "sprite_rows": ["body", "fire"],
+   "built_by": "shipyard",
+   "portrait": "P_CORVET",
+   "armory": "A_CORVET",
+   "description": "UNIT_CORVETTE_DESC",
+   "size": 1,
+   "turns_to_build": 6,
+   "hit_points": 32,
+   "armor": 6,
+   "scan": 5,
+   "storage": 0,
+   "movement": {
+	"points": 9,
+	"fuel": 80,
+	"terrain": "water",
+	"surfaces": ["water"]
+   },
+   "weapon": {
+	"attack": 14,
+	"range": 5,
+	"shots": 2,
+	"ammo": 14,
+	"blast_radius": 0,
+	"projectile": "torpedo",
+	"move_and_fire": false,
+	"targets": ["land", "sea", "building"]
+   },
+   "sounds": {
+	"idle_water": {
+	 "file": "sboatidl.wav",
+	 "volume": 20
+	},
+	"drive_water": {
+	 "file": "sboatmve.wav",
+	 "volume": 60
+	},
+	"stop_water": {
+	 "file": "sboatstp.wav",
+	 "volume": 60
+	},
+	"fire": {
+	 "file": "corvt14.wav",
+	 "volume": 60
+	},
+	"explode": {
+	 "file": "eplowet2.wav",
+	 "volume": 80
+	}
+   }
+  },
+  "gunboat": {
+   "original_name": "HEAVY ATTACK BOAT",
+   "res_name": "BATTLSHP",
+   "name": "UNIT_GUNBOAT",
+   "built_by": "shipyard",
+   "portrait": "P_GUNBT",
+   "armory": "A_GUNBT",
+   "description": "UNIT_GUNBOAT_DESC",
+   "animation": {
+	"file": "gunboat.png",
+	"frame_ms": 71
+   },
+   "sprite_cell": 128,
+   "sprite_rows": ["body", "turret", "turret_fire"],
+   "turret_offsets": [[0, -8], [8, -7], [9, 0], [8, 8], [1, 9], [-7, 8], [-8, 1], [-7, -7]],
+   "size": 1,
+   "turns_to_build": 8,
+   "hit_points": 32,
+   "armor": 12,
+   "scan": 4,
+   "storage": 0,
+   "movement": {
+	"points": 7,
+	"fuel": 80,
+	"terrain": "water",
+	"surfaces": ["water"]
+   },
+   "weapon": {
+	"attack": 20,
+	"range": 7,
+	"shots": 2,
+	"ammo": 14,
+	"blast_radius": 0,
+	"move_and_fire": false,
+	"targets": ["land", "sea", "building"]
+   },
+   "sounds": {
+	"idle_water": {
+	 "file": "mboatidl.wav",
+	 "volume": 20
+	},
+	"drive_water": {
+	 "file": "mboatmve.wav",
+	 "volume": 40
+	},
+	"stop_water": {
+	 "file": "mboatstp.wav",
+	 "volume": 40
+	},
+	"fire": {
+	 "file": "gunbt14.wav",
+	 "volume": 60
+	},
+	"explode": {
+	 "file": "boatexp1.wav",
+	 "volume": 80
+	}
+   }
+  },
+  "submarine": {
+   "original_name": "SUBMARINE",
+   "res_name": "SUBMARNE",
+   "name": "UNIT_SUBMARINE",
+   "gender": 0,
+   "animation": {"file": "submarine.png", "frame_ms": 71},
+   "sprite_cell": 128,
+   "sprite_rows": ["water", "body"],
+   "built_by": "shipyard",
+   "portrait": "P_SUB",
+   "armory": "A_SUB",
+   "description": "UNIT_SUBMARINE_DESC",
+   "size": 1,
+   "turns_to_build": 6,
+   "hit_points": 24,
+   "armor": 2,
+   "scan": 6,
+   "storage": 0,
+   "movement": {
+	"points": 7,
+	"fuel": 90,
+	"terrain": "water",
+	"surfaces": ["water"]
+   },
+   "weapon": {
+	"attack": 20,
+	"range": 4,
+	"shots": 2,
+	"ammo": 16,
+	"blast_radius": 0,
+	"projectile": "torpedo",
+	"move_and_fire": false,
+	"targets": ["land", "sea", "building"]
+   },
+   "sounds": {
+	"idle_water": {
+	 "file": "sub2.wav",
+	 "volume": 40
+	},
+	"drive_water": {
+	 "file": "sub6.wav",
+	 "volume": 60
+	},
+	"stop_water": {
+	 "file": "sub8.wav",
+	 "volume": 60
+	},
+	"fire": {
+	 "file": "sub14.wav",
+	 "volume": 60
+	},
+	"explode": {
+	 "file": "sub16.wav",
+	 "volume": 80
+	}
+   }
+  },
+  "sea_transport": {
+   "original_name": "SEA_TRANSPORT",
+   "res_name": "SEATRANS",
+   "name": "UNIT_SEA_TRANSPORT",
+   "gender": 1,
+   "animation": {"file": "sea_transport.png", "frame_ms": 71},
+   "sprite_cell": 128,
+   "sprite_rows": ["body"],
+   "built_by": "shipyard",
+   "portrait": "P_SEATRN",
+   "armory": "A_SEATRN",
+   "description": "UNIT_SEA_TRANSPORT_DESC",
+   "size": 1,
+   "turns_to_build": 4,
+   "hit_points": 32,
+   "armor": 12,
+   "scan": 3,
+   "storage": 6,
+   "movement": {
+	"points": 7,
+	"fuel": 90,
+	"terrain": "water",
+	"surfaces": ["coast", "water"]
+   },
+   "sounds": {
+	"idle_water": {
+	 "file": "gboatidl.wav",
+	 "volume": 20
+	},
+	"drive_water": {
+	 "file": "gboatmve.wav",
+	 "volume": 60
+	},
+	"stop_water": {
+	 "file": "gboatstp.wav",
+	 "volume": 60
+	},
+	"explode": {
+	 "file": "boatexp1.wav",
+	 "volume": 80
+	},
+	"power_on": {
+	 "file": "strans17.wav",
+	 "volume": 60
+	},
+	"power_off": {
+	 "file": "strans18.wav",
+	 "volume": 60
+	}
+   }
+  },
+  "missile_cruiser": {
+   "original_name": "MISSLE_BOAT",
+   "res_name": "MSSLBOAT",
+   "name": "UNIT_MISSILE_CRUISER",
+   "gender": 0,
+   "animation": {"file": "missile_cruiser.png", "frame_ms": 71},
+   "sprite_cell": 128,
+   "sprite_rows": ["body", "fire"],
+   "built_by": "shipyard",
+   "portrait": "P_MSLCR",
+   "armory": "A_MSLCR",
+   "description": "UNIT_MISSILE_CRUISER_DESC",
+   "size": 1,
+   "turns_to_build": 12,
+   "hit_points": 28,
+   "armor": 6,
+   "scan": 4,
+   "storage": 0,
+   "movement": {
+	"points": 7,
+	"fuel": 90,
+	"terrain": "water",
+	"surfaces": ["water"]
+   },
+   "weapon": {
+	"attack": 28,
+	"range": 10,
+	"shots": 1,
+	"ammo": 10,
+	"blast_radius": 0,
+	"projectile": "rocket",
+	"move_and_fire": false,
+	"targets": ["land", "sea", "building"]
+   },
+   "sounds": {
+	"idle_water": {
+	 "file": "mboatidl.wav",
+	 "volume": 20
+	},
+	"drive_water": {
+	 "file": "mboatmve.wav",
+	 "volume": 40
+	},
+	"stop_water": {
+	 "file": "mboatstp.wav",
+	 "volume": 40
+	},
+	"fire": {
+	 "file": "mslcr14.wav",
+	 "volume": 60
+	},
+	"explode": {
+	 "file": "boatexp1.wav",
+	 "volume": 80
+	}
+   }
+  },
+  "sea_mine_layer": {
+   "original_name": "SEA MINE LAYER",
+   "res_name": "SEAMNLYR",
+   "name": "UNIT_SEA_MINE_LAYER",
+   "gender": 1,
+   "animation": {"file": "sea_mine_layer.png", "frame_ms": 71},
+   "sprite_cell": 128,
+   "sprite_rows": ["body"],
+   "built_by": "shipyard",
+   "portrait": "P_SEAMNL",
+   "armory": "A_SEAMNL",
+   "description": "UNIT_SEA_MINE_LAYER_DESC",
+   "size": 1,
+   "turns_to_build": 6,
+   "hit_points": 28,
+   "armor": 8,
+   "scan": 4,
+   "storage": 16,
+   "cargo": "raw",
+   "movement": {
+	"points": 9,
+	"fuel": 90,
+	"terrain": "water",
+	"surfaces": ["water"]
+   },
+   "sounds": {
+	"idle_water": {
+	 "file": "mboatidl.wav",
+	 "volume": 20
+	},
+	"drive_water": {
+	 "file": "mboatmve.wav",
+	 "volume": 40
+	},
+	"stop_water": {
+	 "file": "mboatstp.wav",
+	 "volume": 40
+	},
+	"explode": {
+	 "file": "boatexp1.wav",
+	 "volume": 80
+	},
+	"power_on": {
+	 "file": "smine17.wav",
+	 "volume": 60
+	},
+	"power_off": {
+	 "file": "smine18.wav",
+	 "volume": 60
+	}
+   }
+  },
+  "cargo_ship": {
+   "original_name": "CARGO SHIP",
+   "res_name": "CARGOSHP",
+   "name": "UNIT_CARGO_SHIP",
+   "gender": 0,
+   "animation": {"file": "cargo_ship.png", "frame_ms": 71},
+   "sprite_cell": 128,
+   "sprite_rows": ["body"],
+   "built_by": "shipyard",
+   "portrait": "P_CARGOS",
+   "armory": "A_CARGOS",
+   "description": "UNIT_CARGO_SHIP_DESC",
+   "size": 1,
+   "turns_to_build": 4,
+   "hit_points": 32,
+   "armor": 12,
+   "scan": 3,
+   "storage": 50,
+   "cargo": "raw",
+   "movement": {
+	"points": 7,
+	"fuel": 80,
+	"terrain": "water",
+	"surfaces": ["coast", "water"]
+   },
+   "sounds": {
+	"idle_water": {
+	 "file": "gboatidl.wav",
+	 "volume": 20
+	},
+	"drive_water": {
+	 "file": "gboatmve.wav",
+	 "volume": 60
+	},
+	"stop_water": {
+	 "file": "gboatstp.wav",
+	 "volume": 60
+	},
+	"explode": {
+	 "file": "boatexp1.wav",
+	 "volume": 80
+	},
+	"power_on": {
+	 "file": "ftruck17.wav",
+	 "volume": 60
+	}
+   }
+  },
+  "fighter": {
+   "original_name": "FIGHTER",
+   "res_name": "FIGHTER",
+   "name": "UNIT_FIGHTER",
+   "gender": 1,
+   "animation": {"file": "fighter.png", "frame_ms": 71},
+   "sprite_cell": 128,
+   "sprite_rows": ["body", "fire"],
+   "sounds": {"idle": {"file": "fight1.wav", "volume": 20}, "drive": {"file": "fight5.wav", "volume": 60}, "stop": {"file": "fight7.wav", "volume": 60}, "fire": {"file": "fight14.wav", "volume": 60}, "explode": {"file": "explsmal.wav", "volume": 80}, "land": {"file": "planland.wav", "volume": 30}, "take_off": {"file": "planoff.wav", "volume": 30}},
+   "built_by": "air_unit_plant",
+   "portrait": "P_FIGHTR",
+   "armory": "A_FIGHTR",
+   "description": "UNIT_FIGHTER_DESC",
+   "size": 1,
+   "turns_to_build": 8,
+   "hit_points": 12,
+   "armor": 4,
+   "scan": 5,
+   "storage": 0,
+   "movement": {
+	"points": 24,
+	"fuel": 80,
+	"terrain": "air"
+   },
+   "weapon": {
+	"attack": 16,
+	"range": 5,
+	"shots": 1,
+	"ammo": 4,
+	"blast_radius": 0,
+	"projectile": "rocket",
+	"move_and_fire": true,
+	"targets": ["air"]
+   },
+   "sounds": {
+	"idle": {
+	 "file": "fight1.wav",
+	 "volume": 20
+	},
+	"drive": {
+	 "file": "fight5.wav",
+	 "volume": 60
+	},
+	"stop": {
+	 "file": "fight7.wav",
+	 "volume": 60
+	},
+	"fire": {
+	 "file": "fight14.wav",
+	 "volume": 60
+	},
+	"explode": {
+	 "file": "explsmal.wav",
+	 "volume": 80
+	},
+	"land": {
+	 "file": "planland.wav",
+	 "volume": 30
+	},
+	"take_off": {
+	 "file": "planoff.wav",
+	 "volume": 30
+	}
+   }
+  },
+  "ground_attack_plane": {
+   "original_name": "BOMBER",
+   "res_name": "BOMBER",
+   "name": "UNIT_GROUND_ATTACK_PLANE",
+   "gender": 1,
+   "built_by": "air_unit_plant",
+   "portrait": "P_BOMBER",
+   "armory": "A_BOMBER",
+   "description": "UNIT_GROUND_ATTACK_PLANE_DESC",
+   "animation": {
+	"file": "ground_attack_plane.png",
+	"frame_ms": 71
+   },
+   "sprite_cell": 128,
+   "sprite_rows": ["body", "fire"],
+   "size": 1,
+   "turns_to_build": 10,
+   "hit_points": 18,
+   "armor": 4,
+   "scan": 5,
+   "storage": 0,
+   "movement": {
+	"points": 18,
+	"fuel": 90,
+	"terrain": "air"
+   },
+   "weapon": {
+	"attack": 18,
+	"range": 4,
+	"shots": 2,
+	"ammo": 12,
+	"blast_radius": 0,
+	"projectile": "rocket",
+	"move_and_fire": true,
+	"targets": ["land", "sea", "building"]
+   },
+   "sounds": {
+	"idle": {
+	 "file": "attack1.wav",
+	 "volume": 20
+	},
+	"drive": {
+	 "file": "attack5.wav",
+	 "volume": 60
+	},
+	"stop": {
+	 "file": "attack7.wav",
+	 "volume": 60
+	},
+	"fire": {
+	 "file": "attack14.wav",
+	 "volume": 60
+	},
+	"explode": {
+	 "file": "explsmal.wav",
+	 "volume": 80
+	},
+	"land": {
+	 "file": "planland.wav",
+	 "volume": 30
+	},
+	"take_off": {
+	 "file": "planoff.wav",
+	 "volume": 30
+	}
+   }
+  },
+  "air_transport": {
+   "original_name": "AIR_TRANSPORT",
+   "res_name": "AIRTRANS",
+   "name": "UNIT_AIR_TRANSPORT",
+   "gender": 0,
+   "animation": {"file": "air_transport.png", "frame_ms": 71},
+   "sprite_cell": 128,
+   "sprite_rows": ["body"],
+   "sounds": {"idle": {"file": "atrans1.wav", "volume": 20}, "drive": {"file": "atrans5.wav", "volume": 60}, "stop": {"file": "atrans7.wav", "volume": 60}, "explode": {"file": "explsmal.wav", "volume": 80}, "land": {"file": "planland.wav", "volume": 30}, "take_off": {"file": "planoff.wav", "volume": 30}},
+   "built_by": "air_unit_plant",
+   "portrait": "P_AIRTRN",
+   "armory": "A_AIRTRN",
+   "description": "UNIT_AIR_TRANSPORT_DESC",
+   "size": 1,
+   "turns_to_build": 6,
+   "hit_points": 18,
+   "armor": 4,
+   "scan": 5,
+   "storage": 3,
+   "movement": {
+	"points": 18,
+	"fuel": 90,
+	"terrain": "air"
+   },
+   "sounds": {
+	"idle": {
+	 "file": "atrans1.wav",
+	 "volume": 20
+	},
+	"drive": {
+	 "file": "atrans5.wav",
+	 "volume": 60
+	},
+	"stop": {
+	 "file": "atrans7.wav",
+	 "volume": 60
+	},
+	"explode": {
+	 "file": "explsmal.wav",
+	 "volume": 80
+	},
+	"power_on": {
+	 "file": "load.wav",
+	 "volume": 60
+	},
+	"power_off": {
+	 "file": "activate.wav",
+	 "volume": 60
+	},
+	"land": {
+	 "file": "planland.wav",
+	 "volume": 30
+	},
+	"take_off": {
+	 "file": "planoff.wav",
+	 "volume": 30
+	}
+   }
+  },
+  "awac": {
+   "original_name": "AWAC",
+   "res_name": "AWAC",
+   "name": "UNIT_AWAC",
+   "gender": 2,
+   "animation": {"file": "awac.png", "frame_ms": 71},
+   "sprite_cell": 128,
+   "sprite_rows": ["body", "spin", "spin", "spin", "spin"],
+   "spin_frames": 30,
+   "sounds": {"idle": {"file": "awac1.wav", "volume": 20}, "drive": {"file": "awac5.wav", "volume": 60}, "stop": {"file": "awac7.wav", "volume": 60}, "explode": {"file": "explsmal.wav", "volume": 80}, "land": {"file": "planland.wav", "volume": 30}, "take_off": {"file": "planoff.wav", "volume": 30}},
+   "built_by": "air_unit_plant",
+   "portrait": "P_AWAC",
+   "armory": "A_AWAC",
+   "description": "UNIT_AWAC_DESC",
+   "size": 1,
+   "turns_to_build": 6,
+   "hit_points": 18,
+   "armor": 4,
+   "scan": 12,
+   "storage": 0,
+   "movement": {
+	"points": 18,
+	"fuel": 90,
+	"terrain": "air"
+   },
+   "sounds": {
+	"idle": {
+	 "file": "awac1.wav",
+	 "volume": 20
+	},
+	"drive": {
+	 "file": "awac5.wav",
+	 "volume": 60
+	},
+	"stop": {
+	 "file": "awac7.wav",
+	 "volume": 60
+	},
+	"fire": {
+	 "file": "awac14.wav",
+	 "volume": 60
+	},
+	"explode": {
+	 "file": "explsmal.wav",
+	 "volume": 80
+	},
+	"land": {
+	 "file": "planland.wav",
+	 "volume": 30
+	},
+	"take_off": {
+	 "file": "planoff.wav",
+	 "volume": 30
+	}
+   }
+  },
+  "alien_gunboat": {
+   "original_name": "ALIEN GUN BOAT (JUGGERNAUT)",
+   "res_name": "JUGGRNT",
+   "name": "UNIT_ALIEN_GUNBOAT",
+   "sprite_cell": 128,
+   "sprite_rows": ["body", "fire"],
+   "portrait": "P_JUGGER",
+   "armory": "A_JUGGER",
+   "description": "UNIT_ALIEN_GUNBOAT_DESC",
+   "size": 1,
+   "turns_to_build": 12,
+   "hit_points": 40,
+   "armor": 18,
+   "scan": 4,
+   "storage": 0,
+   "movement": {
+	"points": 7,
+	"fuel": 90,
+	"terrain": "water",
+	"surfaces": ["water"]
+   },
+   "weapon": {
+	"attack": 28,
+	"range": 8,
+	"shots": 2,
+	"ammo": 10,
+	"blast_radius": 0,
+	"move_and_fire": false,
+	"targets": ["land", "sea", "building"]
+   },
+   "sounds": {
+	"idle": {
+	 "file": "juggr1.wav",
+	 "volume": 20
+	},
+	"drive": {
+	 "file": "juggr5.wav",
+	 "volume": 60
+	},
+	"stop": {
+	 "file": "juggr7.wav",
+	 "volume": 60
+	},
+	"fire": {
+	 "file": "juggr14.wav",
+	 "volume": 60
+	},
+	"explode": {
+	 "file": "boatexp1.wav",
+	 "volume": 80
+	}
+   }
+  },
+  "alien_tank": {
+   "original_name": "ALIEN TANK",
+   "res_name": "ALNTANK",
+   "name": "UNIT_ALIEN_TANK",
+   "animation": {"file": "alien_tank.png", "frame_ms": 71},
+   "sprite_cell": 128,
+   "sprite_rows": ["body", "turret", "turret_fire"],
+   "portrait": "P_ALNTAN",
+   "armory": "A_ALNTAN",
+   "description": "UNIT_ALIEN_TANK_DESC",
+   "size": 1,
+   "turns_to_build": 4,
+   "hit_points": 32,
+   "armor": 14,
+   "scan": 4,
+   "storage": 0,
+   "movement": {
+	"points": 8,
+	"fuel": 80,
+	"terrain": "land",
+	"surfaces": ["land"]
+   },
+   "weapon": {
+	"attack": 20,
+	"range": 5,
+	"shots": 3,
+	"ammo": 15,
+	"blast_radius": 0,
+	"move_and_fire": false,
+	"targets": ["land", "sea", "building"]
+   },
+   "sounds": {
+	"idle": {
+	 "file": "atank1.wav",
+	 "volume": 20
+	},
+	"drive": {
+	 "file": "atank5.wav",
+	 "volume": 60
+	},
+	"stop": {
+	 "file": "atank7.wav",
+	 "volume": 60
+	},
+	"fire": {
+	 "file": "juggr14.wav",
+	 "volume": 60
+	}
+   }
+  },
+  "alien_assault_gun": {
+   "original_name": "ALIEN ASSAULT GUN",
+   "res_name": "ALNASGUN",
+   "name": "UNIT_ALIEN_ASSAULT_GUN",
+   "animation": {"file": "alien_assault_gun.png", "frame_ms": 71},
+   "sprite_cell": 128,
+   "sprite_rows": ["body", "fire"],
+   "portrait": "P_ALNASG",
+   "armory": "A_ALNASG",
+   "description": "UNIT_ALIEN_ASSAULT_GUN_DESC",
+   "size": 1,
+   "turns_to_build": 8,
+   "hit_points": 32,
+   "armor": 8,
+   "scan": 5,
+   "storage": 0,
+   "movement": {
+	"points": 16,
+	"fuel": 60,
+	"terrain": "land",
+	"surfaces": ["land"]
+   },
+   "weapon": {
+	"attack": 25,
+	"range": 7,
+	"shots": 3,
+	"ammo": 15,
+	"blast_radius": 0,
+	"move_and_fire": false,
+	"targets": ["land", "sea", "building"]
+   },
+   "sounds": {
+	"idle": {
+	 "file": "alntk1.wav",
+	 "volume": 20
+	},
+	"drive": {
+	 "file": "alntk5.wav",
+	 "volume": 60
+	},
+	"stop": {
+	 "file": "alntk7.wav",
+	 "volume": 60
+	},
+	"fire": {
+	 "file": "juggr14.wav",
+	 "volume": 60
+	}
+   }
+  },
+  "alien_attack_plane": {
+   "original_name": "ALIEN ATTACK PLANE",
+   "res_name": "ALNPLANE",
+   "name": "UNIT_ALIEN_ATTACK_PLANE",
+   "animation": {"file": "alien_attack_plane.png", "frame_ms": 71},
+   "sprite_cell": 128,
+   "sprite_rows": ["body", "fire"],
+   "portrait": "P_ALNPLA",
+   "armory": "A_ALNPLA",
+   "description": "UNIT_ALIEN_ATTACK_PLANE_DESC",
+   "size": 1,
+   "turns_to_build": 10,
+   "hit_points": 20,
+   "armor": 6,
+   "scan": 5,
+   "storage": 0,
+   "movement": {
+	"points": 18,
+	"fuel": 90,
+	"terrain": "air"
+   },
+   "weapon": {
+	"attack": 25,
+	"range": 5,
+	"shots": 2,
+	"ammo": 10,
+	"blast_radius": 0,
+	"move_and_fire": true,
+	"targets": ["air", "land", "sea", "building"]
+   },
+   "sounds": {
+	"idle": {
+	 "file": "aplan1.wav",
+	 "volume": 20
+	},
+	"drive": {
+	 "file": "aplan5.wav",
+	 "volume": 60
+	},
+	"stop": {
+	 "file": "aplan7.wav",
+	 "volume": 60
+	},
+	"fire": {
+	 "file": "juggr14.wav",
+	 "volume": 60
+	},
+	"land": {
+	 "file": "planland.wav",
+	 "volume": 30
+	},
+	"take_off": {
+	 "file": "planoff.wav",
+	 "volume": 30
+	}
+   }
+  }
+ },
+ "default_sounds": {
+  "idle": {
+   "file": "tanka_1.wav",
+   "volume": 20
+  },
+  "drive": {
+   "file": "tanka_5.wav",
+   "volume": 60
+  },
+  "stop": {
+   "file": "tanka_7.wav",
+   "volume": 60
+  },
+  "building": {
+   "file": "hvp17.wav",
+   "volume": 60
+  },
+  "shrink": {
+   "file": "scale.wav",
+   "volume": 30
+  },
+  "expand": {
+   "file": "scale.wav",
+   "volume": 30
+  },
+  "fire": {
+   "file": "scout14.wav",
+   "volume": 60
+  },
+  "hit": {
+   "file": "hitmed.wav",
+   "volume": 60
+  },
+  "explode": {
+   "file": "explmed.wav",
+   "volume": 80
+  },
+  "power_on": {
+   "file": "hvp17.wav",
+   "volume": 60
+  },
+  "power_off": {
+   "file": "hvp18.wav",
+   "volume": 60
+  }
+ }
+}

@@ -1,0 +1,60 @@
+[gd_scene format=3]
+
+[ext_resource type="FontFile" uid="uid://cw84rmhbkwcdo" path="res://assets/fonts/RobotoSlab-VariableFont_wght.ttf" id="1_font"]
+[ext_resource type="LabelSettings" uid="uid://bm52rbmeaw4uf" path="res://resources/themes/Roboto_30_sand_shadow_label_settings.tres" id="2_label"]
+
+[sub_resource type="StyleBoxFlat" id="SB_slot"]
+content_margin_left = 8.0
+content_margin_top = 4.0
+content_margin_right = 8.0
+content_margin_bottom = 4.0
+bg_color = Color(0.16470589, 0.14509805, 0.1254902, 1)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+
+[sub_resource type="StyleBoxFlat" id="SB_slot_hover"]
+content_margin_left = 8.0
+content_margin_top = 4.0
+content_margin_right = 8.0
+content_margin_bottom = 4.0
+bg_color = Color(0.47140473, 0.37925643, 0.26557377, 1)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+
+[node name="KeyRow" type="HBoxContainer"]
+theme_override_constants/separation = 16
+
+[node name="Title" type="Label" parent="."]
+custom_minimum_size = Vector2(400, 0)
+layout_mode = 2
+label_settings = ExtResource("2_label")
+vertical_alignment = 1
+clip_text = true
+
+[node name="Slot0" type="Button" parent="."]
+custom_minimum_size = Vector2(270, 50)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.9019608, 0.79607844, 0.6117647, 1)
+theme_override_fonts/font = ExtResource("1_font")
+theme_override_font_sizes/font_size = 28
+theme_override_styles/normal = SubResource("SB_slot")
+theme_override_styles/hover = SubResource("SB_slot_hover")
+theme_override_styles/pressed = SubResource("SB_slot_hover")
+theme_override_styles/focus = SubResource("SB_slot")
+clip_text = true
+
+[node name="Slot1" type="Button" parent="."]
+custom_minimum_size = Vector2(270, 50)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.9019608, 0.79607844, 0.6117647, 1)
+theme_override_fonts/font = ExtResource("1_font")
+theme_override_font_sizes/font_size = 28
+theme_override_styles/normal = SubResource("SB_slot")
+theme_override_styles/hover = SubResource("SB_slot_hover")
+theme_override_styles/pressed = SubResource("SB_slot_hover")
+theme_override_styles/focus = SubResource("SB_slot")
+clip_text = true

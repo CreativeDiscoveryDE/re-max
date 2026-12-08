@@ -1,0 +1,189 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scenes/storage_menu/storage_menu.gd" id="1_script"]
+[ext_resource type="FontVariation" uid="uid://bunb23e00w1o7" path="res://assets/fonts/rokkitt_bold.tres" id="3_rokkitt"]
+[ext_resource type="Texture2D" path="res://scenes/storage_menu/img/DEPOTFRM.png" id="t_FRAME"]
+[ext_resource type="Texture2D" path="res://scenes/storage_menu/img/DPTMNUUP.png" id="t_MNUUP"]
+[ext_resource type="Texture2D" path="res://scenes/storage_menu/img/DPTMNUDN.png" id="t_MNUDN"]
+[ext_resource type="Texture2D" path="res://scenes/storage_menu/img/DPTUP_UP.png" id="t_UPUP"]
+[ext_resource type="Texture2D" path="res://scenes/storage_menu/img/DPTUP_DN.png" id="t_UPDN"]
+[ext_resource type="Texture2D" path="res://scenes/storage_menu/img/DPTDN_UP.png" id="t_DNUP"]
+[ext_resource type="Texture2D" path="res://scenes/storage_menu/img/DPTDN_DN.png" id="t_DNDN"]
+[ext_resource type="Texture2D" path="res://scenes/storage_menu/img/DPTHP_UP.png" id="t_HPUP"]
+[ext_resource type="Texture2D" path="res://scenes/storage_menu/img/DPTHP_DN.png" id="t_HPDN"]
+
+[sub_resource type="LabelSettings" id="LS_button"]
+font = ExtResource("3_rokkitt")
+font_size = 40
+font_color = Color(0.9019608, 0.79607844, 0.6117647, 1)
+outline_size = 4
+outline_color = Color(0, 0, 0, 1)
+
+[node name="StorageMenu" type="Control"]
+process_mode = 3
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_script")
+
+[node name="Dim" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.6)
+
+[node name="Frame" type="TextureRect" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -1440.0
+offset_top = -1080.0
+offset_right = 1440.0
+offset_bottom = 1080.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("t_FRAME")
+
+[node name="Slots" type="Control" parent="Frame"]
+unique_name_in_owner = true
+layout_mode = 0
+mouse_filter = 2
+
+[node name="ActivateAll" type="TextureButton" parent="Frame"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 2299.5
+offset_top = 1134.0
+offset_right = 2735.5
+offset_bottom = 1242.0
+texture_normal = ExtResource("t_MNUUP")
+texture_pressed = ExtResource("t_MNUDN")
+texture_disabled = ExtResource("t_MNUDN")
+
+[node name="Label" type="Label" parent="Frame/ActivateAll"]
+layout_mode = 0
+offset_right = 414.0
+offset_bottom = 99.0
+text = "STORE_ACTIVATE_ALL"
+label_settings = SubResource("LS_button")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ReloadAll" type="TextureButton" parent="Frame"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 2299.5
+offset_top = 1246.5
+offset_right = 2735.5
+offset_bottom = 1354.5
+texture_normal = ExtResource("t_MNUUP")
+texture_pressed = ExtResource("t_MNUDN")
+texture_disabled = ExtResource("t_MNUDN")
+
+[node name="Label" type="Label" parent="Frame/ReloadAll"]
+layout_mode = 0
+offset_right = 414.0
+offset_bottom = 99.0
+text = "STORE_RELOAD_ALL"
+label_settings = SubResource("LS_button")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="RepairAll" type="TextureButton" parent="Frame"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 2299.5
+offset_top = 1359.0
+offset_right = 2735.5
+offset_bottom = 1467.0
+texture_normal = ExtResource("t_MNUUP")
+texture_pressed = ExtResource("t_MNUDN")
+texture_disabled = ExtResource("t_MNUDN")
+
+[node name="Label" type="Label" parent="Frame/RepairAll"]
+layout_mode = 0
+offset_right = 414.0
+offset_bottom = 99.0
+text = "STORE_REPAIR_ALL"
+label_settings = SubResource("LS_button")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="UpgradeAll" type="TextureButton" parent="Frame"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 2299.5
+offset_top = 1471.5
+offset_right = 2735.5
+offset_bottom = 1579.5
+texture_normal = ExtResource("t_MNUUP")
+texture_pressed = ExtResource("t_MNUDN")
+texture_disabled = ExtResource("t_MNUDN")
+
+[node name="Label" type="Label" parent="Frame/UpgradeAll"]
+layout_mode = 0
+offset_right = 414.0
+offset_bottom = 99.0
+text = "STORE_UPGRADE_ALL"
+label_settings = SubResource("LS_button")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Done" type="TextureButton" parent="Frame"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 2299.5
+offset_top = 1674.0
+offset_right = 2735.5
+offset_bottom = 1782.0
+texture_normal = ExtResource("t_MNUUP")
+texture_pressed = ExtResource("t_MNUDN")
+
+[node name="Label" type="Label" parent="Frame/Done"]
+layout_mode = 0
+offset_right = 414.0
+offset_bottom = 99.0
+text = "BUILD_DONE"
+label_settings = SubResource("LS_button")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Up" type="TextureButton" parent="Frame"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 2268.0
+offset_top = 1917.0
+offset_right = 2380.0
+offset_bottom = 2029.0
+texture_normal = ExtResource("t_UPUP")
+texture_pressed = ExtResource("t_UPDN")
+
+[node name="Down" type="TextureButton" parent="Frame"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 2385.0
+offset_top = 1917.0
+offset_right = 2502.0
+offset_bottom = 2029.0
+texture_normal = ExtResource("t_DNUP")
+texture_pressed = ExtResource("t_DNDN")
+
+[node name="Help" type="TextureButton" parent="Frame"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 2628.0
+offset_top = 1917.0
+offset_right = 2768.0
+offset_bottom = 2034.0
+texture_normal = ExtResource("t_HPUP")
+texture_pressed = ExtResource("t_HPDN")

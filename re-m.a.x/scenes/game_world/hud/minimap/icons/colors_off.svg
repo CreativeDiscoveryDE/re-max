@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 64 64">
+<g transform="translate(1.5 1.5)">
+        <line x1="16" y1="8" x2="16" y2="58" stroke="#ecd6ad" stroke-width="5" stroke-linecap="round"/>
+        <path d="M18 10 C28 5 36 15 50 10 L50 32 C36 37 28 27 18 32 Z" fill="#ecd6ad"/>
+</g>
+<g transform="translate(0 0)">
+        <line x1="16" y1="8" x2="16" y2="58" stroke="#2a2117" stroke-width="5" stroke-linecap="round"/>
+        <path d="M18 10 C28 5 36 15 50 10 L50 32 C36 37 28 27 18 32 Z" fill="#2a2117"/>
+</g>
+</svg>

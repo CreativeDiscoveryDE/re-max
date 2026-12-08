@@ -1,0 +1,806 @@
+{
+ "_source": "Original-Credits wie in M.A.X. (1996), Reihenfolge und Namen aus menu_credits_menu_loop des Ports klei1984/max; Abschnitt re-m.a.x am Ende",
+ "lines": [
+  [
+   "title",
+   "CREDITS_0A6F"
+  ],
+  [
+   "name",
+   "Ali Atabek"
+  ],
+  [],
+  [
+   "title",
+   "CREDITS_A980"
+  ],
+  [
+   "name",
+   "Ali Atabek"
+  ],
+  [
+   "name",
+   "Paul Kellner"
+  ],
+  [],
+  [
+   "title",
+   "CREDITS_095F"
+  ],
+  [
+   "name",
+   "Ali Atabek"
+  ],
+  [
+   "name",
+   "Paul Kellner"
+  ],
+  [
+   "name",
+   "Gus Smedstad"
+  ],
+  [],
+  [
+   "title",
+   "CREDITS_F482"
+  ],
+  [
+   "name",
+   "Dave Boulanger"
+  ],
+  [],
+  [
+   "title",
+   "CREDITS_80F9"
+  ],
+  [
+   "title",
+   "CREDITS_8BC0"
+  ],
+  [
+   "name",
+   "Gus Smedstad"
+  ],
+  [],
+  [
+   "title",
+   "CREDITS_C663"
+  ],
+  [
+   "name",
+   "Dave Boulanger"
+  ],
+  [
+   "name",
+   "Bernie Weir"
+  ],
+  [],
+  [
+   "title",
+   "CREDITS_BEFB"
+  ],
+  [
+   "name",
+   "Darren Monahan"
+  ],
+  [],
+  [
+   "title",
+   "CREDITS_662E"
+  ],
+  [
+   "name",
+   "Tony Postma"
+  ],
+  [
+   "name",
+   "Arlene C. Somers"
+  ],
+  [],
+  [
+   "title",
+   "CREDITS_41CD"
+  ],
+  [
+   "name",
+   "Chris Regalado"
+  ],
+  [
+   "name",
+   "Mark Bergo"
+  ],
+  [
+   "name",
+   "Arlene C. Somers"
+  ],
+  [
+   "name",
+   "Mike Dean"
+  ],
+  [],
+  [
+   "title",
+   "CREDITS_7891"
+  ],
+  [
+   "name",
+   "Tony Postma"
+  ],
+  [],
+  [
+   "title",
+   "CREDITS_C82A"
+  ],
+  [
+   "name",
+   "Cheryl Austin"
+  ],
+  [],
+  [
+   "title",
+   "CREDITS_68E0"
+  ],
+  [
+   "name",
+   "Arlene C. Somers"
+  ],
+  [],
+  [
+   "title",
+   "CREDITS_2519"
+  ],
+  [
+   "name",
+   "Ali Atabek"
+  ],
+  [
+   "name",
+   "Mark Bergo"
+  ],
+  [],
+  [
+   "title",
+   "CREDITS_8850"
+  ],
+  [
+   "name",
+   "Ali Atabek"
+  ],
+  [
+   "name",
+   "Paul Kellner"
+  ],
+  [
+   "name",
+   "Steve Perrin"
+  ],
+  [
+   "name",
+   "Gus Smedstad"
+  ],
+  [],
+  [
+   "title",
+   "CREDITS_9AD1"
+  ],
+  [
+   "name",
+   "Charles Deenen"
+  ],
+  [],
+  [
+   "title",
+   "CREDITS_0FD1"
+  ],
+  [
+   "name",
+   "Steve Perrin"
+  ],
+  [],
+  [
+   "title",
+   "CREDITS_FE3D"
+  ],
+  [
+   "name",
+   "Paul Kellner"
+  ],
+  [
+   "name",
+   "Tony Postma"
+  ],
+  [
+   "name",
+   "Amy Mitchell"
+  ],
+  [
+   "name",
+   "Laura Mitchell"
+  ],
+  [],
+  [
+   "title",
+   "CREDITS_936A"
+  ],
+  [
+   "name",
+   "Kelly Newcomb"
+  ],
+  [],
+  [
+   "title",
+   "CREDITS_1331"
+  ],
+  [
+   "name",
+   "Tony Postma"
+  ],
+  [],
+  [
+   "title",
+   "CREDITS_E06F"
+  ],
+  [
+   "name",
+   "Chad Allison"
+  ],
+  [],
+  [
+   "title",
+   "CREDITS_919B"
+  ],
+  [
+   "name",
+   "Colin Totman"
+  ],
+  [],
+  [
+   "title",
+   "CREDITS_C35A"
+  ],
+  [
+   "name",
+   "Cory Nelson"
+  ],
+  [],
+  [
+   "title",
+   "CREDITS_0674"
+  ],
+  [
+   "name",
+   "Amy Mitchell"
+  ],
+  [
+   "name",
+   "Chris Peak"
+  ],
+  [
+   "name",
+   "Quinn Summers"
+  ],
+  [
+   "name",
+   "Doug Avery"
+  ],
+  [
+   "name",
+   "Steve McLafferty"
+  ],
+  [
+   "name",
+   "Erick Lujan"
+  ],
+  [
+   "name",
+   "Steve Victory"
+  ],
+  [
+   "name",
+   "James Dunn"
+  ],
+  [
+   "name",
+   "Henry Kahng"
+  ],
+  [
+   "name",
+   "Bill Field"
+  ],
+  [
+   "name",
+   "Steve Reed"
+  ],
+  [
+   "name",
+   "John Stavros"
+  ],
+  [
+   "name",
+   "Steve Baldoni"
+  ],
+  [
+   "name",
+   "Richard Barker"
+  ],
+  [
+   "name",
+   "Tony Bland"
+  ],
+  [
+   "name",
+   "Larry Smith"
+  ],
+  [
+   "name",
+   "Daniel Huffman"
+  ],
+  [
+   "name",
+   "Arlen Nydam"
+  ],
+  [
+   "name",
+   "Charles Crail"
+  ],
+  [
+   "name",
+   "Rene Hakiki"
+  ],
+  [
+   "name",
+   "Jon Atabek"
+  ],
+  [
+   "name",
+   "Robert Wood"
+  ],
+  [],
+  [
+   "title",
+   "CREDITS_498A"
+  ],
+  [
+   "name",
+   "Julian Ridley"
+  ],
+  [],
+  [
+   "title",
+   "CREDITS_6FBD"
+  ],
+  [
+   "name",
+   "JBI, Los Angeles"
+  ],
+  [],
+  [
+   "title",
+   "CREDITS_364B"
+  ],
+  [
+   "name",
+   "Gary Burke"
+  ],
+  [
+   "name",
+   "Sylvie Nguyen"
+  ],
+  [
+   "name",
+   "Ed Robales"
+  ],
+  [],
+  [
+   "title",
+   "CREDITS_A8A5"
+  ],
+  [
+   "name",
+   "Bill Delk"
+  ],
+  [
+   "name",
+   "Aaron J. Meyers"
+  ],
+  [],
+  [
+   "title",
+   "CREDITS_0853"
+  ],
+  [
+   "name",
+   "John Werner"
+  ],
+  [],
+  [
+   "title",
+   "CREDITS_09FB"
+  ],
+  [
+   "name",
+   "Dan Forsyth"
+  ],
+  [
+   "name",
+   "John Parker"
+  ],
+  [
+   "name",
+   "Aaron Olaiz"
+  ],
+  [
+   "name",
+   "Derek Gibbs"
+  ],
+  [
+   "name",
+   "Phuong Nguyen"
+  ],
+  [
+   "name",
+   "Marc Duran"
+  ],
+  [],
+  [
+   "title",
+   "CREDITS_51C9"
+  ],
+  [
+   "name",
+   "Paul Edelstein"
+  ],
+  [],
+  [
+   "title",
+   "CREDITS_9DC7"
+  ],
+  [
+   "name",
+   "Bill Stoudt"
+  ],
+  [],
+  [
+   "title",
+   "CREDITS_F6A7"
+  ],
+  [
+   "name",
+   "Jim Veevaert"
+  ],
+  [],
+  [
+   "title",
+   "CREDITS_ABC4"
+  ],
+  [
+   "name",
+   "Dean Schulte"
+  ],
+  [],
+  [
+   "title",
+   "CREDITS_0AE1"
+  ],
+  [
+   "name",
+   "Julie Roether"
+  ],
+  [],
+  [
+   "title",
+   "CREDITS_8EAD"
+  ],
+  [
+   "name",
+   "Nicole Pelerine"
+  ],
+  [
+   "name",
+   "Brian Cummings"
+  ],
+  [],
+  [
+   "title",
+   "CREDITS_FAB6"
+  ],
+  [
+   "name",
+   "Charles Deenen"
+  ],
+  [],
+  [
+   "title",
+   "CREDITS_1795"
+  ],
+  [
+   "name",
+   "Chris Borders"
+  ],
+  [],
+  [
+   "title",
+   "CREDITS_B291"
+  ],
+  [
+   "name",
+   "Craig Duman"
+  ],
+  [],
+  [
+   "title",
+   "CREDITS_31F7"
+  ],
+  [
+   "name",
+   "Sergio Bustamante"
+  ],
+  [
+   "name",
+   "Chris Borders"
+  ],
+  [
+   "name",
+   "Craig Duman"
+  ],
+  [
+   "name",
+   "Doug Rappaport"
+  ],
+  [],
+  [
+   "title",
+   "CREDITS_B23A"
+  ],
+  [
+   "name",
+   "Brian Luzietti"
+  ],
+  [],
+  [
+   "title",
+   "CREDITS_F0F9"
+  ],
+  [
+   "name",
+   "Rick Jackson"
+  ],
+  [],
+  [
+   "title",
+   "CREDITS_D040"
+  ],
+  [
+   "name",
+   "Digital Brothers"
+  ],
+  [],
+  [
+   "title",
+   "CREDITS_9964"
+  ],
+  [
+   "name",
+   "Gregory G. Allen"
+  ],
+  [
+   "name",
+   "Larry Peacock"
+  ],
+  [],
+  [
+   "title",
+   "CREDITS_177B"
+  ],
+  [
+   "name",
+   "Craig Duman"
+  ],
+  [],
+  [
+   "title",
+   "CREDITS_67E6"
+  ],
+  [
+   "name",
+   "James Doyle"
+  ],
+  [
+   "name",
+   "Apple's Animation"
+  ],
+  [],
+  [
+   "title",
+   "CREDITS_C5AF"
+  ],
+  [
+   "name",
+   "Albert Olsen for Four Bars Intertainment"
+  ],
+  [],
+  [
+   "title",
+   "CREDITS_9376"
+  ],
+  [
+   "name",
+   "David Farmer"
+  ],
+  [
+   "name",
+   "Harry Cohen"
+  ],
+  [
+   "name",
+   "Jeffrey R. Whitcher"
+  ],
+  [
+   "name",
+   "Elisabeth Flaum"
+  ],
+  [],
+  [
+   "title",
+   "CREDITS_387D"
+  ],
+  [
+   "name",
+   "Ken Teaney"
+  ],
+  [
+   "name",
+   "Mashall Garlington"
+  ],
+  [],
+  [
+   "title",
+   "CREDITS_99E0"
+  ],
+  [
+   "name",
+   "Charles Deenen"
+  ],
+  [],
+  [
+   "title",
+   "CREDITS_12F1"
+  ],
+  [
+   "name",
+   "Doug Rappaport"
+  ],
+  [],
+  [
+   "title",
+   "CREDITS_85C8"
+  ],
+  [
+   "name",
+   "Doug Rappaport"
+  ],
+  [
+   "name",
+   "Sergio Bustamante"
+  ],
+  [],
+  [
+   "title",
+   "CREDITS_F813"
+  ],
+  [
+   "title",
+   "CREDITS_11AE"
+  ],
+  [
+   "title",
+   "CREDITS_06D1"
+  ],
+  [
+   "title",
+   "CREDITS_B2A8"
+  ],
+  [],
+  [],
+  [],
+  [],
+  [
+   "title",
+   "CREDITS_7A22"
+  ],
+  [
+   "title",
+   "CREDITS_EFB3"
+  ],
+  [
+   "title",
+   "CREDITS_FDA7"
+  ],
+  [
+   "title",
+   "CREDITS_AB0A"
+  ],
+  [
+   "title",
+   "CREDITS_163C"
+  ],
+  [],
+  [],
+  [],
+  [
+   "title",
+   "CREDITS_REMAX"
+  ],
+  [],
+  [
+   "title",
+   "CREDITS_REMAX_BY"
+  ],
+  [
+   "name",
+   "Rene"
+  ],
+  [
+   "name",
+   "Claude (Anthropic)"
+  ],
+  [],
+  [
+   "title",
+   "CREDITS_REMAX_THANKS"
+  ],
+  [
+   "name",
+   "klei1984"
+  ],
+  [
+   "title",
+   "CREDITS_REMAX_THANKS_FOR"
+  ],
+  [],
+  [],
+  [
+   "title",
+   "CREDITS_LICENSES"
+  ],
+  [
+   "name",
+   "Godot Engine – MIT"
+  ],
+  [
+   "name",
+   "M.A.X. Port (klei1984) – MIT"
+  ],
+  [
+   "name",
+   "Rokkitt – SIL OFL 1.1"
+  ],
+  [
+   "name",
+   "Roboto Slab – Apache 2.0"
+  ],
+  [
+   "name",
+   "Hack – MIT / Bitstream Vera"
+  ],
+  [
+   "title",
+   "CREDITS_LICENSE_TEXTS"
+  ],
+  [
+   "name",
+   "github.com/CreativeDiscoveryDE/re-max"
+  ],
+  [],
+  [
+   "name",
+   "M.A.X. © 1996 Interplay Productions"
+  ],
+  [
+   "title",
+   "CREDITS_FAN_PROJECT"
+  ],
+  [],
+  []
+ ]
+}

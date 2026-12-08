@@ -1,0 +1,57 @@
+[gd_scene format=3 uid="uid://b8p0t4herko5m"]
+
+[ext_resource type="PackedScene" path="res://scenes/game_world/hud/unit_info/unit_info.tscn" id="1_unit_info"]
+[ext_resource type="PackedScene" uid="uid://s25x1d5qirlh" path="res://scenes/game_world/hud/minimap/minimap.tscn" id="2_minimap"]
+[ext_resource type="PackedScene" uid="uid://s0xv3w2eo8m8" path="res://scenes/game_world/hud/coordinates/coordinates.tscn" id="3_coords"]
+
+[node name="HudBottom" type="Control" unique_id=855479168]
+layout_mode = 3
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 0
+mouse_filter = 2
+
+[node name="UnitInfo" parent="." unique_id=1430934483 instance=ExtResource("1_unit_info")]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -481.5
+offset_top = -128.0
+offset_right = 481.5
+offset_bottom = 64.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="Minimap" parent="." unique_id=1657694227 instance=ExtResource("2_minimap")]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 100.0
+offset_top = -560.0
+offset_right = 720.0
+offset_bottom = 28.0
+grow_vertical = 0
+
+[node name="Coordinates" parent="." unique_id=357892021 instance=ExtResource("3_coords")]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -380.0
+offset_top = -100.0
+offset_right = -96.0
+offset_bottom = 51.0
+grow_horizontal = 0
+grow_vertical = 0

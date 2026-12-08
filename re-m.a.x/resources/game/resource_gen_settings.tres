@@ -1,0 +1,96 @@
+[gd_resource type="Resource" script_class="ResourceGenSettings" format=3 uid="uid://bygrj5rbx4b1a"]
+
+[ext_resource type="Script" uid="uid://c3h0iafbnwdai" path="res://scripts/game/resource_level.gd" id="1_fcb5p"]
+[ext_resource type="Script" uid="uid://4y8go2kmjvl3" path="res://scripts/game/resource_gen_settings.gd" id="2_foixl"]
+
+[sub_resource type="Resource" id="Resource_sxxbx"]
+script = ExtResource("1_fcb5p")
+normal_min = 1
+normal_max = 2
+concentrate_min = 8
+concentrate_max = 12
+separation = 29
+diffusion = 6
+zone_min = 2
+zone_max = 1
+
+[sub_resource type="Resource" id="Resource_m02ll"]
+script = ExtResource("1_fcb5p")
+normal_min = 2
+normal_max = 3
+concentrate_min = 12
+concentrate_max = 16
+separation = 24
+zone_min = 3
+zone_max = 2
+
+[sub_resource type="Resource" id="Resource_4pheg"]
+script = ExtResource("1_fcb5p")
+normal_min = 2
+normal_max = 4
+concentrate_min = 16
+concentrate_max = 16
+diffusion = 4
+zone_min = 4
+zone_max = 3
+
+[sub_resource type="Resource" id="Resource_mba5c"]
+script = ExtResource("1_fcb5p")
+concentrate_min = 5
+concentrate_max = 9
+separation = 39
+diffusion = 6
+
+[sub_resource type="Resource" id="Resource_3n3bs"]
+script = ExtResource("1_fcb5p")
+concentrate_min = 8
+concentrate_max = 12
+separation = 32
+zone_max = 1
+
+[sub_resource type="Resource" id="Resource_p2n5b"]
+script = ExtResource("1_fcb5p")
+normal_max = 1
+concentrate_min = 12
+concentrate_max = 16
+separation = 26
+diffusion = 4
+zone_min = 1
+zone_max = 2
+
+[sub_resource type="Resource" id="Resource_rh2ai"]
+script = ExtResource("1_fcb5p")
+normal_max = 3
+concentrate_min = 8
+concentrate_max = 12
+separation = 28
+diffusion = 6
+zone_min = 4
+zone_max = 16
+
+[sub_resource type="Resource" id="Resource_irae7"]
+script = ExtResource("1_fcb5p")
+normal_max = 5
+concentrate_min = 13
+concentrate_max = 16
+separation = 23
+zone_min = 6
+zone_max = 17
+
+[sub_resource type="Resource" id="Resource_4tkyv"]
+script = ExtResource("1_fcb5p")
+normal_min = 1
+normal_max = 5
+concentrate_min = 16
+concentrate_max = 16
+separation = 19
+diffusion = 4
+zone_min = 7
+zone_max = 18
+
+[resource]
+script = ExtResource("2_foixl")
+raw = Array[ExtResource("1_fcb5p")]([SubResource("Resource_rh2ai"), SubResource("Resource_irae7"), SubResource("Resource_4tkyv")])
+fuel = Array[ExtResource("1_fcb5p")]([SubResource("Resource_sxxbx"), SubResource("Resource_m02ll"), SubResource("Resource_4pheg")])
+gold = Array[ExtResource("1_fcb5p")]([SubResource("Resource_mba5c"), SubResource("Resource_3n3bs"), SubResource("Resource_p2n5b")])
+mixed_separation = PackedInt32Array(49, 44, 40, 36, 33)

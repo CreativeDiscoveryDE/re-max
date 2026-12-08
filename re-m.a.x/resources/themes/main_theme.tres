@@ -1,0 +1,46 @@
+[gd_resource type="Theme" format=3 uid="uid://b7baimfypvk4h"]
+
+[ext_resource type="FontFile" uid="uid://cw84rmhbkwcdo" path="res://assets/fonts/RobotoSlab-VariableFont_wght.ttf" id="1_x2ak3"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8fbn2"]
+bg_color = Color(0.2901961, 0.2509804, 0.1882353, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.5764706, 0.41960785, 0.30980393, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_53nsy"]
+bg_color = Color(0.16470589, 0.14509805, 0.1254902, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.5764706, 0.41960785, 0.30980393, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_tooltip"]
+content_margin_left = 16.0
+content_margin_top = 10.0
+content_margin_right = 16.0
+content_margin_bottom = 10.0
+bg_color = Color(0.16470589, 0.14509805, 0.1254902, 0.95)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.5764706, 0.41960785, 0.30980393, 1)
+
+[resource]
+PopupMenu/colors/font_color = Color(0.9019608, 0.79607844, 0.6117647, 1)
+PopupMenu/colors/font_hover_color = Color(1, 1, 1, 1)
+PopupMenu/constants/item_end_padding = 16
+PopupMenu/constants/item_start_padding = 16
+PopupMenu/constants/v_separation = 12
+PopupMenu/font_sizes/font_size = 30
+PopupMenu/fonts/font = ExtResource("1_x2ak3")
+PopupMenu/styles/hover = SubResource("StyleBoxFlat_8fbn2")
+PopupMenu/styles/panel = SubResource("StyleBoxFlat_53nsy")
+TooltipLabel/colors/font_color = Color(0.9019608, 0.79607844, 0.6117647, 1)
+TooltipLabel/font_sizes/font_size = 30
+TooltipLabel/fonts/font = ExtResource("1_x2ak3")
+TooltipPanel/styles/panel = SubResource("StyleBoxFlat_tooltip")

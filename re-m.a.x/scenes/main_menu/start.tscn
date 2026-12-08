@@ -1,0 +1,367 @@
+[gd_scene format=3 uid="uid://ceepg5j0v2vxt"]
+
+[ext_resource type="Texture2D" uid="uid://y1qdpbk2nmpm" path="res://assets/ui/background.png" id="1_k8so1"]
+[ext_resource type="Script" uid="uid://bd1st8tb71ttb" path="res://scenes/main_menu/start.gd" id="1_rv8ql"]
+[ext_resource type="Texture2D" path="res://scenes/main_menu/logo_remake.png" id="2_s21sq"]
+[ext_resource type="FontVariation" uid="uid://bunb23e00w1o7" path="res://assets/fonts/rokkitt_bold.tres" id="3_fdvyk"]
+[ext_resource type="FontFile" uid="uid://cw84rmhbkwcdo" path="res://assets/fonts/RobotoSlab-VariableFont_wght.ttf" id="4_14m4u"]
+[ext_resource type="Texture2D" uid="uid://b6w3erql8q3f" path="res://scenes/main_menu/MenuLabel.png" id="4_k1xg6"]
+[ext_resource type="Texture2D" uid="uid://cli6xm15hjfa7" path="res://scenes/main_menu/BGRSCRNL.png" id="5_83uef"]
+[ext_resource type="Texture2D" uid="uid://doistw2607h5w" path="res://scenes/main_menu/BGRSCRNR.png" id="6_snx3c"]
+[ext_resource type="Texture2D" uid="uid://d0eskqirl5g4c" path="res://scenes/main_menu/BLANK_UP.png" id="7_un40y"]
+[ext_resource type="Texture2D" uid="uid://cac81yl55ua2" path="res://scenes/main_menu/BLANK_DN.png" id="8_nn0dm"]
+[ext_resource type="FontFile" uid="uid://cdlu83efptts" path="res://assets/fonts/Hack-Regular.ttf" id="9_snx3c"]
+[ext_resource type="Texture2D" uid="uid://c5g8mlqdxe0pe" path="res://scenes/main_menu/SBLNK_UP_0_0.png" id="10_bs7fs"]
+[ext_resource type="Texture2D" uid="uid://4tgsacxqtymj" path="res://scenes/main_menu/SBLNK_DN_0_0.png" id="11_rv8ql"]
+[ext_resource type="AudioStream" uid="uid://ca1nemfb8mr2m" path="res://assets/audio/music/MainSound.wav" id="14_14m4u"]
+[ext_resource type="AudioStream" uid="uid://bnwb6trkixbee" path="res://assets/audio/sfx_ui/MENGENS4.WAV" id="15_qgxpt"]
+[ext_resource type="Script" uid="uid://rxkj5dt81seu" path="res://scenes/main_menu/unit_showcase.gd" id="16_rnp5l"]
+[ext_resource type="PackedScene" uid="uid://ce154oprjnlik" path="res://scenes/settings_menu/settings_menu.tscn" id="17_rnp5l"]
+[ext_resource type="PackedScene" path="res://scenes/save_load/save_load_dialog.tscn" id="30_saveload"]
+[ext_resource type="PackedScene" path="res://scenes/options_menu/options_menu.tscn" id="31_options"]
+[ext_resource type="PackedScene" path="res://scenes/team_menu/team_menu.tscn" id="32_team"]
+[ext_resource type="PackedScene" path="res://scenes/purchase_menu/purchase_menu.tscn" id="33_purchase"]
+[ext_resource type="PackedScene" path="res://scenes/planet_menu/planet_menu.tscn" id="34_planet"]
+[ext_resource type="PackedScene" uid="uid://bpumcdo0hj6pi" path="res://scenes/clan_menu/clan_menu.tscn" id="35_clan"]
+[ext_resource type="PackedScene" path="res://scenes/credits/credits.tscn" id="40_credits"]
+[ext_resource type="Texture2D" uid="uid://cdeyor4ta6s4q" path="res://assets/ui/MLOGO.png" id="41_logo"]
+
+[sub_resource type="FontVariation" id="FontVariation_igjqf"]
+base_font = ExtResource("4_14m4u")
+spacing_glyph = 12
+spacing_space = 4
+
+[sub_resource type="LabelSettings" id="LabelSettings_wjauc"]
+font = SubResource("FontVariation_igjqf")
+font_size = 50
+font_color = Color(0.78431374, 0.6666667, 0.5019608, 1)
+shadow_size = 2
+shadow_color = Color(0, 0, 0, 0.7058824)
+shadow_offset = Vector2(2, 2)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ewpxc"]
+texture = ExtResource("4_k1xg6")
+
+[sub_resource type="LabelSettings" id="LabelSettings_u6ltn"]
+font = ExtResource("3_fdvyk")
+font_size = 40
+font_color = Color(0.03137255, 0.8392157, 0.023529412, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_ewpxc"]
+font = ExtResource("9_snx3c")
+font_size = 60
+font_color = Color(0.9019608, 0.79607844, 0.6117647, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_dgsy0"]
+font = ExtResource("4_14m4u")
+font_size = 55
+font_color = Color(0, 0, 0, 1)
+
+[node name="StartScreen" type="Control" unique_id=1660875514]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_rv8ql")
+
+[node name="Background" type="TextureRect" parent="." unique_id=919505565]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("1_k8so1")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Layout" type="MarginContainer" parent="." unique_id=886071827]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="VBox" type="VBoxContainer" parent="Layout" unique_id=1669516404]
+layout_mode = 2
+theme_override_constants/separation = 30
+
+[node name="Logo4xAi" type="TextureRect" parent="Layout/VBox" unique_id=313224458]
+layout_mode = 2
+size_flags_horizontal = 4
+texture = ExtResource("2_s21sq")
+
+[node name="SubHeadline" type="Label" parent="Layout/VBox" unique_id=121178223]
+layout_mode = 2
+size_flags_horizontal = 4
+text = "MECHANIZED ASSAULT & EXPLORATION"
+label_settings = SubResource("LabelSettings_wjauc")
+
+[node name="MenuLabel" type="Label" parent="Layout/VBox" unique_id=335296451]
+custom_minimum_size = Vector2(779, 78)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_styles/normal = SubResource("StyleBoxTexture_ewpxc")
+text = "MENU_TITLE"
+label_settings = SubResource("LabelSettings_u6ltn")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TopSpacer" type="Control" parent="Layout/VBox" unique_id=263938996]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+mouse_filter = 2
+
+[node name="Main" type="HBoxContainer" parent="Layout/VBox" unique_id=1793604898]
+layout_mode = 2
+theme_override_constants/separation = 310
+alignment = 1
+
+[node name="ShowcasePanel" type="Control" parent="Layout/VBox/Main" unique_id=1073955592]
+custom_minimum_size = Vector2(1270, 1035)
+layout_mode = 2
+mouse_filter = 2
+
+[node name="UnitShowcase" type="TextureRect" parent="Layout/VBox/Main/ShowcasePanel" unique_id=645583334]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 30.0
+offset_top = 35.0
+offset_right = 1230.0
+offset_bottom = 995.0
+expand_mode = 1
+stretch_mode = 5
+script = ExtResource("16_rnp5l")
+interval = 8.0
+
+[node name="Bgrscrnl" type="Sprite2D" parent="Layout/VBox/Main/ShowcasePanel" unique_id=2038516981]
+position = Vector2(320, 520)
+texture = ExtResource("5_83uef")
+
+[node name="Bgrscrnr" type="Sprite2D" parent="Layout/VBox/Main/ShowcasePanel" unique_id=1081841908]
+position = Vector2(960, 520)
+texture = ExtResource("6_snx3c")
+
+[node name="Buttons" type="VBoxContainer" parent="Layout/VBox/Main" unique_id=661372846]
+layout_mode = 2
+theme_override_constants/separation = 34
+
+[node name="NewGame" type="TextureButton" parent="Layout/VBox/Main/Buttons" unique_id=420659066]
+unique_name_in_owner = true
+layout_mode = 2
+texture_normal = ExtResource("7_un40y")
+texture_pressed = ExtResource("8_nn0dm")
+
+[node name="Label" type="Label" parent="Layout/VBox/Main/Buttons/NewGame" unique_id=1218149449]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "MENU_NEW_GAME"
+label_settings = SubResource("LabelSettings_ewpxc")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="LoadGame" type="TextureButton" parent="Layout/VBox/Main/Buttons" unique_id=1835027742]
+unique_name_in_owner = true
+layout_mode = 2
+texture_normal = ExtResource("7_un40y")
+texture_pressed = ExtResource("8_nn0dm")
+
+[node name="Label" type="Label" parent="Layout/VBox/Main/Buttons/LoadGame" unique_id=358327569]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "MENU_LOAD_GAME"
+label_settings = SubResource("LabelSettings_ewpxc")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Multiplayer" type="TextureButton" parent="Layout/VBox/Main/Buttons" unique_id=1215078994]
+unique_name_in_owner = true
+layout_mode = 2
+texture_normal = ExtResource("7_un40y")
+texture_pressed = ExtResource("8_nn0dm")
+
+[node name="Label" type="Label" parent="Layout/VBox/Main/Buttons/Multiplayer" unique_id=2004928887]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "MENU_MULTIPLAYER"
+label_settings = SubResource("LabelSettings_ewpxc")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Setup" type="TextureButton" parent="Layout/VBox/Main/Buttons" unique_id=757033540]
+unique_name_in_owner = true
+layout_mode = 2
+texture_normal = ExtResource("7_un40y")
+texture_pressed = ExtResource("8_nn0dm")
+
+[node name="Label" type="Label" parent="Layout/VBox/Main/Buttons/Setup" unique_id=537987163]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "MENU_SETUP"
+label_settings = SubResource("LabelSettings_ewpxc")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Introduction" type="TextureButton" parent="Layout/VBox/Main/Buttons" unique_id=2103078220]
+unique_name_in_owner = true
+layout_mode = 2
+texture_normal = ExtResource("7_un40y")
+texture_pressed = ExtResource("8_nn0dm")
+
+[node name="Label" type="Label" parent="Layout/VBox/Main/Buttons/Introduction" unique_id=1112232144]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "MENU_INTRO"
+label_settings = SubResource("LabelSettings_ewpxc")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Credits" type="TextureButton" parent="Layout/VBox/Main/Buttons" unique_id=150699049]
+unique_name_in_owner = true
+layout_mode = 2
+texture_normal = ExtResource("7_un40y")
+texture_pressed = ExtResource("8_nn0dm")
+
+[node name="Label" type="Label" parent="Layout/VBox/Main/Buttons/Credits" unique_id=1492664611]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "MENU_CREDITS"
+label_settings = SubResource("LabelSettings_ewpxc")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ExitSpacer" type="Control" parent="Layout/VBox/Main/Buttons" unique_id=269013479]
+custom_minimum_size = Vector2(0, 66)
+layout_mode = 2
+mouse_filter = 2
+
+[node name="Exit" type="TextureButton" parent="Layout/VBox/Main/Buttons" unique_id=1168696538]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 4
+texture_normal = ExtResource("10_bs7fs")
+texture_pressed = ExtResource("11_rv8ql")
+
+[node name="Label" type="Label" parent="Layout/VBox/Main/Buttons/Exit" unique_id=1402623496]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "MENU_EXIT"
+label_settings = SubResource("LabelSettings_ewpxc")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BalanceSpacer" type="Control" parent="Layout/VBox/Main" unique_id=1239909746]
+layout_mode = 2
+mouse_filter = 2
+
+[node name="Filler" type="Control" parent="Layout/VBox" unique_id=295946806]
+layout_mode = 2
+size_flags_vertical = 3
+mouse_filter = 2
+
+[node name="CopyrightLabel" type="Label" parent="Layout/VBox" unique_id=1462736476]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Copyright 1996-2026 Interplay Productions. V0.01"
+label_settings = SubResource("LabelSettings_dgsy0")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Musikplayer" type="AudioStreamPlayer" parent="." unique_id=1639817306]
+unique_name_in_owner = true
+stream = ExtResource("14_14m4u")
+autoplay = true
+bus = &"Music"
+
+[node name="SFXplayer" type="AudioStreamPlayer" parent="." unique_id=1587789984]
+unique_name_in_owner = true
+stream = ExtResource("15_qgxpt")
+bus = &"SFX"
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=285424596]
+layer = 10
+
+[node name="SettingsMenu" parent="CanvasLayer" unique_id=274328242 instance=ExtResource("17_rnp5l")]
+unique_name_in_owner = true
+visible = false
+
+[node name="SaveLoadDialog" parent="CanvasLayer" unique_id=244765617 instance=ExtResource("30_saveload")]
+unique_name_in_owner = true
+
+[node name="OptionsMenu" parent="CanvasLayer" unique_id=207869736 instance=ExtResource("31_options")]
+unique_name_in_owner = true
+
+[node name="PlanetMenu" parent="CanvasLayer" unique_id=387016494 instance=ExtResource("34_planet")]
+unique_name_in_owner = true
+
+[node name="TeamMenu" parent="CanvasLayer" unique_id=1587872685 instance=ExtResource("32_team")]
+unique_name_in_owner = true
+
+[node name="PurchaseMenu" parent="CanvasLayer" unique_id=1402721595 instance=ExtResource("33_purchase")]
+unique_name_in_owner = true
+
+[node name="ClanMenu" parent="CanvasLayer" unique_id=1754414314 instance=ExtResource("35_clan")]
+unique_name_in_owner = true
+
+[node name="CreditsScreen" parent="CanvasLayer" unique_id=1246114274 instance=ExtResource("40_credits")]
+unique_name_in_owner = true
+
+[node name="LogoScreen" type="ColorRect" parent="CanvasLayer" unique_id=161423214]
+unique_name_in_owner = true
+visible = false
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="Logo" type="TextureRect" parent="CanvasLayer/LogoScreen" unique_id=687392383]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("41_logo")
+expand_mode = 1
+stretch_mode = 5
+
+[connection signal="button_up" from="Layout/VBox/Main/Buttons/Setup" to="." method="_on_setup_button_up"]
+[connection signal="button_down" from="Layout/VBox/Main/Buttons/Exit" to="." method="_on_exit_button_down"]
+[connection signal="button_up" from="Layout/VBox/Main/Buttons/Exit" to="." method="_on_exit_button_up"]

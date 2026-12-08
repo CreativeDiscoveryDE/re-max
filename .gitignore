@@ -1,0 +1,35 @@
+# Original-Spieldaten (MAX.RES, WRL-Karten, Export) – niemals ins Repo
+/original/
+
+# Mockups und Referenz-Screenshots – bewusst nicht versioniert
+/grafiken/
+
+# Godot-Cache (wird beim Öffnen neu erzeugt)
+.godot/
+/re-m.a.x/android/
+
+# Blender-Sicherungskopien
+*.blend1
+*.blend2
+
+# Manuelle Backups (ersetzt durch Git)
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+
+# System
+.DS_Store
+Thumbs.db
+
+# Umgewandelte Original-Videos (aus original/*.MVE, siehe tools/convert_movies.sh)
+/re-m.a.x/assets/movies/
+
+# Exportierte Spiele (enthalten Original-Grafiken) – niemals ins Repo
+/Exports/
+*.exe
+*.pck
+
+# Logo-Vorlage mit Fremdbild – nur im alten privaten Archiv
+/blender/Max_LOGO.blend

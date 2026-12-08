@@ -1,0 +1,651 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scenes/purchase_menu/purchase_menu.gd" id="1_script"]
+[ext_resource type="Script" path="res://scenes/build_menu/build_stats.gd" id="2_stats"]
+[ext_resource type="FontVariation" uid="uid://bunb23e00w1o7" path="res://assets/fonts/rokkitt_bold.tres" id="3_rokkitt"]
+[ext_resource type="FontFile" path="res://assets/fonts/RobotoSlab-VariableFont_wght.ttf" id="4_roboto"]
+[ext_resource type="Script" path="res://scenes/build_menu/unit_list.gd" id="5_list"]
+[ext_resource type="Script" path="res://scenes/build_menu/unit_picture.gd" id="6_picture"]
+[ext_resource type="Texture2D" path="res://scenes/purchase_menu/img/CARGOPIC.png" id="t_FRAME"]
+[ext_resource type="Texture2D" path="res://scenes/upgrade_menu/img/VERTGOLD.png" id="t_VERTGOLD"]
+[ext_resource type="Texture2D" path="res://scenes/build_menu/img/BLDDES_U.png" id="t_BLDDES_U"]
+[ext_resource type="Texture2D" path="res://scenes/build_menu/img/BLDDES_D.png" id="t_BLDDES_D"]
+[ext_resource type="Texture2D" path="res://scenes/build_menu/img/BLDCAN_U.png" id="t_BLDCAN_U"]
+[ext_resource type="Texture2D" path="res://scenes/build_menu/img/BLDCAN_D.png" id="t_BLDCAN_D"]
+[ext_resource type="Texture2D" path="res://scenes/build_menu/img/BLDHLP_U.png" id="t_BLDHLP_U"]
+[ext_resource type="Texture2D" path="res://scenes/build_menu/img/BLDHLP_D.png" id="t_BLDHLP_D"]
+[ext_resource type="Texture2D" path="res://scenes/build_menu/img/BLDONE_U.png" id="t_BLDONE_U"]
+[ext_resource type="Texture2D" path="res://scenes/build_menu/img/BLDONE_D.png" id="t_BLDONE_D"]
+[ext_resource type="Texture2D" path="res://scenes/build_menu/img/BLDUP__U.png" id="t_BLDUP__U"]
+[ext_resource type="Texture2D" path="res://scenes/build_menu/img/BLDUP__D.png" id="t_BLDUP__D"]
+[ext_resource type="Texture2D" path="res://scenes/build_menu/img/BLDUP__X.png" id="t_BLDUP__X"]
+[ext_resource type="Texture2D" path="res://scenes/build_menu/img/BLDDWN_U.png" id="t_BLDDWN_U"]
+[ext_resource type="Texture2D" path="res://scenes/build_menu/img/BLDDWN_D.png" id="t_BLDDWN_D"]
+[ext_resource type="Texture2D" path="res://scenes/build_menu/img/BLDDWN_X.png" id="t_BLDDWN_X"]
+[ext_resource type="Texture2D" path="res://scenes/upgrade_menu/img/SELGRD_U.png" id="t_SELGRD_U"]
+[ext_resource type="Texture2D" path="res://scenes/upgrade_menu/img/SELGRD_D.png" id="t_SELGRD_D"]
+[ext_resource type="Texture2D" path="res://scenes/upgrade_menu/img/SELAIR_U.png" id="t_SELAIR_U"]
+[ext_resource type="Texture2D" path="res://scenes/upgrade_menu/img/SELAIR_D.png" id="t_SELAIR_D"]
+[ext_resource type="Texture2D" path="res://scenes/upgrade_menu/img/SELSEA_U.png" id="t_SELSEA_U"]
+[ext_resource type="Texture2D" path="res://scenes/upgrade_menu/img/SELSEA_D.png" id="t_SELSEA_D"]
+[ext_resource type="Texture2D" path="res://scenes/upgrade_menu/img/SELBLD_U.png" id="t_SELBLD_U"]
+[ext_resource type="Texture2D" path="res://scenes/upgrade_menu/img/SELBLD_D.png" id="t_SELBLD_D"]
+[ext_resource type="Texture2D" path="res://scenes/upgrade_menu/img/SELCBT_U.png" id="t_SELCBT_U"]
+[ext_resource type="Texture2D" path="res://scenes/upgrade_menu/img/SELCBT_D.png" id="t_SELCBT_D"]
+
+[ext_resource type="Texture2D" path="res://scenes/purchase_menu/img/CRGSELDX.png" id="t_CRGSELDX"]
+[ext_resource type="Texture2D" path="res://scenes/purchase_menu/img/CRGTOG_U.png" id="t_CRGTOG_U"]
+[ext_resource type="Texture2D" path="res://scenes/purchase_menu/img/CRGTOG_D.png" id="t_CRGTOG_D"]
+[ext_resource type="Texture2D" path="res://scenes/purchase_menu/img/CRGDEL_U.png" id="t_CRGDEL_U"]
+[ext_resource type="Texture2D" path="res://scenes/purchase_menu/img/CRGDEL_D.png" id="t_CRGDEL_D"]
+[ext_resource type="Texture2D" path="res://scenes/purchase_menu/img/CRGDEL_X.png" id="t_CRGDEL_X"]
+[ext_resource type="Texture2D" path="res://scenes/purchase_menu/img/CRGBUY_U.png" id="t_CRGBUY_U"]
+[ext_resource type="Texture2D" path="res://scenes/purchase_menu/img/CRGBUY_D.png" id="t_CRGBUY_D"]
+[ext_resource type="Texture2D" path="res://scenes/purchase_menu/img/CRGBUY_X.png" id="t_CRGBUY_X"]
+[ext_resource type="Texture2D" path="res://scenes/purchase_menu/img/VERTRAW.png" id="t_VERTRAW"]
+[sub_resource type="LabelSettings" id="LS_title"]
+font = ExtResource("3_rokkitt")
+font_size = 52
+font_color = Color(0.3, 0.95, 0.3, 1)
+
+[sub_resource type="LabelSettings" id="LS_button"]
+font = ExtResource("3_rokkitt")
+font_size = 40
+font_color = Color(0.9019608, 0.79607844, 0.6117647, 1)
+outline_size = 4
+outline_color = Color(0, 0, 0, 1)
+
+[sub_resource type="LabelSettings" id="LS_header"]
+font = ExtResource("4_roboto")
+font_size = 36
+font_color = Color(0.91, 0.86, 0.75, 1)
+outline_size = 6
+outline_color = Color(0, 0, 0, 1)
+
+[sub_resource type="LabelSettings" id="LS_credits"]
+font = ExtResource("4_roboto")
+font_size = 40
+font_color = Color(1, 0.65, 0, 1)
+outline_size = 6
+outline_color = Color(0, 0, 0, 1)
+
+[sub_resource type="LabelSettings" id="LS_description"]
+font = ExtResource("4_roboto")
+font_size = 44
+font_color = Color(0.91, 0.86, 0.75, 1)
+outline_size = 8
+outline_color = Color(0, 0, 0, 1)
+
+[sub_resource type="LabelSettings" id="LS_cost"]
+font = ExtResource("4_roboto")
+font_size = 36
+font_color = Color(1, 0.85, 0.2, 1)
+outline_size = 6
+outline_color = Color(0, 0, 0, 1)
+
+[sub_resource type="LabelSettings" id="LS_small"]
+font = ExtResource("3_rokkitt")
+font_size = 32
+font_color = Color(0.9019608, 0.79607844, 0.6117647, 1)
+outline_size = 4
+outline_color = Color(0, 0, 0, 1)
+
+[sub_resource type="LabelSettings" id="LS_toggle"]
+font = ExtResource("3_rokkitt")
+font_size = 32
+font_color = Color(1, 1, 1, 1)
+outline_size = 4
+outline_color = Color(0, 0, 0, 1)
+
+[node name="PurchaseMenu" type="Control"]
+process_mode = 3
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_script")
+
+[node name="Dim" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.6)
+
+[node name="Frame" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -1440.0
+offset_top = -1080.0
+offset_right = 1440.0
+offset_bottom = 1080.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("t_FRAME")
+
+[node name="Title" type="Label" parent="Frame"]
+layout_mode = 0
+offset_left = 2128.5
+offset_top = 18.0
+offset_right = 2839.5
+offset_bottom = 121.5
+text = "PURCHASE_TITLE"
+label_settings = SubResource("LS_title")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Picture" type="TextureRect" parent="Frame"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 49.5
+offset_top = 58.5
+offset_right = 1399.5
+offset_bottom = 1138.5
+mouse_filter = 2
+texture_filter = 1
+expand_mode = 1
+stretch_mode = 5
+script = ExtResource("6_picture")
+
+[node name="DescriptionText" type="Label" parent="Frame"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+offset_left = 121.5
+offset_top = 135.0
+offset_right = 1381.5
+offset_bottom = 1170.0
+label_settings = SubResource("LS_description")
+autowrap_mode = 3
+
+[node name="DescriptionLabel" type="Label" parent="Frame"]
+layout_mode = 0
+offset_left = 940.5
+offset_top = 1188.0
+offset_right = 1300.5
+offset_bottom = 1264.5
+text = "PURCHASE_DESCRIPTION"
+label_settings = SubResource("LS_header")
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="Description" type="TextureButton" parent="Frame"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 1314.0
+offset_top = 1188.0
+offset_right = 1390.0
+offset_bottom = 1264.0
+toggle_mode = true
+texture_normal = ExtResource("t_BLDDES_U")
+texture_pressed = ExtResource("t_BLDDES_D")
+
+[node name="Stats" type="Control" parent="Frame"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 49.5
+offset_top = 1318.5
+offset_right = 1174.5
+offset_bottom = 2101.5
+mouse_filter = 2
+script = ExtResource("2_stats")
+
+[node name="Controls" type="Control" parent="Frame"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 1273.5
+offset_top = 1318.5
+offset_right = 1624.5
+offset_bottom = 2101.5
+mouse_filter = 2
+
+[node name="CostHeader" type="Label" parent="Frame"]
+layout_mode = 0
+offset_left = 1440.0
+offset_top = 1273.5
+offset_right = 1656.0
+offset_bottom = 1345.5
+text = "PURCHASE_COST"
+label_settings = SubResource("LS_header")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="CreditHeader" type="Label" parent="Frame"]
+layout_mode = 0
+offset_left = 1611.0
+offset_top = 1273.5
+offset_right = 1827.0
+offset_bottom = 1345.5
+text = "PURCHASE_CREDIT"
+label_settings = SubResource("LS_header")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Credits" type="Label" parent="Frame"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 1624.5
+offset_top = 1206.0
+offset_right = 1804.5
+offset_bottom = 1278.0
+text = "150"
+label_settings = SubResource("LS_credits")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="GoldBar" type="Control" parent="Frame"]
+unique_name_in_owner = true
+clip_contents = true
+layout_mode = 0
+offset_left = 1669.5
+offset_top = 1354.5
+offset_right = 1759.5
+offset_bottom = 1872.0
+mouse_filter = 2
+
+[node name="Fill" type="TextureRect" parent="Frame/GoldBar"]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -517.5
+grow_horizontal = 2
+grow_vertical = 0
+mouse_filter = 2
+texture = ExtResource("t_VERTGOLD")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="List" type="Control" parent="Frame"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 2169.0
+offset_top = 360.0
+offset_right = 2812.5
+offset_bottom = 1665.0
+script = ExtResource("5_list")
+
+[node name="Up" type="TextureButton" parent="Frame"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 2119.5
+offset_top = 1741.5
+offset_right = 2200.5
+offset_bottom = 1817.5
+texture_normal = ExtResource("t_BLDUP__U")
+texture_pressed = ExtResource("t_BLDUP__D")
+texture_disabled = ExtResource("t_BLDUP__X")
+
+[node name="Down" type="TextureButton" parent="Frame"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 2209.5
+offset_top = 1741.5
+offset_right = 2290.5
+offset_bottom = 1817.5
+texture_normal = ExtResource("t_BLDDWN_U")
+texture_pressed = ExtResource("t_BLDDWN_D")
+texture_disabled = ExtResource("t_BLDDWN_X")
+
+[node name="Ground" type="TextureButton" parent="Frame"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 2101.5
+offset_top = 1849.5
+offset_right = 2245.5
+offset_bottom = 1989.5
+toggle_mode = true
+button_pressed = true
+texture_normal = ExtResource("t_SELGRD_U")
+texture_pressed = ExtResource("t_SELGRD_D")
+texture_disabled = ExtResource("t_CRGSELDX")
+
+[node name="Air" type="TextureButton" parent="Frame"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 2250.0
+offset_top = 1849.5
+offset_right = 2394.0
+offset_bottom = 1989.5
+toggle_mode = true
+button_pressed = true
+texture_normal = ExtResource("t_SELAIR_U")
+texture_pressed = ExtResource("t_SELAIR_D")
+texture_disabled = ExtResource("t_CRGSELDX")
+
+[node name="Sea" type="TextureButton" parent="Frame"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 2398.5
+offset_top = 1849.5
+offset_right = 2542.5
+offset_bottom = 1989.5
+toggle_mode = true
+button_pressed = true
+texture_normal = ExtResource("t_SELSEA_U")
+texture_pressed = ExtResource("t_SELSEA_D")
+texture_disabled = ExtResource("t_CRGSELDX")
+
+[node name="Building" type="TextureButton" parent="Frame"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 2542.5
+offset_top = 1849.5
+offset_right = 2686.5
+offset_bottom = 1989.5
+toggle_mode = true
+button_pressed = true
+texture_normal = ExtResource("t_SELBLD_U")
+texture_pressed = ExtResource("t_SELBLD_D")
+texture_disabled = ExtResource("t_CRGSELDX")
+
+[node name="Combat" type="TextureButton" parent="Frame"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 2691.0
+offset_top = 1849.5
+offset_right = 2835.0
+offset_bottom = 1989.5
+toggle_mode = true
+texture_normal = ExtResource("t_SELCBT_U")
+texture_pressed = ExtResource("t_SELCBT_D")
+texture_disabled = ExtResource("t_CRGSELDX")
+
+[node name="Cancel" type="TextureButton" parent="Frame"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 1606.5
+offset_top = 2034.0
+offset_right = 1885.5
+offset_bottom = 2138.0
+texture_normal = ExtResource("t_BLDCAN_U")
+texture_pressed = ExtResource("t_BLDCAN_D")
+
+[node name="Label" type="Label" parent="Frame/Cancel"]
+layout_mode = 0
+offset_right = 279.0
+offset_bottom = 104.0
+text = "BUILD_CANCEL"
+label_settings = SubResource("LS_button")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Help" type="TextureButton" parent="Frame"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 1890.0
+offset_top = 2034.0
+offset_right = 2007.0
+offset_bottom = 2138.0
+texture_normal = ExtResource("t_BLDHLP_U")
+texture_pressed = ExtResource("t_BLDHLP_D")
+
+[node name="Done" type="TextureButton" parent="Frame"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 2011.5
+offset_top = 2034.0
+offset_right = 2254.5
+offset_bottom = 2138.0
+texture_normal = ExtResource("t_BLDONE_U")
+texture_pressed = ExtResource("t_BLDONE_D")
+
+[node name="Label" type="Label" parent="Frame/Done"]
+layout_mode = 0
+offset_right = 243.0
+offset_bottom = 104.0
+text = "BUILD_DONE"
+label_settings = SubResource("LS_button")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="PurchasedHeader" type="Label" parent="Frame"]
+layout_mode = 0
+offset_left = 1516.5
+offset_top = 81.0
+offset_right = 2047.5
+offset_bottom = 148.5
+text = "PURCHASE_PURCHASED"
+label_settings = SubResource("LS_header")
+horizontal_alignment = 1
+vertical_alignment = 1
+mouse_filter = 2
+
+[node name="PurchasedLine" type="ColorRect" parent="Frame"]
+layout_mode = 0
+offset_left = 1516.5
+offset_top = 153.0
+offset_right = 2047.5
+offset_bottom = 155.2
+color = Color(0.85, 0.65, 0.2, 1)
+mouse_filter = 2
+
+[node name="Purchased" type="Control" parent="Frame"]
+layout_mode = 0
+offset_left = 1516.5
+offset_top = 202.5
+offset_right = 2047.5
+offset_bottom = 1035.0
+unique_name_in_owner = true
+script = ExtResource("5_list")
+show_turns = false
+
+[node name="PurchasedUp" type="TextureButton" parent="Frame"]
+layout_mode = 0
+offset_left = 1471.5
+offset_top = 1080.0
+offset_right = 1552.5
+offset_bottom = 1156.5
+unique_name_in_owner = true
+texture_normal = ExtResource("t_BLDUP__U")
+texture_pressed = ExtResource("t_BLDUP__D")
+texture_disabled = ExtResource("t_BLDUP__X")
+
+[node name="PurchasedDown" type="TextureButton" parent="Frame"]
+layout_mode = 0
+offset_left = 1566.0
+offset_top = 1080.0
+offset_right = 1647.0
+offset_bottom = 1156.5
+unique_name_in_owner = true
+texture_normal = ExtResource("t_BLDDWN_U")
+texture_pressed = ExtResource("t_BLDDWN_D")
+texture_disabled = ExtResource("t_BLDDWN_X")
+
+[node name="Delete" type="TextureButton" parent="Frame"]
+layout_mode = 0
+offset_left = 1854.0
+offset_top = 1080.0
+offset_right = 2092.5
+offset_bottom = 1183.5
+unique_name_in_owner = true
+texture_normal = ExtResource("t_CRGDEL_U")
+texture_pressed = ExtResource("t_CRGDEL_D")
+texture_disabled = ExtResource("t_CRGDEL_X")
+
+[node name="Label" type="Label" parent="Frame/Delete"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "PURCHASE_DELETE"
+label_settings = SubResource("LS_small")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="AvailableHeader" type="Label" parent="Frame"]
+layout_mode = 0
+offset_left = 2169.0
+offset_top = 238.5
+offset_right = 2520.0
+offset_bottom = 306.0
+text = "PURCHASE_AVAILABLE"
+label_settings = SubResource("LS_header")
+horizontal_alignment = 0
+vertical_alignment = 1
+mouse_filter = 2
+
+[node name="CostListHeader" type="Label" parent="Frame"]
+layout_mode = 0
+offset_left = 2520.0
+offset_top = 238.5
+offset_right = 2812.5
+offset_bottom = 306.0
+text = "PURCHASE_COST"
+label_settings = SubResource("LS_cost")
+horizontal_alignment = 2
+vertical_alignment = 1
+mouse_filter = 2
+unique_name_in_owner = true
+
+[node name="AvailableLine" type="ColorRect" parent="Frame"]
+layout_mode = 0
+offset_left = 2169.0
+offset_top = 310.5
+offset_right = 2812.5
+offset_bottom = 312.8
+color = Color(0.85, 0.65, 0.2, 1)
+mouse_filter = 2
+
+[node name="Cargo" type="Label" parent="Frame"]
+layout_mode = 0
+offset_left = 1840.5
+offset_top = 1206.0
+offset_right = 2056.5
+offset_bottom = 1278.0
+text = "0"
+label_settings = SubResource("LS_credits")
+horizontal_alignment = 1
+vertical_alignment = 1
+mouse_filter = 2
+unique_name_in_owner = true
+
+[node name="CargoHeader" type="Label" parent="Frame"]
+layout_mode = 0
+offset_left = 1840.5
+offset_top = 1273.5
+offset_right = 2056.5
+offset_bottom = 1345.5
+text = "PURCHASE_CARGO"
+label_settings = SubResource("LS_header")
+horizontal_alignment = 1
+vertical_alignment = 1
+mouse_filter = 2
+
+[node name="CargoBar" type="Control" parent="Frame"]
+layout_mode = 0
+offset_left = 1894.5
+offset_top = 1354.5
+offset_right = 1984.5
+offset_bottom = 1872.0
+unique_name_in_owner = true
+clip_contents = true
+mouse_filter = 0
+
+[node name="Fill" type="TextureRect" parent="Frame/CargoBar"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 0.0
+grow_horizontal = 2
+grow_vertical = 0
+mouse_filter = 2
+texture = ExtResource("t_VERTRAW")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="CargoUp" type="TextureButton" parent="Frame"]
+layout_mode = 0
+offset_left = 1858.5
+offset_top = 1908.0
+offset_right = 1939.5
+offset_bottom = 1984.5
+unique_name_in_owner = true
+texture_normal = ExtResource("t_BLDUP__U")
+texture_pressed = ExtResource("t_BLDUP__D")
+texture_disabled = ExtResource("t_BLDUP__X")
+
+[node name="CargoDown" type="TextureButton" parent="Frame"]
+layout_mode = 0
+offset_left = 1948.5
+offset_top = 1908.0
+offset_right = 2029.5
+offset_bottom = 1984.5
+unique_name_in_owner = true
+texture_normal = ExtResource("t_BLDDWN_U")
+texture_pressed = ExtResource("t_BLDDWN_D")
+texture_disabled = ExtResource("t_BLDDWN_X")
+
+[node name="Buy" type="TextureButton" parent="Frame"]
+layout_mode = 0
+offset_left = 2655.0
+offset_top = 1737.0
+offset_right = 2839.5
+offset_bottom = 1836.0
+unique_name_in_owner = true
+texture_normal = ExtResource("t_CRGBUY_U")
+texture_pressed = ExtResource("t_CRGBUY_D")
+texture_disabled = ExtResource("t_CRGBUY_X")
+
+[node name="Label" type="Label" parent="Frame/Buy"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "PURCHASE_BUY"
+label_settings = SubResource("LS_small")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Mode" type="TextureButton" parent="Frame"]
+layout_mode = 0
+offset_left = 2439.0
+offset_top = 2007.0
+offset_right = 2803.5
+offset_bottom = 2151.0
+unique_name_in_owner = true
+texture_normal = ExtResource("t_CRGTOG_U")
+texture_pressed = ExtResource("t_CRGTOG_D")
+toggle_mode = true
+
+[node name="BuyUnitsLabel" type="Label" parent="Frame/Mode"]
+layout_mode = 0
+offset_left = 90.0
+offset_top = 0.0
+offset_right = 360.0
+offset_bottom = 67.5
+text = "PURCHASE_BUY_UNITS"
+label_settings = SubResource("LS_toggle")
+horizontal_alignment = 0
+vertical_alignment = 1
+mouse_filter = 2
+unique_name_in_owner = true
+
+[node name="UpgradesLabel" type="Label" parent="Frame/Mode"]
+layout_mode = 0
+offset_left = 90.0
+offset_top = 67.5
+offset_right = 360.0
+offset_bottom = 139.5
+text = "PURCHASE_UPGRADES"
+label_settings = SubResource("LS_toggle")
+horizontal_alignment = 0
+vertical_alignment = 1
+mouse_filter = 2
+unique_name_in_owner = true

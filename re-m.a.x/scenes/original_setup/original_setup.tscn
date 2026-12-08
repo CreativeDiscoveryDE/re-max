@@ -1,0 +1,159 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scenes/original_setup/original_setup.gd" id="1_script"]
+[ext_resource type="Texture2D" uid="uid://y1qdpbk2nmpm" path="res://assets/ui/background.png" id="2_bg"]
+[ext_resource type="FontVariation" uid="uid://bunb23e00w1o7" path="res://assets/fonts/rokkitt_bold.tres" id="3_font"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_title"]
+font = ExtResource("3_font")
+font_size = 96
+font_color = Color(0.9019608, 0.79607844, 0.6117647, 1)
+outline_size = 10
+outline_color = Color(0, 0, 0, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_text"]
+font_size = 48
+font_color = Color(0.9019608, 0.79607844, 0.6117647, 1)
+outline_size = 6
+outline_color = Color(0, 0, 0, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_panel"]
+bg_color = Color(0, 0, 0, 0.72)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0.9019608, 0.79607844, 0.6117647, 0.6)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+content_margin_left = 80.0
+content_margin_top = 60.0
+content_margin_right = 80.0
+content_margin_bottom = 60.0
+
+[node name="OriginalSetup" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_script")
+
+[node name="Background" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_bg")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Panel" type="PanelContainer" parent="."]
+custom_minimum_size = Vector2(2400, 0)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -1200.0
+offset_top = -700.0
+offset_right = 1200.0
+offset_bottom = 700.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_panel")
+
+[node name="Box" type="VBoxContainer" parent="Panel"]
+layout_mode = 2
+theme_override_constants/separation = 40
+
+[node name="Title" type="Label" parent="Panel/Box"]
+layout_mode = 2
+text = "SETUP_TITLE"
+label_settings = SubResource("LabelSettings_title")
+horizontal_alignment = 1
+
+[node name="LanguageRow" type="HBoxContainer" parent="Panel/Box"]
+layout_mode = 2
+theme_override_constants/separation = 30
+alignment = 1
+
+[node name="LanguageLabel" type="Label" parent="Panel/Box/LanguageRow"]
+layout_mode = 2
+text = "SETTINGS_LANGUAGE"
+label_settings = SubResource("LabelSettings_text")
+
+[node name="LanguageSelect" type="OptionButton" parent="Panel/Box/LanguageRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(520, 90)
+layout_mode = 2
+theme_override_font_sizes/font_size = 44
+
+[node name="Intro" type="Label" parent="Panel/Box"]
+custom_minimum_size = Vector2(2240, 0)
+layout_mode = 2
+text = "SETUP_INTRO"
+label_settings = SubResource("LabelSettings_text")
+autowrap_mode = 3
+
+[node name="Installs" type="ItemList" parent="Panel/Box"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 520)
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_font_sizes/font_size = 44
+theme_override_constants/v_separation = 24
+max_text_lines = 2
+auto_height = false
+
+[node name="Status" type="Label" parent="Panel/Box"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(2240, 0)
+layout_mode = 2
+label_settings = SubResource("LabelSettings_text")
+autowrap_mode = 3
+
+[node name="Progress" type="ProgressBar" parent="Panel/Box"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 60)
+layout_mode = 2
+theme_override_font_sizes/font_size = 40
+
+[node name="Buttons" type="HBoxContainer" parent="Panel/Box"]
+layout_mode = 2
+theme_override_constants/separation = 60
+alignment = 1
+
+[node name="Choose" type="Button" parent="Panel/Box/Buttons"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(640, 110)
+layout_mode = 2
+theme_override_font_sizes/font_size = 48
+text = "SETUP_CHOOSE"
+
+[node name="Build" type="Button" parent="Panel/Box/Buttons"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(640, 110)
+layout_mode = 2
+theme_override_font_sizes/font_size = 48
+text = "SETUP_BUILD"
+
+[node name="Quit" type="Button" parent="Panel/Box/Buttons"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(640, 110)
+layout_mode = 2
+theme_override_font_sizes/font_size = 48
+text = "SETUP_QUIT"
+
+[node name="FolderDialog" type="FileDialog" parent="."]
+unique_name_in_owner = true
+title = "SETUP_CHOOSE"
+file_mode = 2
+access = 2
+use_native_dialog = true

@@ -1,0 +1,11 @@
+[gd_resource type="LabelSettings" format=3]
+
+[ext_resource type="FontFile" uid="uid://cw84rmhbkwcdo" path="res://assets/fonts/RobotoSlab-VariableFont_wght.ttf" id="1_font"]
+
+[resource]
+font = ExtResource("1_font")
+font_size = 30
+font_color = Color(0.91, 0.86, 0.75, 1)
+shadow_size = 2
+shadow_color = Color(0, 0, 0, 1)
+shadow_offset = Vector2(2, 2)

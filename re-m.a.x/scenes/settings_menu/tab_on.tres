@@ -1,0 +1,8 @@
+[gd_resource type="LabelSettings" format=3]
+
+[ext_resource type="FontFile" uid="uid://cw84rmhbkwcdo" path="res://assets/fonts/RobotoSlab-VariableFont_wght.ttf" id="1_font"]
+
+[resource]
+font = ExtResource("1_font")
+font_size = 30
+font_color = Color(0.03137255, 0.8392157, 0.023529412, 1)

@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://s0xv3w2eo8m8"]
+
+[ext_resource type="Texture2D" uid="uid://bgwj5c6ibrdb7" path="res://scenes/game_world/hud/coordinates/coordinates.png" id="1_tex"]
+[ext_resource type="Script" uid="uid://bulakc6yxxm7m" path="res://scenes/game_world/hud/coordinates/coordinates.gd" id="2_script"]
+[ext_resource type="LabelSettings" uid="uid://d2w55dyrbk5bq" path="res://resources/themes/hud_display_label.tres" id="3_label"]
+
+[node name="Coordinates" type="TextureRect" unique_id=1678481569]
+offset_right = 284.0
+offset_bottom = 151.0
+texture = ExtResource("1_tex")
+stretch_mode = 2
+script = ExtResource("2_script")
+
+[node name="CoordLabel" type="Label" parent="." unique_id=619105591]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 14.0
+offset_top = 11.0
+offset_right = 194.0
+offset_bottom = 70.0
+text = "-"
+label_settings = ExtResource("3_label")
+horizontal_alignment = 1
+vertical_alignment = 1

@@ -1,0 +1,273 @@
+{
+	"_source": "Original AiPlayer (klei1984/max: AiPlayer::AiPlayer, GetWeightTable, UpdateWeightTables). Je gesichteter Gegner-Art eine Tabelle: [eigene Einheit, Gewicht, ab Schwierigkeit]. Alles andere (Gebäude, LKW, Minen) nimmt 'generic'. Charaktere: Faktoren abgeleitet von den Original-Strategien (Späher ~ Schneller Angriff, Verteidiger ~ Defensiv, Aufbauer ~ Spionage, Stürmer ~ Kombinierte Waffen).",
+	"target_tables": {
+		"escort": "fastboat",
+		"fighter": "aircrafts",
+		"alien_attack_plane": "aircrafts",
+		"air_transport": "aircrafts",
+		"awac": "aircrafts",
+		"corvette": "corvette",
+		"gunboat": "battleships",
+		"submarine": "submarine",
+		"missile_cruiser": "missileboat",
+		"sea_transport": "support_ships",
+		"cargo_ship": "support_ships",
+		"tank": "tanks",
+		"alien_tank": "tanks",
+		"assault_gun": "assault_guns",
+		"alien_assault_gun": "assault_guns",
+		"rocket_launcher": "assault_guns",
+		"ground_attack_plane": "bomber",
+		"missile_crawler": "missile_launcher",
+		"infiltrator": "commando",
+		"infantry": "infantry",
+		"scout": "scout",
+		"mobile_anti_aircraft": "air_defense",
+		"anti_aircraft": "air_defense",
+		"gun_turret": "ground_defense",
+		"artillery_turret": "ground_defense",
+		"missile_turret": "ground_defense"
+	},
+	"default_table": "generic",
+	"always": [
+		["air_defense", 0],
+		["bomber", 0],
+		["submarine", 0],
+		["commando", 3]
+	],
+	"characters": {
+		"scout": {
+			"assault_gun": 3,
+			"scout": 3,
+			"ground_attack_plane": 2,
+			"mobile_anti_aircraft": 2,
+			"corvette": 2,
+			"escort": 2
+		},
+		"defender": {
+			"gun_turret": 3,
+			"missile_turret": 3,
+			"anti_aircraft": 3
+		},
+		"builder": {
+			"submarine": 4,
+			"infiltrator": 4,
+			"missile_crawler": 2,
+			"missile_cruiser": 2
+		},
+		"stormer": {
+			"tank": 5,
+			"missile_crawler": 5
+		}
+	},
+	"tables": {
+		"ground_defense": [
+			["infiltrator", 2, 3],
+			["tank", 1],
+			["assault_gun", 1],
+			["rocket_launcher", 1],
+			["missile_crawler", 2],
+			["gunboat", 1],
+			["missile_cruiser", 2],
+			["ground_attack_plane", 2],
+			["alien_tank", 1],
+			["alien_assault_gun", 1],
+			["alien_attack_plane", 1]
+		],
+		"scout": [
+			["infiltrator", 1, 3],
+			["artillery_turret", 1, 2],
+			["missile_turret", 1, 2],
+			["gun_turret", 1, 1],
+			["submarine", 1, 2],
+			["scout", 2],
+			["tank", 1],
+			["assault_gun", 2],
+			["rocket_launcher", 1],
+			["missile_crawler", 2],
+			["gunboat", 2],
+			["missile_cruiser", 2],
+			["ground_attack_plane", 3],
+			["alien_tank", 1],
+			["alien_assault_gun", 1],
+			["alien_attack_plane", 1]
+		],
+		"tanks": [
+			["gun_turret", 1, 1],
+			["missile_turret", 1, 2],
+			["infiltrator", 1, 3],
+			["tank", 2],
+			["assault_gun", 1],
+			["rocket_launcher", 1],
+			["missile_crawler", 2],
+			["gunboat", 2],
+			["missile_cruiser", 2],
+			["ground_attack_plane", 3],
+			["alien_tank", 1],
+			["alien_assault_gun", 1],
+			["alien_attack_plane", 1]
+		],
+		"assault_guns": [
+			["infiltrator", 1, 3],
+			["missile_turret", 1, 2],
+			["gun_turret", 1, 1],
+			["tank", 2],
+			["assault_gun", 1],
+			["rocket_launcher", 1],
+			["missile_crawler", 2],
+			["gunboat", 2],
+			["missile_cruiser", 2],
+			["ground_attack_plane", 3],
+			["alien_tank", 1],
+			["alien_assault_gun", 1],
+			["alien_attack_plane", 1]
+		],
+		"missile_launcher": [
+			["infiltrator", 1, 3],
+			["missile_turret", 1, 2],
+			["tank", 1],
+			["assault_gun", 1],
+			["rocket_launcher", 1],
+			["missile_crawler", 2],
+			["gunboat", 1],
+			["missile_cruiser", 2],
+			["ground_attack_plane", 3],
+			["alien_tank", 1],
+			["alien_assault_gun", 1],
+			["alien_attack_plane", 1]
+		],
+		"air_defense": [
+			["infiltrator", 2, 3],
+			["missile_turret", 1, 2],
+			["gun_turret", 1, 1],
+			["scout", 1],
+			["tank", 1],
+			["assault_gun", 1],
+			["rocket_launcher", 1],
+			["missile_crawler", 1],
+			["gunboat", 1],
+			["missile_cruiser", 1],
+			["alien_tank", 1],
+			["alien_assault_gun", 1]
+		],
+		"aircrafts": [
+			["anti_aircraft", 3, 2],
+			["mobile_anti_aircraft", 3],
+			["escort", 3],
+			["fighter", 1],
+			["alien_attack_plane", 1]
+		],
+		"bomber": [
+			["anti_aircraft", 1, 2],
+			["mobile_anti_aircraft", 1],
+			["escort", 1],
+			["fighter", 3],
+			["alien_attack_plane", 3]
+		],
+		"fastboat": [
+			["artillery_turret", 1, 2],
+			["missile_turret", 1, 2],
+			["submarine", 1, 2],
+			["assault_gun", 1],
+			["rocket_launcher", 1],
+			["missile_crawler", 1],
+			["corvette", 1],
+			["gunboat", 1],
+			["missile_cruiser", 1],
+			["alien_tank", 1],
+			["alien_assault_gun", 1]
+		],
+		"corvette": [
+			["artillery_turret", 1, 2],
+			["missile_turret", 1, 2],
+			["assault_gun", 1],
+			["rocket_launcher", 1],
+			["missile_crawler", 1],
+			["corvette", 1],
+			["gunboat", 2],
+			["missile_cruiser", 2],
+			["ground_attack_plane", 3],
+			["alien_assault_gun", 1],
+			["alien_attack_plane", 1]
+		],
+		"submarine": [
+			["corvette", 1]
+		],
+		"battleships": [
+			["submarine", 3, 2],
+			["missile_turret", 1, 2],
+			["assault_gun", 1],
+			["rocket_launcher", 1],
+			["missile_crawler", 1],
+			["corvette", 1],
+			["gunboat", 2],
+			["missile_cruiser", 1],
+			["ground_attack_plane", 3],
+			["alien_assault_gun", 1],
+			["alien_attack_plane", 1]
+		],
+		"support_ships": [
+			["gun_turret", 1, 1],
+			["artillery_turret", 1, 2],
+			["missile_turret", 1, 2],
+			["submarine", 1, 2],
+			["scout", 1],
+			["tank", 1],
+			["assault_gun", 1],
+			["rocket_launcher", 1],
+			["missile_crawler", 1],
+			["mobile_anti_aircraft", 1],
+			["corvette", 1],
+			["gunboat", 1],
+			["missile_cruiser", 1],
+			["ground_attack_plane", 1],
+			["alien_tank", 1],
+			["alien_assault_gun", 1],
+			["alien_attack_plane", 1]
+		],
+		"missileboat": [
+			["missile_turret", 1, 2],
+			["missile_crawler", 1],
+			["corvette", 1],
+			["gunboat", 1],
+			["submarine", 3, 2],
+			["missile_cruiser", 1],
+			["ground_attack_plane", 3],
+			["alien_attack_plane", 1]
+		],
+		"commando": [
+			["infantry", 1]
+		],
+		"infantry": [
+			["missile_turret", 1, 2],
+			["gun_turret", 1, 1],
+			["tank", 1],
+			["assault_gun", 1],
+			["rocket_launcher", 1],
+			["missile_crawler", 1],
+			["mobile_anti_aircraft", 1],
+			["infantry", 1],
+			["gunboat", 1],
+			["missile_cruiser", 1],
+			["ground_attack_plane", 1],
+			["alien_tank", 1],
+			["alien_assault_gun", 1],
+			["alien_attack_plane", 1]
+		],
+		"generic": [
+			["infiltrator", 1, 3],
+			["infantry", 1, 3],
+			["scout", 1],
+			["tank", 1],
+			["assault_gun", 1],
+			["rocket_launcher", 1],
+			["missile_crawler", 1],
+			["gunboat", 1],
+			["missile_cruiser", 1],
+			["ground_attack_plane", 1],
+			["alien_tank", 1],
+			["alien_assault_gun", 1],
+			["alien_attack_plane", 1]
+		]
+	}
+}

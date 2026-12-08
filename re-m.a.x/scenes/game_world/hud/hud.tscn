@@ -1,0 +1,157 @@
+[gd_scene format=3 uid="uid://27rk33sfckjc"]
+
+[ext_resource type="Script" uid="uid://c2542aingkybu" path="res://scenes/game_world/hud/hud.gd" id="1_cn7r0"]
+[ext_resource type="Texture2D" uid="uid://bc1s1tvriam3k" path="res://scenes/game_world/hud/rahmen_4k.png" id="2_0c7fi"]
+[ext_resource type="PackedScene" uid="uid://bf4cyag48d03q" path="res://scenes/game_world/hud/top_bar/top_bar.tscn" id="4_aaihu"]
+[ext_resource type="PackedScene" uid="uid://b8p0t4herko5m" path="res://scenes/game_world/hud/bottom_bar/hud_bottom.tscn" id="5_bottom"]
+[ext_resource type="PackedScene" path="res://scenes/game_menu/game_menu.tscn" id="20_menu"]
+[ext_resource type="PackedScene" path="res://scenes/save_load/save_load_dialog.tscn" id="21_saveload"]
+[ext_resource type="PackedScene" path="res://scenes/game_world/hud/unit_menu/unit_menu.tscn" id="22_unitmenu"]
+[ext_resource type="PackedScene" path="res://scenes/game_world/hud/console/console.tscn" id="23_console"]
+[ext_resource type="PackedScene" uid="uid://c33q4ggknkecj" path="res://scenes/confirm_dialog/confirm_dialog.tscn" id="24_confirm"]
+[ext_resource type="FontFile" uid="uid://cw84rmhbkwcdo" path="res://assets/fonts/RobotoSlab-VariableFont_wght.ttf" id="24_font"]
+[ext_resource type="PackedScene" uid="uid://bpie1pwj5c72a" path="res://scenes/transfer_dialog/transfer_dialog.tscn" id="25_transfer"]
+[ext_resource type="PackedScene" path="res://scenes/self_destruct_dialog/self_destruct_dialog.tscn" id="45_self_destruct"]
+[ext_resource type="PackedScene" path="res://scenes/timer_dialog/timer_dialog.tscn" id="46_timer"]
+[ext_resource type="PackedScene" path="res://scenes/build_menu/build_menu.tscn" id="26_build"]
+[ext_resource type="PackedScene" path="res://scenes/unit_stats/unit_stats_dialog.tscn" id="27_stats"]
+[ext_resource type="PackedScene" path="res://scenes/allocate_menu/allocate_menu.tscn" id="28_alloc"]
+[ext_resource type="PackedScene" path="res://scenes/factory_menu/factory_menu.tscn" id="29_factory"]
+[ext_resource type="PackedScene" path="res://scenes/storage_menu/storage_menu.tscn" id="30_storage"]
+[ext_resource type="PackedScene" path="res://scenes/upgrade_menu/upgrade_menu.tscn" id="31_upgrade"]
+[ext_resource type="PackedScene" path="res://scenes/research_menu/research_menu.tscn" id="32_research"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_hint"]
+font = ExtResource("24_font")
+font_size = 96
+font_color = Color(0.91, 0.86, 0.75, 1)
+outline_size = 8
+outline_color = Color(0, 0, 0, 0.8)
+shadow_size = 4
+shadow_color = Color(0, 0, 0, 0.6)
+shadow_offset = Vector2(4, 4)
+
+[sub_resource type="LabelSettings" id="LabelSettings_pause"]
+font = ExtResource("24_font")
+font_size = 160
+font_color = Color(0.91, 0.86, 0.75, 1)
+outline_size = 10
+outline_color = Color(0, 0, 0, 0.8)
+shadow_size = 6
+shadow_color = Color(0, 0, 0, 0.6)
+shadow_offset = Vector2(6, 6)
+
+[node name="Hud" type="CanvasLayer" unique_id=915270243]
+process_mode = 3
+script = ExtResource("1_cn7r0")
+
+[node name="PauseVeil" type="ColorRect" parent="."]
+unique_name_in_owner = true
+visible = false
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.22, 0.22, 0.22, 0.45)
+
+[node name="PauseLabel" type="Label" parent="PauseVeil"]
+unique_name_in_owner = true
+anchors_preset = 14
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_top = -100.0
+offset_bottom = 100.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "HUD_PAUSED"
+label_settings = SubResource("LabelSettings_pause")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Frame" type="TextureRect" parent="." unique_id=563873031]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("2_0c7fi")
+metadata/_edit_lock_ = true
+
+[node name="Topbar" parent="." unique_id=1976907430 instance=ExtResource("4_aaihu")]
+
+[node name="HudBottom" parent="." unique_id=369778665 instance=ExtResource("5_bottom")]
+
+[node name="MapArea" type="Control" parent="." unique_id=1500881637]
+unique_name_in_owner = true
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 70.0
+offset_top = 70.0
+offset_right = -70.0
+offset_bottom = -70.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+metadata/_edit_lock_ = true
+
+[node name="CenterHint" type="Label" parent="." unique_id=1005365996]
+unique_name_in_owner = true
+anchors_preset = 10
+anchor_right = 1.0
+offset_top = 200.0
+offset_bottom = 340.0
+grow_horizontal = 2
+label_settings = SubResource("LabelSettings_hint")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="UnitMenu" parent="." unique_id=1576165907 instance=ExtResource("22_unitmenu")]
+unique_name_in_owner = true
+
+[node name="Console" parent="." unique_id=1395013852 instance=ExtResource("23_console")]
+unique_name_in_owner = true
+
+[node name="GameMenu" parent="." unique_id=69755937 instance=ExtResource("20_menu")]
+unique_name_in_owner = true
+
+[node name="SaveLoadDialog" parent="." unique_id=118921177 instance=ExtResource("21_saveload")]
+unique_name_in_owner = true
+
+[node name="BuildMenu" parent="." unique_id=98321175 instance=ExtResource("26_build")]
+unique_name_in_owner = true
+
+[node name="FactoryMenu" parent="." unique_id=704552703 instance=ExtResource("29_factory")]
+unique_name_in_owner = true
+
+[node name="TransferDialog" parent="." unique_id=1941526923 instance=ExtResource("25_transfer")]
+unique_name_in_owner = true
+
+[node name="SelfDestructDialog" parent="." instance=ExtResource("45_self_destruct")]
+unique_name_in_owner = true
+
+[node name="UnitStatsDialog" parent="." unique_id=2101059441 instance=ExtResource("27_stats")]
+unique_name_in_owner = true
+
+[node name="AllocateMenu" parent="." unique_id=1998647873 instance=ExtResource("28_alloc")]
+unique_name_in_owner = true
+
+[node name="StorageMenu" parent="." instance=ExtResource("30_storage")]
+unique_name_in_owner = true
+
+[node name="UpgradeMenu" parent="." instance=ExtResource("31_upgrade")]
+unique_name_in_owner = true
+
+[node name="ResearchMenu" parent="." instance=ExtResource("32_research")]
+unique_name_in_owner = true
+
+[node name="ConfirmDialog" parent="." unique_id=122609324 instance=ExtResource("24_confirm")]
+unique_name_in_owner = true
+
+[node name="TimerDialog" parent="." instance=ExtResource("46_timer")]
+unique_name_in_owner = true

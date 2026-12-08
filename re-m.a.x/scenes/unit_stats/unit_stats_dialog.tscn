@@ -1,0 +1,137 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scenes/unit_stats/unit_stats_dialog.gd" id="1_script"]
+[ext_resource type="Script" path="res://scenes/build_menu/build_stats.gd" id="2_stats"]
+[ext_resource type="FontVariation" uid="uid://bunb23e00w1o7" path="res://assets/fonts/rokkitt_bold.tres" id="3_rokkitt"]
+[ext_resource type="FontFile" path="res://assets/fonts/RobotoSlab-VariableFont_wght.ttf" id="4_roboto"]
+[ext_resource type="Texture2D" path="res://scenes/unit_stats/img/STATS.png" id="5_bg"]
+[ext_resource type="Texture2D" path="res://scenes/build_menu/img/BLDONE_U.png" id="6_done_u"]
+[ext_resource type="Texture2D" path="res://scenes/build_menu/img/BLDONE_D.png" id="7_done_d"]
+
+[sub_resource type="LabelSettings" id="LS_title"]
+font = ExtResource("3_rokkitt")
+font_size = 52
+font_color = Color(0.3, 0.95, 0.3, 1)
+
+[sub_resource type="LabelSettings" id="LS_name"]
+font = ExtResource("3_rokkitt")
+font_size = 52
+font_color = Color(0.91, 0.86, 0.75, 1)
+
+[sub_resource type="LabelSettings" id="LS_description"]
+font = ExtResource("4_roboto")
+font_size = 44
+font_color = Color(0.91, 0.86, 0.75, 1)
+
+[sub_resource type="LabelSettings" id="LS_button"]
+font = ExtResource("3_rokkitt")
+font_size = 40
+font_color = Color(0.9019608, 0.79607844, 0.6117647, 1)
+
+[node name="UnitStatsDialog" type="Control"]
+process_mode = 3
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_script")
+
+[node name="Dim" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.6)
+
+[node name="Frame" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -1440.0
+offset_top = -1080.0
+offset_right = 1440.0
+offset_bottom = 1080.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("5_bg")
+
+[node name="Title" type="Label" parent="Frame"]
+layout_mode = 0
+offset_left = 1471.5
+offset_top = 31.5
+offset_right = 2182.5
+offset_bottom = 112.5
+text = "UNIT_STATS_TITLE"
+label_settings = SubResource("LS_title")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Picture" type="TextureRect" parent="Frame"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 49.5
+offset_top = 58.5
+offset_right = 1399.5
+offset_bottom = 1138.5
+texture_filter = 1
+expand_mode = 1
+stretch_mode = 5
+
+[node name="NameText" type="Label" parent="Frame"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 1512.0
+offset_top = 247.5
+offset_right = 2803.5
+offset_bottom = 342.0
+label_settings = SubResource("LS_name")
+horizontal_alignment = 1
+vertical_alignment = 1
+text_overrun_behavior = 3
+
+[node name="DescriptionText" type="Label" parent="Frame"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 1552.5
+offset_top = 405.0
+offset_right = 2767.5
+offset_bottom = 931.5
+label_settings = SubResource("LS_description")
+autowrap_mode = 3
+text_overrun_behavior = 3
+
+[node name="Stats" type="Control" parent="Frame"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 49.5
+offset_top = 1318.5
+offset_right = 1174.5
+offset_bottom = 2101.5
+mouse_filter = 2
+script = ExtResource("2_stats")
+
+[node name="Done" type="TextureButton" parent="Frame"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 2178.0
+offset_top = 2034.0
+offset_right = 2421.0
+offset_bottom = 2137.5
+texture_normal = ExtResource("6_done_u")
+texture_pressed = ExtResource("7_done_d")
+
+[node name="Label" type="Label" parent="Frame/Done"]
+layout_mode = 0
+offset_right = 243.0
+offset_bottom = 103.5
+text = "BUILD_DONE"
+label_settings = SubResource("LS_button")
+horizontal_alignment = 1
+vertical_alignment = 1

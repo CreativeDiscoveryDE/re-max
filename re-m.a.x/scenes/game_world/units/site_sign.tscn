@@ -1,0 +1,22 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://b1oil07tlbf47" path="res://scenes/game_world/units/site_sign.gd" id="1_sign"]
+[ext_resource type="FontFile" uid="uid://dcfvq1t6ac82h" path="res://assets/fonts/map/RobotoSlab-MSDF.ttf" id="2_font"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_sign"]
+font = ExtResource("2_font")
+font_size = 10
+font_color = Color(0.4, 1, 0.4, 1)
+outline_size = 3
+outline_color = Color(0, 0, 0, 1)
+
+[node name="SiteSign" type="Label"]
+offset_right = 64.0
+offset_bottom = 64.0
+mouse_filter = 2
+text = "New Power Generator available"
+label_settings = SubResource("LabelSettings_sign")
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+script = ExtResource("1_sign")

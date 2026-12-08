@@ -1,0 +1,125 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scenes/self_destruct_dialog/self_destruct_dialog.gd" id="1_script"]
+[ext_resource type="Texture2D" path="res://scenes/self_destruct_dialog/img/SELFDSTR.png" id="2_frame"]
+[ext_resource type="Texture2D" path="res://scenes/self_destruct_dialog/img/SLFDAR_U.png" id="3_arm_up"]
+[ext_resource type="Texture2D" path="res://scenes/self_destruct_dialog/img/SLFDAR_D.png" id="4_arm_dn"]
+[ext_resource type="Texture2D" path="res://scenes/self_destruct_dialog/img/SLFDCN_U.png" id="5_cancel_up"]
+[ext_resource type="Texture2D" path="res://scenes/self_destruct_dialog/img/SLFDCN_D.png" id="6_cancel_dn"]
+[ext_resource type="Texture2D" path="res://scenes/self_destruct_dialog/img/SLFDOK_U.png" id="7_fire_up"]
+[ext_resource type="Texture2D" path="res://scenes/self_destruct_dialog/img/SLFDOK_D.png" id="8_fire_dn"]
+[ext_resource type="FontVariation" uid="uid://bunb23e00w1o7" path="res://assets/fonts/rokkitt_bold.tres" id="9_font"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_button"]
+font = ExtResource("9_font")
+font_size = 40
+font_color = Color(0.9019608, 0.79607844, 0.6117647, 1)
+outline_size = 4
+outline_color = Color(0, 0, 0, 1)
+
+[node name="SelfDestructDialog" type="Control"]
+process_mode = 3
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_script")
+
+[node name="Dim" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.4)
+
+[node name="Frame" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -391.5
+offset_top = -184.5
+offset_right = 391.5
+offset_bottom = 184.5
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_frame")
+
+[node name="Cover" type="TextureRect" parent="Frame"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 58.5
+offset_top = 49.5
+offset_right = 332.5
+offset_bottom = 310.5
+mouse_filter = 2
+
+[node name="Fire" type="TextureButton" parent="Frame"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+offset_left = 58.5
+offset_top = 49.5
+offset_right = 332.5
+offset_bottom = 310.5
+texture_normal = ExtResource("7_fire_up")
+texture_pressed = ExtResource("8_fire_dn")
+
+[node name="Arm" type="TextureButton" parent="Frame"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 400.5
+offset_top = 63.0
+offset_right = 733.5
+offset_bottom = 167.0
+texture_normal = ExtResource("3_arm_up")
+texture_pressed = ExtResource("4_arm_dn")
+texture_disabled = ExtResource("4_arm_dn")
+
+[node name="Label" type="Label" parent="Frame/Arm"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 7.0
+offset_top = 4.0
+offset_right = -23.0
+offset_bottom = -18.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "SELF_DESTRUCT_ARM"
+label_settings = SubResource("LabelSettings_button")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Cancel" type="TextureButton" parent="Frame"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 400.5
+offset_top = 207.0
+offset_right = 733.5
+offset_bottom = 311.0
+texture_normal = ExtResource("5_cancel_up")
+texture_pressed = ExtResource("6_cancel_dn")
+
+[node name="Label" type="Label" parent="Frame/Cancel"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 7.0
+offset_top = 4.0
+offset_right = -23.0
+offset_bottom = -18.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "CANCEL_BUTTON"
+label_settings = SubResource("LabelSettings_button")
+horizontal_alignment = 1
+vertical_alignment = 1

@@ -1,0 +1,144 @@
+[gd_scene format=3 uid="uid://c33q4ggknkecj"]
+
+[ext_resource type="Script" uid="uid://bj71te1g024gy" path="res://scenes/confirm_dialog/confirm_dialog.gd" id="1_script"]
+[ext_resource type="Texture2D" uid="uid://b17tghybjp284" path="res://scenes/confirm_dialog/frame.png" id="2_frame"]
+[ext_resource type="Texture2D" uid="uid://d3imldamttpqq" path="res://scenes/confirm_dialog/ok_up.png" id="3_ok_up"]
+[ext_resource type="Texture2D" uid="uid://ck6rmm4ghbcgw" path="res://scenes/confirm_dialog/ok_dn.png" id="4_ok_dn"]
+[ext_resource type="Texture2D" uid="uid://bgw6prf1uibde" path="res://scenes/confirm_dialog/cancel_up.png" id="5_cancel_up"]
+[ext_resource type="Texture2D" uid="uid://buenvet22yyak" path="res://scenes/confirm_dialog/cancel_dn.png" id="6_cancel_dn"]
+[ext_resource type="FontVariation" uid="uid://bunb23e00w1o7" path="res://assets/fonts/rokkitt_bold.tres" id="7_font"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_question"]
+font = ExtResource("7_font")
+font_size = 64
+font_color = Color(0.9019608, 0.79607844, 0.6117647, 1)
+outline_size = 8
+outline_color = Color(0, 0, 0, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_button"]
+font = ExtResource("7_font")
+font_size = 40
+font_color = Color(0.9019608, 0.79607844, 0.6117647, 1)
+outline_size = 4
+outline_color = Color(0, 0, 0, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_note"]
+font = ExtResource("7_font")
+font_size = 40
+font_color = Color(0.9019608, 0.79607844, 0.6117647, 1)
+outline_size = 4
+outline_color = Color(0, 0, 0, 1)
+
+[node name="ConfirmDialog" type="Control" unique_id=1523673085]
+process_mode = 3
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_script")
+
+[node name="Dim" type="ColorRect" parent="." unique_id=934055471]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.4)
+
+[node name="Frame" type="TextureRect" parent="." unique_id=1230617533]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -602.0
+offset_top = -462.0
+offset_right = 602.0
+offset_bottom = 462.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_frame")
+
+[node name="Question" type="Label" parent="Frame" unique_id=1538135911]
+unique_name_in_owner = true
+custom_maximum_size = Vector2(1084, 618)
+layout_mode = 0
+offset_left = 56.0
+offset_top = 56.0
+offset_right = 1140.0
+offset_bottom = 674.0
+text = "EXIT_GAME_CONFIRM"
+label_settings = SubResource("LabelSettings_question")
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Note" type="Label" parent="Frame" unique_id=1538135912]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+offset_left = 56.0
+offset_top = 520.0
+offset_right = 1140.0
+offset_bottom = 674.0
+text = "EXIT_SAVED_MINUTES"
+label_settings = SubResource("LabelSettings_note")
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Cancel" type="TextureButton" parent="Frame" unique_id=1182978838]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 340.0
+offset_top = 772.0
+offset_right = 596.0
+offset_bottom = 868.0
+texture_normal = ExtResource("5_cancel_up")
+texture_pressed = ExtResource("6_cancel_dn")
+
+[node name="Label" type="Label" parent="Frame/Cancel" unique_id=324958820]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 3.0
+offset_top = 5.0
+offset_right = -23.0
+offset_bottom = -18.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "CANCEL_BUTTON"
+label_settings = SubResource("LabelSettings_button")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Ok" type="TextureButton" parent="Frame" unique_id=1645846393]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 620.0
+offset_top = 772.0
+offset_right = 880.0
+offset_bottom = 868.0
+texture_normal = ExtResource("3_ok_up")
+texture_pressed = ExtResource("4_ok_dn")
+
+[node name="Label" type="Label" parent="Frame/Ok" unique_id=1456297897]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 5.0
+offset_top = 11.0
+offset_right = -22.0
+offset_bottom = -16.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "OK_BUTTON"
+label_settings = SubResource("LabelSettings_button")
+horizontal_alignment = 1
+vertical_alignment = 1

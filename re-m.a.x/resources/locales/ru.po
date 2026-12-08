@@ -1,0 +1,2312 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# Russisch: Texte aus dem Original-Port klei1984/max (language.json),
+# was es dort nicht gibt, ist als eigene Übersetzung markiert.
+
+# Sprache selbst (für die Sprachauswahl)
+# eigene Übersetzung (nicht im Original)
+msgid "LANGUAGE_NAME"
+msgstr "Русский"
+
+# Hauptmenü
+msgid "MENU_TITLE"
+msgstr "Меню"
+
+msgid "MENU_NEW_GAME"
+msgstr "Новая"
+
+msgid "MENU_LOAD_GAME"
+msgstr "Загрузить"
+
+msgid "MENU_MULTIPLAYER"
+msgstr "Многоигроковая"
+
+msgid "MENU_SETUP"
+msgstr "Настр"
+
+msgid "MENU_INTRO"
+msgstr "Заставка"
+
+msgid "MENU_CREDITS"
+msgstr "Авторы"
+
+msgid "MENU_EXIT"
+msgstr "Вых."
+
+# eigene Übersetzung (nicht im Original)
+msgid "MENU_COPYRIGHT"
+msgstr "Copyright 1996-2026 Interplay Productions. V%s"
+
+# Einstellungen
+msgid "SETTINGS_TITLE"
+msgstr "Настройки"
+
+# eigene Übersetzung (nicht im Original)
+msgid "SETTINGS_MASTER_VOLUME"
+msgstr "Общая громкость:"
+
+# eigene Übersetzung (nicht im Original)
+msgid "SETTINGS_MUSIC_VOLUME"
+msgstr "Музыка:"
+
+# eigene Übersetzung (nicht im Original)
+msgid "SETTINGS_SFX_VOLUME"
+msgstr "Эффекты:"
+
+# eigene Übersetzung (nicht im Original)
+msgid "SETTINGS_VOICE_VOLUME"
+msgstr "Голос:"
+
+# eigene Übersetzung (nicht im Original)
+msgid "SETTINGS_ON_OFF"
+msgstr "вкл/выкл"
+
+msgid "SETTINGS_AUTOSAVE"
+msgstr "Автосохр. Разреш."
+
+# eigene Übersetzung (nicht im Original)
+msgid "SETTINGS_LANGUAGE"
+msgstr "Язык:"
+
+msgid "SETTINGS_PLAYER_NAME"
+msgstr "Имя Игрока:"
+
+# eigene Übersetzung (nicht im Original)
+msgid "SETTINGS_WINDOWED"
+msgstr "Окно"
+
+# eigene Übersetzung (nicht im Original)
+msgid "SETTINGS_FULLSCREEN"
+msgstr "Полный экран"
+
+# eigene Übersetzung (nicht im Original)
+msgid "SETTINGS_EXCLUSIVE"
+msgstr "Эксклюзивный полный экран"
+
+# eigene Übersetzung (nicht im Original)
+msgid "SETTINGS_VSYNC"
+msgstr "VSync"
+
+msgid "SETTINGS_CANCEL"
+msgstr "Отмена"
+
+msgid "SETTINGS_HELP"
+msgstr "?"
+
+msgid "SETTINGS_DONE"
+msgstr "Все."
+
+msgid "SETTINGS_HALT_ON_ENEMY"
+msgstr "Остановиться если рядом враг"
+
+# eigene Übersetzung (nicht im Original)
+msgid "SETTINGS_EDGE_SCROLL"
+msgstr "Прокрутка карты у краёв"
+
+msgid "SETTINGS_SCROLL_SPEED"
+msgstr "Скор.Смещен."
+
+# Spiel-Oberfläche
+
+msgid "HUD_END_TURN"
+msgstr "Конец"
+
+# eigene Übersetzung (nicht im Original)
+msgid "HUD_MENU_BUTTON"
+msgstr "Меню"
+
+# Rohstoff-Anzeige
+msgid "HUD_RAW"
+msgstr "Сырье:"
+
+msgid "HUD_FUEL"
+msgstr "Бенз"
+
+msgid "HUD_GOLD"
+msgstr "золото"
+
+# eigene Übersetzung (nicht im Original)
+msgid "HUD_RESOURCE_TOOLTIP"
+msgstr "%s\nСклад: %d / %d\nЗа ход: %+d"
+
+# Einheiten-Infofeld
+# eigene Übersetzung (nicht im Original)
+msgid "HUD_UNIT_NAME"
+msgstr "MK %s %s %d"
+
+msgid "STAT_HITS"
+msgstr "Жиз."
+
+msgid "STAT_ARMOR"
+msgstr "Броня"
+
+msgid "STAT_SCAN"
+msgstr "Дал."
+
+msgid "STAT_SPEED"
+msgstr "Скор."
+
+msgid "STAT_ATTACK"
+msgstr "атака"
+
+msgid "STAT_RANGE"
+msgstr "Дальн"
+
+msgid "STAT_SHOTS"
+msgstr "Выстр"
+
+msgid "STAT_AMMO"
+msgstr "Патр"
+
+msgid "STAT_STORAGE"
+msgstr "хранилище"
+
+# Einheiten-Namen
+msgid "UNIT_COMM_TOWER"
+msgstr "Очист. Золота"
+
+msgid "UNIT_POWER_STATION"
+msgstr "Электростанц."
+
+msgid "UNIT_POWER_GENERATOR"
+msgstr "Генератор Энерг"
+
+msgid "UNIT_BARRACKS"
+msgstr "Казармы"
+
+msgid "UNIT_SHIELD_GENERATOR"
+msgstr "Генератор щита"
+
+msgid "UNIT_RADAR"
+msgstr "Радар"
+
+msgid "UNIT_STORAGE_UNIT"
+msgstr "Хранилище"
+
+msgid "UNIT_FUEL_TANK"
+msgstr "Цистерна"
+
+msgid "UNIT_GOLD_VAULT"
+msgstr "Сейф"
+
+msgid "UNIT_DEPOT"
+msgstr "Гараж"
+
+msgid "UNIT_HANGAR"
+msgstr "Hangar"
+
+msgid "UNIT_DOCK"
+msgstr "Док"
+
+msgid "UNIT_CONNECTOR"
+msgstr "Трубопров"
+
+msgid "UNIT_ROAD"
+msgstr "Дор."
+
+msgid "UNIT_LANDING_PAD"
+msgstr "Посад.Площ."
+
+msgid "UNIT_SHIPYARD"
+msgstr "Верфь"
+
+msgid "UNIT_LIGHT_VEHICLE_PLANT"
+msgstr "Завод Легких Машин"
+
+msgid "UNIT_HEAVY_VEHICLE_PLANT"
+msgstr "Завод Тяжел. Машин"
+
+# eigene Übersetzung (nicht im Original)
+msgid "UNIT_SUPPORT_PLANT"
+msgstr "Завод снабжения"
+
+msgid "UNIT_AIR_UNIT_PLANT"
+msgstr "Самолетн. Завод"
+
+msgid "UNIT_HABITAT"
+msgstr "Дом"
+
+msgid "UNIT_RESEARCH_CENTER"
+msgstr "Исслед.Центр"
+
+msgid "UNIT_ECO_SPHERE"
+msgstr "Экосфера"
+
+msgid "UNIT_RECREATION_CENTER"
+msgstr "Центр Развлечения"
+
+msgid "UNIT_TRAINING_HALL"
+msgstr "Центр Обучен."
+
+msgid "UNIT_WATER_PLATFORM"
+msgstr "Водн.Платформы"
+
+msgid "UNIT_GUN_TURRET"
+msgstr "Пушка"
+
+msgid "UNIT_ANTI_AIRCRAFT"
+msgstr "Зенитки"
+
+msgid "UNIT_ARTILLERY_TURRET"
+msgstr "Артиллер."
+
+msgid "UNIT_MISSILE_TURRET"
+msgstr "Ракетомет"
+
+msgid "UNIT_CONCRETE_BLOCK"
+msgstr "Блок"
+
+msgid "UNIT_BRIDGE"
+msgstr "Мост"
+
+msgid "UNIT_MINING_STATION"
+msgstr "Шахта"
+
+msgid "UNIT_LAND_MINE"
+msgstr "Мина"
+
+msgid "UNIT_SEA_MINE"
+msgstr "Мины"
+
+msgid "UNIT_MASTER_BUILDER"
+msgstr "Строитель"
+
+msgid "UNIT_CONSTRUCTOR"
+msgstr "Конструктор"
+
+msgid "UNIT_SCOUT"
+msgstr "Скаут"
+
+msgid "UNIT_TANK"
+msgstr "Танк"
+
+msgid "UNIT_ASSAULT_GUN"
+msgstr "Дальн.Пушка"
+
+msgid "UNIT_ROCKET_LAUNCHER"
+msgstr "Ракетомет"
+
+msgid "UNIT_MISSILE_CRAWLER"
+msgstr "Тяж.Ракетомет"
+
+msgid "UNIT_MOBILE_ANTI_AIRCRAFT"
+msgstr "Подвижная Зенитка"
+
+msgid "UNIT_MINE_LAYER"
+msgstr "Укладчик"
+
+msgid "UNIT_SURVEYOR"
+msgstr "Сурвейер"
+
+msgid "UNIT_SCANNER"
+msgstr "Сканер"
+
+msgid "UNIT_SUPPLY_TRUCK"
+msgstr "Грузовик"
+
+msgid "UNIT_GOLD_TRUCK"
+msgstr "Броневик"
+
+msgid "UNIT_ENGINEER"
+msgstr "Инженер"
+
+msgid "UNIT_BULLDOZER"
+msgstr "Бульдозер"
+
+msgid "UNIT_REPAIR_UNIT"
+msgstr "Ремонтник"
+
+msgid "UNIT_FUEL_TRUCK"
+msgstr "Бензовоз"
+
+msgid "UNIT_PERSONNEL_CARRIER"
+msgstr "Персоналка"
+
+msgid "UNIT_INFILTRATOR"
+msgstr "Инфилтратор"
+
+msgid "UNIT_INFANTRY"
+msgstr "Пехота"
+
+msgid "UNIT_ESCORT"
+msgstr "Эскорт"
+
+msgid "UNIT_CORVETTE"
+msgstr "Корвет"
+
+msgid "UNIT_GUNBOAT"
+msgstr "Канонер"
+
+msgid "UNIT_SUBMARINE"
+msgstr "Субмарина"
+
+msgid "UNIT_SEA_TRANSPORT"
+msgstr "Транспорт"
+
+msgid "UNIT_MISSILE_CRUISER"
+msgstr "Ракетн.Крейсер"
+
+msgid "UNIT_SEA_MINE_LAYER"
+msgstr "Морской Укладч"
+
+msgid "UNIT_CARGO_SHIP"
+msgstr "Баржи"
+
+msgid "UNIT_FIGHTER"
+msgstr "Штурмов"
+
+msgid "UNIT_GROUND_ATTACK_PLANE"
+msgstr "Бомбардировщик"
+
+msgid "UNIT_AIR_TRANSPORT"
+msgstr "Транспорт"
+
+msgid "UNIT_AWAC"
+msgstr "AWAC"
+
+msgid "UNIT_ALIEN_GUNBOAT"
+msgstr "ИноКанонерка"
+
+msgid "UNIT_ALIEN_TANK"
+msgstr "ИноТанк"
+
+msgid "UNIT_ALIEN_ASSAULT_GUN"
+msgstr "ИноДальн. Пушка"
+
+msgid "UNIT_ALIEN_ATTACK_PLANE"
+msgstr "Инопл.Истребитель"
+
+# Infofeld-Zeilen (kurz, wie im Original)
+msgid "ROW_HITS"
+msgstr "Жиз."
+
+msgid "ROW_AMMO"
+msgstr "Патр"
+
+msgid "ROW_CARGO"
+msgstr "Груз"
+
+msgid "ROW_SPEED"
+msgstr "Скор."
+
+msgid "ROW_SHOTS"
+msgstr "Выстр"
+
+msgid "ROW_POWER"
+msgstr "энерг"
+
+msgid "ROW_TOTAL"
+msgstr "Всего"
+
+msgid "ROW_TEAMS"
+msgstr "Кланы"
+
+msgid "ROW_POINTS"
+msgstr "Един."
+
+msgid "ROW_USAGE"
+msgstr "Исп."
+
+# Minimap
+# eigene Übersetzung (nicht im Original)
+msgid "HUD_MINIMAP"
+msgstr "Карта"
+
+msgid "MAP_OPT_SURVEY"
+msgstr "Сканир"
+
+msgid "MAP_OPT_HITS"
+msgstr "Жиз."
+
+msgid "MAP_OPT_SCAN"
+msgstr "Дал."
+
+msgid "MAP_OPT_STATUS"
+msgstr "Статус"
+
+msgid "MAP_OPT_AMMO"
+msgstr "Патр"
+
+msgid "MAP_OPT_GRID"
+msgstr "Сеть"
+
+msgid "MAP_OPT_COLORS"
+msgstr "Цвета"
+
+msgid "MAP_OPT_RANGE"
+msgstr "Дальн"
+
+msgid "MAP_OPT_NAMES"
+msgstr "Имена"
+
+# eigene Übersetzung (nicht im Original)
+msgid "MAP_OPT_ZOOM"
+msgstr "Увеличить миникарту"
+
+# Spielmenü und Speichern/Laden
+# eigene Übersetzung (nicht im Original)
+msgid "MENU_GAME_TITLE"
+msgstr "Меню игры"
+
+# eigene Übersetzung (nicht im Original)
+msgid "MENU_RESUME"
+msgstr "Продолжить"
+
+msgid "MENU_SAVE"
+msgstr "Сохр"
+
+msgid "MENU_LOAD"
+msgstr "Загр"
+
+msgid "MENU_MAIN"
+msgstr "Меню"
+
+# eigene Übersetzung (nicht im Original)
+msgid "MENU_QUIT_GAME"
+msgstr "Выйти из игры"
+
+# eigene Übersetzung (nicht im Original)
+msgid "SAVE_TITLE"
+msgstr "Сохранение"
+
+msgid "LOAD_TITLE"
+msgstr "Загрузить"
+
+msgid "SAVE_BUTTON"
+msgstr "Сохр"
+
+msgid "LOAD_BUTTON"
+msgstr "Загр"
+
+msgid "CANCEL_BUTTON"
+msgstr "Отмена"
+
+msgid "OK_BUTTON"
+msgstr "Окей"
+
+msgid "EXIT_GAME_CONFIRM"
+msgstr "Покинуть игру?"
+
+# eigene Übersetzung (nicht im Original)
+msgid "SAVE_AUTO_DESCRIPTION"
+msgstr "Авто. ход %d"
+
+msgid "SAVE_TYPE_CUSTOM"
+msgstr "Свое"
+
+# eigene Übersetzung (nicht im Original)
+msgid "HUD_CHOOSE_LANDING"
+msgstr "Выберите место высадки"
+
+
+# Einheitenmenü
+# eigene Übersetzung (nicht im Original)
+msgid "SETTINGS_MENU_LEFT_CLICK"
+msgstr "Управление как в оригинале (M.A.X.)"
+
+msgid "ACTION_AUTO"
+msgstr "AUTO"
+
+msgid "ACTION_STOP"
+msgstr "СТОП"
+
+msgid "ACTION_START"
+msgstr "СТАРТ"
+
+msgid "ACTION_SENTRY"
+msgstr "ЦЕНТР."
+
+msgid "ACTION_DONE"
+msgstr "ВСЕ."
+
+# Status der Einheit (Infofeld)
+msgid "STATUS_MOVING"
+msgstr "Идти"
+
+msgid "STATUS_AWAITING"
+msgstr "Жду"
+
+msgid "STATUS_ATTACKING"
+msgstr "Атака"
+
+msgid "STATUS_SENTRY"
+msgstr "Центр."
+
+msgid "STATUS_SURVEYING"
+msgstr "Осмотр"
+
+msgid "STATUS_POWER_ON"
+msgstr "Включить"
+
+msgid "STATUS_POWER_OFF"
+msgstr "Выключить"
+
+# Meldungen (Announcer)
+# eigene Übersetzung (nicht im Original)
+msgid "MSG_NO_PATH"
+msgstr "Нет пути к цели"
+
+# eigene Übersetzung (nicht im Original)
+msgid "MSG_PATH_BLOCKED"
+msgstr "Путь заблокирован"
+
+# eigene Übersetzung (nicht im Original)
+msgid "MSG_AMMO_LOW"
+msgstr "%s: мало боеприпасов"
+
+msgid "MSG_ENEMY_SPOTTED"
+msgstr "Враг %s обнаружен."
+
+# eigene Übersetzung (nicht im Original)
+msgid "MSG_UNIT_ATTACKED"
+msgstr "%s под атакой! Нажмите F1."
+
+msgid "MSG_UNIT_DESTROYED"
+msgstr "%s уничтожен!"
+
+# eigene Übersetzung (nicht im Original)
+msgid "MSG_UNIT_FIRING"
+msgstr "%s стреляет по цели: %s"
+
+# eigene Übersetzung (nicht im Original)
+msgid "MSG_TIME_20"
+msgstr "Осталось 20 секунд"
+
+# Schrott und Bulldozer
+# RUBBLE_INFO: eigene Übersetzung (Original nur "Small/Large Rubble" auf Englisch)
+msgid "ACTION_CLEAR"
+msgstr "УБРАТЬ"
+
+msgid "ACTION_XFER"
+msgstr "Х-ФЕР"
+
+msgid "ACTION_RELOAD"
+msgstr "ЗАРЯДИТЬ"
+
+msgid "ACTION_REPAIR"
+msgstr "РЕМОНТ"
+
+msgid "ACTION_LOAD"
+msgstr "ЗАГР"
+
+msgid "ACTION_BUY_UPGRADE"
+msgstr "КУП МОД"
+
+msgid "ACTION_UPGRADE"
+msgstr "МОДЕРН."
+
+msgid "ACTION_UPGRADE_ALL"
+msgstr "МОД. ВСЕ"
+
+msgid "RESEARCH_ATTACK"
+msgstr "атака"
+
+msgid "RESEARCH_SHOTS"
+msgstr "Выстр"
+
+msgid "RESEARCH_RANGE"
+msgstr "Range"
+
+msgid "RESEARCH_ARMOR"
+msgstr "Броня"
+
+msgid "RESEARCH_HITS"
+msgstr "Жиз."
+
+msgid "RESEARCH_SPEED"
+msgstr "Скор."
+
+msgid "RESEARCH_SCAN"
+msgstr "Дал."
+
+msgid "RESEARCH_COST"
+msgstr "Цена"
+
+msgid "RESEARCH_TITLE"
+msgstr "Изучаемые Темы"
+
+msgid "END_TITLE"
+msgstr "Игра закончена"
+
+msgid "END_POINTS"
+msgstr "Един."
+
+msgid "END_FACTORIES"
+msgstr "Постр. Заводов"
+
+msgid "END_MINES"
+msgstr "Постр. Шахт"
+
+msgid "END_BUILDINGS"
+msgstr "Всего построено"
+
+msgid "END_LOST"
+msgstr "Умер"
+
+msgid "END_UNITS"
+msgstr "Постр.Объек"
+
+msgid "END_ELIMINATED"
+msgstr "Уничтожен"
+
+msgid "END_PLACE_1"
+msgstr "1-е место"
+
+msgid "END_PLACE_2"
+msgstr "2-е место"
+
+msgid "END_PLACE_3"
+msgstr "3-е место"
+
+msgid "END_PLACE_4"
+msgstr "4-е место"
+
+msgid "RESEARCH_LABS"
+msgstr "Лаб."
+
+msgid "RESEARCH_TOPICS"
+msgstr "Темы"
+
+msgid "RESEARCH_TURNS"
+msgstr "Ходы"
+
+msgid "ACTION_RESEARCH"
+msgstr "ИССЛЕД"
+
+# eigene Übersetzung (nicht im Original)
+msgid "MSG_RESEARCH_DONE"
+msgstr "Исследование завершено: %s +%d%%"
+
+# eigene Übersetzung (nicht im Original)
+msgid "MSG_UNITS_UPGRADED"
+msgstr "%d x %s: улучшено до модели %s за %d сырья."
+
+msgid "ROW_CREDIT"
+msgstr "Ресурс"
+
+msgid "UPGRADE_TITLE"
+msgstr "Модернизации"
+
+msgid "UPGRADE_COST"
+msgstr "Цена"
+
+msgid "UPGRADE_CREDIT"
+msgstr "Ресурс"
+
+# eigene Übersetzung (nicht im Original)
+msgid "MSG_UNIT_UPGRADED"
+msgstr "%s: улучшено до модели %s за %d сырья."
+
+# eigene Übersetzung (nicht im Original)
+msgid "MSG_NO_RAW_UPGRADE"
+msgstr "Для улучшения нужно %d сырья."
+
+msgid "ACTION_ACTIVATE"
+msgstr "АКТИВИР."
+
+msgid "STORE_ACTIVATE"
+msgstr "Активир."
+
+msgid "STORE_RELOAD"
+msgstr "Заряд."
+
+msgid "STORE_REPAIR"
+msgstr "Ремонт"
+
+msgid "STORE_UPGRADE"
+msgstr "Модерн."
+
+msgid "STORE_ACTIVATE_ALL"
+msgstr "Активир. Все"
+
+msgid "STORE_RELOAD_ALL"
+msgstr "Заряд. Все"
+
+msgid "STORE_REPAIR_ALL"
+msgstr "Ремонт Все"
+
+msgid "STORE_UPGRADE_ALL"
+msgstr "Модерн. Все"
+
+# eigene Übersetzung (nicht im Original)
+msgid "MSG_XFER_RAW"
+msgstr "Всего передано сырья: %d"
+
+msgid "MSG_RELOADED"
+msgstr "Объект перезаряжен."
+
+msgid "MSG_REPAIRED"
+msgstr "Отремонтирован"
+
+msgid "MSG_NO_RAW_RELOAD"
+msgstr "мало сырья для перезарядки объекта."
+
+msgid "MSG_NO_RAW_REPAIR"
+msgstr "мало сырья для ремонта объекта."
+
+# eigene Übersetzung (nicht im Original)
+msgid "MSG_RAW_FULL"
+msgstr "Склад сырья заполнен."
+
+# eigene Übersetzung (nicht im Original)
+msgid "MSG_FUEL_FULL"
+msgstr "Хранилище топлива заполнено."
+
+# eigene Übersetzung (nicht im Original)
+msgid "MSG_GOLD_FULL"
+msgstr "Хранилище золота заполнено."
+
+# eigene Übersetzung (nicht im Original)
+msgid "MSG_XFER_FUEL"
+msgstr "Всего передано топлива: %d"
+
+# eigene Übersetzung (nicht im Original)
+msgid "MSG_XFER_GOLD"
+msgstr "Всего передано золота: %d"
+
+msgid "STATUS_CLEARING"
+msgstr "Очистить"
+
+# eigene Übersetzung (nicht im Original)
+msgid "RUBBLE_INFO"
+msgstr "Обломки: %d сырья"
+
+# Speichern/Laden (gespeichert/Fehler aus dem Original; MSG_LOAD_FAILED eigene Übersetzung)
+msgid "MSG_GAME_SAVED"
+msgstr "Сохранено."
+
+msgid "MSG_SAVE_FAILED"
+msgstr "\nФайл не пишется... К чему бы это?\n"
+
+# eigene Übersetzung (nicht im Original)
+msgid "MSG_LOAD_FAILED"
+msgstr "Не удалось загрузить игру."
+
+# Wirtschaft: Meldungen bei Mangel (Original ProductionManager)
+msgid "ECO_ADJUSTMENTS"
+msgstr "Сделано:\n"
+
+msgid "ECO_MORE_ON"
+msgstr "Больше %s нужно,%s включен.\n"
+
+msgid "ECO_MORE_OFF"
+msgstr "Больше %s нужно, %s выключен.\n"
+
+msgid "ECO_CANT_ON"
+msgstr "Не включается %s , %s нужно.\n"
+
+msgid "ECO_POWER"
+msgstr "энерг"
+
+msgid "ECO_WORKERS"
+msgstr "Рабочие"
+
+msgid "ECO_GOLD"
+msgstr "золото"
+
+msgid "ECO_FUEL"
+msgstr "Бенз"
+
+# eigene Übersetzung (nicht im Original)
+msgid "ECO_MINING_RAW_DOWN"
+msgstr "Добыча сырья снижена до %d."
+
+# eigene Übersetzung (nicht im Original)
+msgid "ECO_MINING_RAW_UP"
+msgstr "Добыча сырья увеличена до %d."
+
+# eigene Übersetzung (nicht im Original)
+msgid "ECO_MINING_FUEL_DOWN"
+msgstr "Добыча топлива снижена до %d."
+
+# eigene Übersetzung (nicht im Original)
+msgid "ECO_MINING_FUEL_UP"
+msgstr "Добыча топлива увеличена до %d."
+
+# eigene Übersetzung (nicht im Original)
+msgid "ECO_MINING_GOLD_DOWN"
+msgstr "Добыча золота снижена до %d."
+
+# eigene Übersetzung (nicht im Original)
+msgid "ECO_MINING_GOLD_UP"
+msgstr "Добыча золота увеличена до %d."
+
+# Baumenü (Original ConstructionMenu, Texte aus der Sprachdatei des Ports)
+
+msgid "UNIT_MINING_STATION_DESC"
+msgstr "Шахта которая производит сырье, горючее и золото каждый ход."
+
+msgid "UNIT_POWER_GENERATOR_DESC"
+msgstr "Генератор потребляет 2 единици горючего на каждую единицу энергии.  Они должны быть подсоединены к общей сети ."
+
+msgid "ACTION_BUILD"
+msgstr "СТРОЙ"
+
+msgid "BUILD_TITLE"
+msgstr "Меню конструкций"
+
+msgid "BUILD_DESCRIPTION"
+msgstr "Описание"
+
+msgid "BUILD_TURNS"
+msgstr "Ходы"
+
+msgid "BUILD_COST"
+msgstr "Цена"
+
+msgid "BUILD_X1"
+msgstr "Строю X1"
+
+msgid "BUILD_X2"
+msgstr "Строю X2"
+
+msgid "BUILD_X4"
+msgstr "Строю X4"
+
+msgid "BUILD_PATH"
+msgstr "Путь"
+
+msgid "BUILD_DONE"
+msgstr "Все."
+
+msgid "BUILD_SORT_TIP"
+msgstr "Сортировать по названию"
+
+msgid "BUILD_CANCEL"
+msgstr "Отмена"
+
+msgid "FACTORY_TITLE"
+msgstr "Меню Заводов"
+
+msgid "FACTORY_DELETE"
+msgstr "Убрать"
+
+msgid "FACTORY_BUILD"
+msgstr "Строй"
+
+msgid "FACTORY_REPEAT"
+msgstr "Повтор"
+
+msgid "MSG_BUILD_NO_MATERIAL"
+msgstr "ТРЕВОГА:\nнедостаток материалов в хранилище\nдля производства."
+
+msgid "STAT_ATTACK"
+msgstr "атака"
+
+msgid "STAT_SHOTS"
+msgstr "Выстр"
+
+msgid "STAT_RANGE"
+msgstr "Дальн"
+
+msgid "STAT_AMMO"
+msgstr "Патр"
+
+msgid "STAT_CARGO"
+msgstr "Груз"
+
+msgid "STAT_PRODUCES"
+msgstr "Произ"
+
+msgid "STAT_USES"
+msgstr "Исп."
+
+msgid "STAT_ARMOR"
+msgstr "Броня"
+
+msgid "STAT_HITS"
+msgstr "Жиз."
+
+msgid "STAT_SCAN"
+msgstr "Дал."
+
+msgid "STAT_SPEED"
+msgstr "Скор."
+
+msgid "STAT_COST"
+msgstr "Цена"
+
+msgid "MSG_BUILD_PLACE_TAPE"
+msgstr "Щелкните внутри для начала строительства."
+
+# eigene Übersetzung (nicht im Original)
+msgid "MSG_BUILD_AVAILABLE"
+msgstr "%s %d: будет готово через ходов: %d."
+
+msgid "MSG_BUILD_INVALID_SQUARE"
+msgstr "%s в плохом месте для постройки объекта."
+
+# Bauen: fertig, herausfahren (Original ReportNewUnitsMessage, Statusmeldungen)
+
+# eigene Übersetzung (nicht im Original)
+msgid "MSG_TURN_BEGIN"
+msgstr "Начните ход %d"
+
+msgid "MSG_NEW_UNIT_0"
+msgstr "новый %s"
+
+msgid "MSG_NEW_UNIT_1"
+msgstr "новый %s"
+
+msgid "MSG_NEW_UNIT_2"
+msgstr "новый %s"
+
+# eigene Übersetzung (nicht im Original)
+msgid "MSG_NEW_UNITS_0"
+msgstr "Новых: %d x %s"
+
+# eigene Übersetzung (nicht im Original)
+msgid "MSG_NEW_UNITS_1"
+msgstr "Новых: %d x %s"
+
+# eigene Übersetzung (nicht im Original)
+msgid "MSG_NEW_UNITS_2"
+msgstr "Новых: %d x %s"
+
+msgid "MSG_AND"
+msgstr " and "
+
+msgid "MSG_LIST_SEP"
+msgstr ", "
+
+msgid "MSG_IS"
+msgstr " is"
+
+msgid "MSG_ARE"
+msgstr " are"
+
+msgid "MSG_AVAILABLE_ONE"
+msgstr " доступен сейчас."
+
+msgid "MSG_AVAILABLE_MANY"
+msgstr " доступен сейчас."
+
+msgid "MSG_BUILD_FINISHED_0"
+msgstr "Закончена постройка %s. Чтобы вывести %s с завода, кликните на кнопку"
+
+msgid "MSG_BUILD_FINISHED_1"
+msgstr "Закончена постройка %s. Чтобы вывести %s с завода, кликните на кнопку"
+
+msgid "MSG_BUILD_FINISHED_2"
+msgstr "Закончена постройка %s. Чтобы вывести %s с завода, кликните на кнопку"
+
+# eigene Übersetzung (nicht im Original)
+msgid "MSG_BUILDING"
+msgstr "Строится: %s.\nОсталось ходов: %d."
+
+msgid "STATUS_BUILDING"
+msgstr "Строю"
+
+msgid "SIGN_NEW_UNIT_0"
+msgstr "%s доступен"
+
+msgid "SIGN_NEW_UNIT_1"
+msgstr "%s доступен"
+
+msgid "SIGN_NEW_UNIT_2"
+msgstr "%s доступен"
+
+msgid "UNIT_ROAD_DESC"
+msgstr "Объекты двигаются в 2 раза быстрей."
+
+msgid "UNIT_WATER_PLATFORM_DESC"
+msgstr "Позволяет строить строения пратически на воде"
+
+# eigene Übersetzung (nicht im Original)
+msgid "CONTROLS_MODERN"
+msgstr "Современное"
+
+# eigene Übersetzung (nicht im Original)
+msgid "CONTROLS_ORIGINAL"
+msgstr "Оригинал (M.A.X.)"
+
+msgid "UNIT_CONNECTOR_DESC"
+msgstr "Строения должны бать соединены друг с другом , для этого и есть трубопровод."
+
+msgid "UNIT_STORAGE_UNIT_DESC"
+msgstr "Хранит материалы которые добыты на шахте ."
+
+msgid "UNIT_FUEL_TANK_DESC"
+msgstr "Хранит излишки топлива которые добываются на шахтах ."
+
+msgid "UNIT_GOLD_VAULT_DESC"
+msgstr "Хранит неочищенное золото."
+
+msgid "UNIT_BRIDGE_DESC"
+msgstr "Понтонный мост через реку ."
+
+msgid "UNIT_STATS_TITLE"
+msgstr "Статус объектов"
+
+msgid "UNIT_COMM_TOWER_DESC"
+msgstr "Превращает Кредиты в золото."
+
+msgid "UNIT_POWER_STATION_DESC"
+msgstr "Электростанция дает 6 единиц энергии каждый ход."
+
+msgid "UNIT_BARRACKS_DESC"
+msgstr "Там производят боевые объекты."
+
+msgid "UNIT_SHIELD_GENERATOR_DESC"
+msgstr "Заброшенная установка инопланетной цивилизации. По-видимому, она создавала энергетическое поле; её технология нам неизвестна."
+
+msgid "UNIT_RADAR_DESC"
+msgstr "Стационарный дальнобойный радар. Очень помогает если у вас есть объекты типа ракетомета."
+
+msgid "UNIT_DEPOT_DESC"
+msgstr "В гараже можно чиниться, запраляться и делать множество разных вещей."
+
+msgid "UNIT_HANGAR_DESC"
+msgstr "В Ангаре можно запрявляться, ремонтироваться и делать массу полезных вещей."
+
+msgid "UNIT_DOCK_DESC"
+msgstr "На Доках можно чиниться, запраляться и делать множество разных вещей."
+
+msgid "UNIT_LANDING_PAD_DESC"
+msgstr "Сюда могут приземляться самолеты ."
+
+msgid "UNIT_SHIPYARD_DESC"
+msgstr "На верфях можно выпускать превосходные корабли ."
+
+msgid "UNIT_LIGHT_VEHICLE_PLANT_DESC"
+msgstr "Здесь можно строить легкую технику ."
+
+msgid "UNIT_HEAVY_VEHICLE_PLANT_DESC"
+msgstr "Здесь можно строить тяжелую технику ."
+
+msgid "UNIT_AIR_UNIT_PLANT_DESC"
+msgstr "Здесь строятся самолеты."
+
+msgid "UNIT_HABITAT_DESC"
+msgstr "Здесь селятся колонист и рабочие."
+
+msgid "UNIT_RESEARCH_CENTER_DESC"
+msgstr "Здесь изучаются модернизации."
+
+msgid "UNIT_ECO_SPHERE_DESC"
+msgstr "Создает защищенную среду обитания."
+
+msgid "UNIT_TRAINING_HALL_DESC"
+msgstr "Производит Инфильтраторов и пехоту."
+
+msgid "UNIT_GUN_TURRET_DESC"
+msgstr "Тяжело вооруженная пушка автоматически стреляющая по врагам."
+
+msgid "UNIT_ANTI_AIRCRAFT_DESC"
+msgstr "Малокалиберная скорострельная зенитная пушка."
+
+msgid "UNIT_ARTILLERY_TURRET_DESC"
+msgstr "Высокоэффективная стационарная пушка."
+
+msgid "UNIT_MISSILE_TURRET_DESC"
+msgstr "Дальнобойная установка с большим радиусом поражения."
+
+msgid "UNIT_CONCRETE_BLOCK_DESC"
+msgstr "Бетонные блоки для того чтобы врга не прошел."
+
+msgid "UNIT_LAND_MINE_DESC"
+msgstr "Небольшая  мина."
+
+msgid "UNIT_SEA_MINE_DESC"
+msgstr "Небольшая  мина."
+
+msgid "UNIT_CONSTRUCTOR_DESC"
+msgstr "Конструктор строит большие строение такие как заводы."
+
+msgid "UNIT_SCOUT_DESC"
+msgstr "Скаут имеет мощный сканер и двигется очень быстро. Также у него есть небольшая пушка."
+
+msgid "UNIT_TANK_DESC"
+msgstr "Это тяжелая техника которая широко используется в бою. Если танк не ходил то он может стрелять два раза.t"
+
+msgid "UNIT_ASSAULT_GUN_DESC"
+msgstr "Почти незащищенный объект с дальнобойной пушкой которя стреляет разрывными снарядами ."
+
+msgid "UNIT_ROCKET_LAUNCHER_DESC"
+msgstr "Почти незащищенный объект с средними ракетами которые накрывают цель и две соседние клетки ."
+
+msgid "UNIT_MISSILE_CRAWLER_DESC"
+msgstr "Почти незащищенный объект с тяжелыми ракетами ."
+
+msgid "UNIT_MOBILE_ANTI_AIRCRAFT_DESC"
+msgstr "Зенитное орудие которое крайне эффективно в борьбе с самолетами ."
+
+msgid "UNIT_MINE_LAYER_DESC"
+msgstr "Это объекты которые могут ставить, убирать и разрядать мины."
+
+msgid "UNIT_SURVEYOR_DESC"
+msgstr "Обнаруживает полезные ископаемые ."
+
+msgid "UNIT_SCANNER_DESC"
+msgstr "Мобильный радар.  Очень медленный но с большим радиусом действия."
+
+msgid "UNIT_SUPPLY_TRUCK_DESC"
+msgstr "Машина для перевозки  сырья и прочего ."
+
+msgid "UNIT_GOLD_TRUCK_DESC"
+msgstr "Перевозит золото с места на место."
+
+msgid "UNIT_ENGINEER_DESC"
+msgstr "Это инженер. Может строить небольшие строения."
+
+msgid "UNIT_BULLDOZER_DESC"
+msgstr "Машина для уничтожения строений и расчистки земли."
+
+msgid "UNIT_REPAIR_UNIT_DESC"
+msgstr "Небольшая машинка которая может чинить строения и объекты ."
+
+msgid "UNIT_FUEL_TRUCK_DESC"
+msgstr "Перевозит горючее."
+
+msgid "UNIT_PERSONNEL_CARRIER_DESC"
+msgstr "Защищает своей броней и перевозит пехоту."
+
+msgid "UNIT_INFILTRATOR_DESC"
+msgstr "Способен выполнять шпионскую деятельность и захватывать объекты"
+
+msgid "UNIT_INFANTRY_DESC"
+msgstr "Солдаты которые носят при себе противотанковое ружье ."
+
+msgid "UNIT_ESCORT_DESC"
+msgstr "Скоростные корабли вооруженные радаром и зенитным комплексом ."
+
+msgid "UNIT_CORVETTE_DESC"
+msgstr "Скоростные корабли с торпедами и сонаром ."
+
+msgid "UNIT_GUNBOAT_DESC"
+msgstr "Покрытые толстым слоем брони корабли с крупнокалиберными недальнобойными пушками."
+
+msgid "UNIT_SUBMARINE_DESC"
+msgstr "Это мощное средство для борьбы с кораблями и верфями."
+
+msgid "UNIT_SEA_TRANSPORT_DESC"
+msgstr "Корабль с превосходной броней который может перевозить до 7 наземных объектов."
+
+msgid "UNIT_MISSILE_CRUISER_DESC"
+msgstr "Корабли вооруженные тяжелыми ракетами."
+
+msgid "UNIT_SEA_MINE_LAYER_DESC"
+msgstr "Позволяет ставить мины и убирать их."
+
+msgid "UNIT_CARGO_SHIP_DESC"
+msgstr "Корабли для перевозки материалов ."
+
+msgid "UNIT_FIGHTER_DESC"
+msgstr "Штурмовик самолет несущий несколько ракет воздух-воздух."
+
+msgid "UNIT_GROUND_ATTACK_PLANE_DESC"
+msgstr "Бомбардировщики специализируются на наземных целях."
+
+msgid "UNIT_AIR_TRANSPORT_DESC"
+msgstr "Тяжелый самолет который может нести до трех объектов."
+
+msgid "UNIT_AWAC_DESC"
+msgstr "Разведовательный самолет ."
+
+msgid "UNIT_ALIEN_GUNBOAT_DESC"
+msgstr "Тяжело вооруженные и защищенные корабли сделанные инопланетянами . Все инопланетные машины ремонтируются сами."
+
+msgid "UNIT_ALIEN_TANK_DESC"
+msgstr "Тяжело вооруженный танк по проекту инопланетян .  Все инопланетные машины ремонтируются сами."
+
+msgid "UNIT_ALIEN_ASSAULT_GUN_DESC"
+msgstr "Классные дальнобойные пушки.Все инопланетные машины ремонтируются сами."
+
+msgid "UNIT_ALIEN_ATTACK_PLANE_DESC"
+msgstr "Классные самолеты . Все инопланетные машины ремонтируются сами."
+
+msgid "ACTION_ALLOCATE"
+msgstr "РАЗМЕСТ."
+
+msgid "ALLOC_TITLE"
+msgstr "Меню Размещения"
+
+msgid "ALLOC_RAW"
+msgstr "Сыр"
+
+msgid "ALLOC_USAGE"
+msgstr "Исп."
+
+msgid "ALLOC_RESERVE"
+msgstr "Резерв"
+
+msgid "ALLOC_FUEL"
+msgstr "Бенз"
+
+msgid "ALLOC_GOLD"
+msgstr "золото"
+
+# eigene Übersetzung (nicht im Original)
+msgid "ALLOC_PER_TURN"
+msgstr "%d (%+d / ход)"
+
+msgid "ECO_RAW"
+msgstr "сырье"
+
+msgid "NEW_GAME_TITLE"
+msgstr "Новая Игра"
+
+msgid "NEW_GAME_TRAINING"
+msgstr "Тренировочная"
+
+msgid "NEW_GAME_STAND_ALONE"
+msgstr "Одиночные Миссии"
+
+msgid "NEW_GAME_CUSTOM"
+msgstr "Своя Игра"
+
+msgid "NEW_GAME_SCENARIOS"
+msgstr "Свои Сценарии"
+
+msgid "NEW_GAME_CAMPAIGN"
+msgstr "Игра-Кампания"
+
+msgid "NEW_GAME_TIPS"
+msgstr "Сказ"
+
+msgid "NEW_GAME_CANCEL"
+msgstr "Отмена"
+
+msgid "OPT_TITLE"
+msgstr "Настройки"
+
+msgid "OPT_OPPONENT"
+msgstr "Компьютер"
+
+msgid "OPT_TIMERS"
+msgstr "Время хода"
+
+msgid "OPT_PLAY_MODE"
+msgstr "Стиль Игр"
+
+msgid "OPT_CREDIT"
+msgstr "Нач.Ресурсы"
+
+msgid "OPT_RESOURCES"
+msgstr "Уровень Ресурс."
+
+msgid "OPT_VICTORY"
+msgstr "Признание победы"
+
+msgid "OPT_LEVEL_0"
+msgstr "Дитя"
+
+msgid "OPT_LEVEL_1"
+msgstr "Новичок"
+
+msgid "OPT_LEVEL_2"
+msgstr "Средний"
+
+msgid "OPT_LEVEL_3"
+msgstr "Крутой"
+
+msgid "OPT_LEVEL_4"
+msgstr "Мастер"
+
+msgid "OPT_LEVEL_5"
+msgstr "Бог"
+
+msgid "OPT_LEVEL_DESC_0"
+msgstr "Элементарный противник без хорошей тактики или стратегии , и с 25% штрафом за строения."
+
+msgid "OPT_LEVEL_DESC_1"
+msgstr "Стандартный противник с зачатками тактики и без огран.на стройку."
+
+msgid "OPT_LEVEL_DESC_2"
+msgstr "Достаточно умный враг с зачатками стратегии и тактики ."
+
+msgid "OPT_LEVEL_DESC_3"
+msgstr "Умнейший противник дез ограничений."
+
+msgid "OPT_LEVEL_DESC_4"
+msgstr "Умнейший противник с 25% добавкой к продукции."
+
+msgid "OPT_LEVEL_DESC_5"
+msgstr "Крутой противник с 50% добакой к продукции."
+
+msgid "OPT_TURN_LIMIT"
+msgstr "Огр.Ходов:"
+
+msgid "OPT_END_TURN"
+msgstr "Конец:"
+
+msgid "OPT_NO_LIMIT"
+msgstr "Нет Огр."
+
+msgid "OPT_60_SECONDS"
+msgstr "60 секунд"
+
+msgid "OPT_NONE"
+msgstr "None"
+
+msgid "OPT_15_SECONDS"
+msgstr "15 секунд"
+
+msgid "OPT_TURN_BASED"
+msgstr "Ходы"
+
+msgid "OPT_SIMULTANEOUS"
+msgstr "Произвольные Движ."
+
+msgid "OPT_CREDIT_0"
+msgstr "None"
+
+msgid "OPT_CREDIT_1"
+msgstr "Мал"
+
+msgid "OPT_CREDIT_2"
+msgstr "Огранич"
+
+msgid "OPT_CREDIT_3"
+msgstr "Норма"
+
+msgid "OPT_CREDIT_4"
+msgstr "Выс."
+
+msgid "OPT_CREDIT_5"
+msgstr "Много!"
+
+msgid "OPT_RAW"
+msgstr "Сырье:"
+
+msgid "OPT_FUEL"
+msgstr "Бенз:"
+
+msgid "OPT_GOLD"
+msgstr "Зол.:"
+
+msgid "OPT_ALIEN"
+msgstr "Чужаки"
+
+msgid "OPT_POOR"
+msgstr "Бедн"
+
+msgid "OPT_MEDIUM"
+msgstr "Средн."
+
+msgid "OPT_RICH"
+msgstr "Бог."
+
+msgid "OPT_ALIEN_NONE"
+msgstr "None"
+
+msgid "OPT_RARE"
+msgstr "Редк"
+
+msgid "OPT_COMMON"
+msgstr "Общее"
+
+msgid "OPT_DURATION"
+msgstr "Длительн:"
+
+msgid "OPT_SCORE"
+msgstr "Счет:"
+
+msgid "OPT_SHORT"
+msgstr "Корот"
+
+msgid "OPT_LONG"
+msgstr "Длин"
+
+msgid "OPT_LOW"
+msgstr "Мал"
+
+msgid "OPT_HIGH"
+msgstr "Выс."
+
+msgid "OPT_TURNS"
+msgstr "Ходы"
+
+msgid "OPT_POINTS"
+msgstr "Един."
+
+msgid "TEAM_TITLE"
+msgstr "Меню Своей Игры"
+
+msgid "TEAM_TEAM"
+msgstr "Клан"
+
+msgid "TEAM_HUMAN"
+msgstr "Челов"
+
+msgid "TEAM_COMPUTER"
+msgstr "Машина"
+
+msgid "TEAM_NONE"
+msgstr "None"
+
+msgid "TEAM_CLAN"
+msgstr "Clan"
+
+msgid "TEAM_TOO_FEW"
+msgstr "Должно быть хоть 2 игрока для начала игры."
+
+# eigene Übersetzung (nicht im Original)
+msgid "TEAM_NO_HUMAN"
+msgstr "Для начала новой игры нужен хотя бы один игрок-человек."
+
+msgid "PURCHASE_TITLE"
+msgstr "Меню Покупок"
+
+msgid "PURCHASE_DESCRIPTION"
+msgstr "Описание"
+
+msgid "PURCHASE_COST"
+msgstr "Цена"
+
+msgid "PURCHASE_CREDIT"
+msgstr "Ресурс"
+
+msgid "PURCHASE_CARGO"
+msgstr "Груз"
+
+msgid "PURCHASE_PURCHASED"
+msgstr "Покупка"
+
+msgid "PURCHASE_AVAILABLE"
+msgstr "Доступно"
+
+msgid "PURCHASE_DELETE"
+msgstr "Убрать"
+
+msgid "PURCHASE_BUY"
+msgstr "Куп"
+
+msgid "PURCHASE_BUY_UNITS"
+msgstr "Купить"
+
+msgid "PURCHASE_UPGRADES"
+msgstr "Модерниз"
+
+# eigene Übersetzung (nicht im Original)
+msgid "PURCHASE_CARGO_RAW"
+msgstr "(%d сырья)"
+
+# eigene Übersetzung (nicht im Original)
+msgid "PURCHASE_CARGO_FUEL"
+msgstr "(%d топл.)"
+
+# eigene Übersetzung (nicht im Original)
+msgid "PURCHASE_CARGO_GOLD"
+msgstr "(%d зол.)"
+
+msgid "PURCHASE_FULL"
+msgstr "\n(Полн)"
+
+msgid "PURCHASE_EMPTY"
+msgstr "\n(Пуст.)"
+
+msgid "PLANET_TITLE"
+msgstr "Выберите Планету"
+
+msgid "PLANET_RANDOM"
+msgstr "Произв"
+
+msgid "PLANET_NAME_0"
+msgstr "Сноукраб"
+
+msgid "PLANET_NAME_1"
+msgstr "Frigia"
+
+msgid "PLANET_NAME_2"
+msgstr "Ледяной"
+
+msgid "PLANET_NAME_3"
+msgstr "Кулер"
+
+msgid "PLANET_NAME_4"
+msgstr "Последняя"
+
+msgid "PLANET_NAME_5"
+msgstr "Лонг Фло"
+
+msgid "PLANET_NAME_6"
+msgstr "Айрон Крос"
+
+msgid "PLANET_NAME_7"
+msgstr "Сплаттерскейп"
+
+msgid "PLANET_NAME_8"
+msgstr "Пик-а-бу"
+
+msgid "PLANET_NAME_9"
+msgstr "Валентин"
+
+msgid "PLANET_NAME_10"
+msgstr "Три Кольца"
+
+msgid "PLANET_NAME_11"
+msgstr "Больш.Облом"
+
+msgid "PLANET_NAME_12"
+msgstr "Нов.Лазон"
+
+msgid "PLANET_NAME_13"
+msgstr "Средн.Море"
+
+msgid "PLANET_NAME_14"
+msgstr "Высокая"
+
+msgid "PLANET_NAME_15"
+msgstr "Святилище"
+
+msgid "PLANET_NAME_16"
+msgstr "Islandia"
+
+msgid "PLANET_NAME_17"
+msgstr "Хаммерхед"
+
+msgid "PLANET_NAME_18"
+msgstr "Фреклиз"
+
+msgid "PLANET_NAME_19"
+msgstr "Сандспит"
+
+msgid "PLANET_NAME_20"
+msgstr "Больш.Круг"
+
+msgid "PLANET_NAME_21"
+msgstr "Длинн.Проход"
+
+msgid "PLANET_NAME_22"
+msgstr "Флэш Поинт"
+
+msgid "PLANET_NAME_23"
+msgstr "Горлышко"
+
+msgid "PLANET_DESC_0"
+msgstr "Этот мир назван так из за формы своего материка.Игра здесь будет короткой."
+
+msgid "PLANET_DESC_1"
+msgstr "Игра здесь будет долгой."
+
+msgid "PLANET_DESC_2"
+msgstr "Игра здесь будет долгой."
+
+msgid "PLANET_DESC_3"
+msgstr "Лучше всего играть двумя или тремя игроками. Игра здесь будет очень короткой"
+
+msgid "PLANET_DESC_4"
+msgstr "Игра здесь будет очень долгой."
+
+msgid "PLANET_DESC_5"
+msgstr "Игра здесь будет долгой или чуть покороче."
+
+msgid "PLANET_DESC_6"
+msgstr "Это большой континент."
+
+msgid "PLANET_DESC_7"
+msgstr "Состоит из двух частей в основном материк и несколько островов."
+
+msgid "PLANET_DESC_8"
+msgstr "Скорее всего игра будет долгой."
+
+msgid "PLANET_DESC_9"
+msgstr "Скорее всего игра будет долгой."
+
+msgid "PLANET_DESC_10"
+msgstr "Скорее всего игра будет короткой."
+
+msgid "PLANET_DESC_11"
+msgstr "Скорее всего игра будет долгой."
+
+msgid "PLANET_DESC_12"
+msgstr "Время игры зависит от вашего умения ."
+
+msgid "PLANET_DESC_13"
+msgstr "Скорее всего игра будет долгой так как противники разделены."
+
+msgid "PLANET_DESC_14"
+msgstr "Скорее всего игра будет очень долгой."
+
+msgid "PLANET_DESC_15"
+msgstr "Скорее всего игра будет очень долгой."
+
+msgid "PLANET_DESC_16"
+msgstr "Скорее всего игра будет очень долгой."
+
+msgid "PLANET_DESC_17"
+msgstr "Скорее всего игра будет очень долгой."
+
+msgid "PLANET_DESC_18"
+msgstr "Скорее всего игра будет долгой."
+
+msgid "PLANET_DESC_19"
+msgstr "Скорее всего игра будет долгой."
+
+msgid "PLANET_DESC_20"
+msgstr "Скорее всего игра будет долгой или средней."
+
+msgid "PLANET_DESC_21"
+msgstr "Скорее всего игра будет долгой."
+
+msgid "PLANET_DESC_22"
+msgstr "Скорее всего игра будет очень долгой."
+
+msgid "PLANET_DESC_23"
+msgstr "Скорее всего игра будет очень долгой."
+
+msgid "ACTION_PLACE_MINE"
+msgstr "МЕСТО"
+
+msgid "ACTION_REMOVE_MINE"
+msgstr "УБРАТЬ"
+
+msgid "MSG_MINELAYER_EMPTY"
+msgstr "Укладчик пуст. Наполните его ."
+
+msgid "MSG_MINELAYER_FULL"
+msgstr "Укладчик полон, больше не лезет."
+
+msgid "MSG_SABOTAGE_UNABLE_CAPTURE"
+msgstr "Нельзя захватить врага."
+
+msgid "MSG_SABOTAGE_UNABLE_DISABLE"
+msgstr "Нельзя поломать врага."
+
+msgid "ACTION_DISABLE"
+msgstr "ОТМЕНЕН"
+
+msgid "ACTION_STEAL"
+msgstr "УКРАСТЬ"
+
+msgid "MSG_SABOTAGE_CAPTURED"
+msgstr "Враг Захвачен."
+
+msgid "MSG_SABOTAGE_DISABLED_1"
+msgstr "Враг поломан на  1 ход."
+
+# eigene Übersetzung (nicht im Original)
+msgid "MSG_SABOTAGE_DISABLED_N"
+msgstr "Вражеская единица выведена из строя на ходов: %d."
+
+msgid "MSG_SABOTAGE_NO_CAPTURE"
+msgstr "Нельзя захватить врага."
+
+msgid "MSG_SABOTAGE_NO_DISABLE"
+msgstr "Нельзя поломать врага."
+
+msgid "MSG_UNIT_CAPTURED"
+msgstr "%s захвачен!"
+
+msgid "MSG_UNIT_DISABLED"
+msgstr "%s поломан!"
+
+msgid "MSG_UNIT_CAPTURE_TRY"
+msgstr "Попытка захватить %s!"
+
+msgid "MSG_UNIT_DISABLE_TRY"
+msgstr "Попытка сломать %s!"
+
+msgid "STATUS_DISABLED"
+msgstr "Отменен"
+
+# eigene Übersetzung (nicht im Original)
+msgid "CLAN_1"
+msgstr "Избранные"
+
+# eigene Übersetzung (nicht im Original)
+msgid "CLAN_1_DESC"
+msgstr "Лучшая авиация:"
+
+# eigene Übersetzung (nicht im Original)
+msgid "CLAN_2"
+msgstr "Багровый путь"
+
+# eigene Übersetzung (nicht im Original)
+msgid "CLAN_2_DESC"
+msgstr "Лучший флот:"
+
+# eigene Übersetzung (nicht im Original)
+msgid "CLAN_3"
+msgstr "Фон Гриффин"
+
+# eigene Übersetzung (nicht im Original)
+msgid "CLAN_3_DESC"
+msgstr "Улучшенный шпионаж:"
+
+# eigene Übersetzung (nicht im Original)
+msgid "CLAN_4"
+msgstr "Рука Айера"
+
+# eigene Übersetzung (nicht im Original)
+msgid "CLAN_4_DESC"
+msgstr "Лучшие ракетные единицы:"
+
+# eigene Übersetzung (nicht im Original)
+msgid "CLAN_5"
+msgstr "Мусаси"
+
+# eigene Übersetzung (nicht im Original)
+msgid "CLAN_5_DESC"
+msgstr "Лучшая бронетехника:"
+
+# eigene Übersetzung (nicht im Original)
+msgid "CLAN_6"
+msgstr "Святые восьмёрки"
+
+# eigene Übersetzung (nicht im Original)
+msgid "CLAN_6_DESC"
+msgstr "Лучшие быстрые единицы:"
+
+# eigene Übersetzung (nicht im Original)
+msgid "CLAN_7"
+msgstr "7 рыцарей"
+
+# eigene Übersetzung (nicht im Original)
+msgid "CLAN_7_DESC"
+msgstr "Лучшая оборона:"
+
+# eigene Übersetzung (nicht im Original)
+msgid "CLAN_8"
+msgstr "Axis Inc."
+
+# eigene Übersetzung (nicht im Original)
+msgid "CLAN_8_DESC"
+msgstr "Дополнительные конструкторы и инженеры (зависит от бюджета):"
+
+msgid "CLAN_TITLE"
+msgstr "Выберите Клан"
+
+msgid "CLAN_RANDOM"
+msgstr "Произв"
+
+msgid "CLAN_STAT_TURNS"
+msgstr "Ходы"
+
+msgid "CLAN_STAT_HITS"
+msgstr "Жиз."
+
+msgid "CLAN_STAT_ARMOR"
+msgstr "броня"
+
+msgid "CLAN_STAT_ATTACK"
+msgstr "атака"
+
+msgid "CLAN_STAT_SPEED"
+msgstr "скорость"
+
+msgid "CLAN_STAT_RANGE"
+msgstr "дальность"
+
+msgid "CLAN_STAT_SCAN"
+msgstr "сканирование"
+
+msgid "CLAN_STAT_AGENT"
+msgstr "деактивация"
+
+msgid "ACTION_SELF_DESTRUCT"
+msgstr "УБРАТЬ"
+
+msgid "SELF_DESTRUCT_ARM"
+msgstr "Да."
+
+msgid "SETTINGS_TAB_CONTROLS"
+msgstr "Мышь"
+
+msgid "SETTINGS_TAB_HELPERS"
+msgstr "Помощь"
+
+msgid "SETTINGS_TAB_SOUND"
+msgstr "Звук"
+
+msgid "SETTINGS_TAB_DISPLAY"
+msgstr "Экран"
+
+msgid "SETTINGS_PRESET"
+msgstr "Набор:"
+
+msgid "PRESET_ORIGINAL"
+msgstr "Оригинал M.A.X."
+
+msgid "PRESET_MODERN"
+msgstr "Современный"
+
+msgid "PRESET_CHANGED"
+msgstr "(изменён)"
+
+msgid "PRESET_SAVE"
+msgstr "Сохранить"
+
+msgid "PRESET_DELETE"
+msgstr "Удалить"
+
+msgid "PRESET_SURE"
+msgstr "Точно?"
+
+msgid "PRESET_NAME"
+msgstr "Имя:"
+
+msgid "SETTINGS_MOUSE"
+msgstr "Мышь"
+
+msgid "CONTROLS_STRATEGY"
+msgstr "Стратегия (правая ход)"
+
+msgid "SETTINGS_GROUP_LIMIT"
+msgstr "Рамка выбора: не более 10 единиц (оригинал)"
+
+msgid "SETTINGS_PATHS_AT_END"
+msgstr "Продолжать пути только в конце хода"
+
+msgid "SETTINGS_SEEN_BUILDINGS"
+msgstr "Показывать уже замеченные вражеские здания"
+
+msgid "SETTINGS_TAB_KEYS"
+msgstr "Клавиши"
+
+msgid "BIND_HELP"
+msgstr "Щёлкните строку и нажмите клавишу. Esc — отмена, Del — очистить."
+
+msgid "BIND_RESET"
+msgstr "Сброс"
+
+msgid "BIND_PRESS"
+msgstr "Нажмите …"
+
+msgid "BIND_EMPTY"
+msgstr "–"
+
+msgid "BIND_SWAPPED"
+msgstr "Обмен с: %s"
+
+msgid "BIND_REFUSED"
+msgstr "Нельзя: у «%s» не останется подходящей кнопки."
+
+msgid "BIND_MOUSE_ONLY"
+msgstr "Для этого действия нужна кнопка мыши."
+
+msgid "BIND_NEEDED"
+msgstr "Для этого действия нужна клавиша."
+
+msgid "BIND_MOUSE_LEFT"
+msgstr "ЛКМ"
+
+msgid "BIND_MOUSE_RIGHT"
+msgstr "ПКМ"
+
+msgid "BIND_MOUSE_MIDDLE"
+msgstr "СКМ"
+
+msgid "BIND_WHEEL_UP"
+msgstr "Колесо вверх"
+
+msgid "BIND_WHEEL_DOWN"
+msgstr "Колесо вниз"
+
+msgid "BIND_MOUSE_X1"
+msgstr "Боковая 1"
+
+msgid "BIND_MOUSE_X2"
+msgstr "Боковая 2"
+
+msgid "BIND_COMMAND"
+msgstr "Приказ (идти, атаковать)"
+
+msgid "BIND_SELECT"
+msgstr "Выбор, рамка"
+
+msgid "BIND_MENU"
+msgstr "Меню единицы"
+
+msgid "BIND_CAMERA_DRAG"
+msgstr "Тянуть карту"
+
+msgid "BIND_CAMERA_LEFT"
+msgstr "Карта влево"
+
+msgid "BIND_CAMERA_RIGHT"
+msgstr "Карта вправо"
+
+msgid "BIND_CAMERA_UP"
+msgstr "Карта вверх"
+
+msgid "BIND_CAMERA_DOWN"
+msgstr "Карта вниз"
+
+msgid "BIND_ZOOM_IN"
+msgstr "Приблизить"
+
+msgid "BIND_ZOOM_OUT"
+msgstr "Отдалить"
+
+msgid "BIND_MINIMAP"
+msgstr "Мини-карта"
+
+msgid "BIND_GRID"
+msgstr "Сетка"
+
+msgid "BIND_RESOURCES"
+msgstr "Ресурсы"
+
+msgid "BIND_CONSOLE"
+msgstr "Консоль"
+
+msgid "BIND_JUMP"
+msgstr "К сообщению"
+
+msgid "BIND_SCREENSHOT"
+msgstr "Снимок"
+
+msgid "BIND_GROUP"
+msgstr "Группа %d (Ctrl — сохр.)"
+
+msgid "ACTION_ENTER"
+msgstr "ВОЙТИ"
+
+msgid "BIND_END_TURN"
+msgstr "Конец хода"
+
+msgid "BIND_CENTER_UNIT"
+msgstr "К юниту"
+
+msgid "BIND_ENTER"
+msgstr "Войти"
+
+msgid "BIND_CAMERA_POS"
+msgstr "Камера %d (Alt — сохр.)"
+
+msgid "MSG_CAMERA_SAVED"
+msgstr "Позиция камеры %d сохранена."
+
+msgid "EXIT_NEVER_SAVED"
+msgstr "Эта игра ещё не сохранена."
+
+msgid "EXIT_SAVED_ONE_MINUTE"
+msgstr "Последнее сохранение 1 минуту назад."
+
+msgid "EXIT_SAVED_MINUTES"
+msgstr "Последнее сохранение %d мин. назад."
+
+msgid "EXIT_SAVED_HOURS"
+msgstr "Последнее сохранение %d ч %02d мин. назад."
+
+msgid "CREDITS_0A6F"
+msgstr "Project Manager"
+
+msgid "CREDITS_A980"
+msgstr "Producers"
+
+msgid "CREDITS_095F"
+msgstr "Game Design"
+
+msgid "CREDITS_F482"
+msgstr "Lead Programmer"
+
+msgid "CREDITS_80F9"
+msgstr "Artificial Intelligence"
+
+msgid "CREDITS_8BC0"
+msgstr "Design & Programming"
+
+msgid "CREDITS_C663"
+msgstr "Network & Modem Programming"
+
+msgid "CREDITS_BEFB"
+msgstr "DOS and Windows Install Programmer"
+
+msgid "CREDITS_662E"
+msgstr "2D Artists"
+
+msgid "CREDITS_41CD"
+msgstr "3D Artists"
+
+msgid "CREDITS_7891"
+msgstr "Visual Concept & Storyboards"
+
+msgid "CREDITS_C82A"
+msgstr "Original World Design"
+
+msgid "CREDITS_68E0"
+msgstr "World Creation"
+
+msgid "CREDITS_2519"
+msgstr "Map Design"
+
+msgid "CREDITS_8850"
+msgstr "Scenario Design"
+
+msgid "CREDITS_9AD1"
+msgstr "Audio Director"
+
+msgid "CREDITS_0FD1"
+msgstr "Head Writer"
+
+msgid "CREDITS_FE3D"
+msgstr "Writers"
+
+msgid "CREDITS_936A"
+msgstr "Editor"
+
+msgid "CREDITS_1331"
+msgstr "Box Cover Design"
+
+msgid "CREDITS_E06F"
+msgstr "Director Of Quality Assurance"
+
+msgid "CREDITS_919B"
+msgstr "Assistant Director Of Quality Assurance"
+
+msgid "CREDITS_C35A"
+msgstr "Lead Tester"
+
+msgid "CREDITS_0674"
+msgstr "Testers"
+
+msgid "CREDITS_498A"
+msgstr "International Product Manager"
+
+msgid "CREDITS_6FBD"
+msgstr "Translation"
+
+msgid "CREDITS_364B"
+msgstr "Additional Translation"
+
+msgid "CREDITS_A8A5"
+msgstr "I.S. Technicians"
+
+msgid "CREDITS_0853"
+msgstr "Director Of Compatibility"
+
+msgid "CREDITS_09FB"
+msgstr "Compatibility Technicians"
+
+msgid "CREDITS_51C9"
+msgstr "Video Compression and Playback Technology"
+
+msgid "CREDITS_9DC7"
+msgstr "Video Compression"
+
+msgid "CREDITS_F6A7"
+msgstr "Marketing Manager"
+
+msgid "CREDITS_ABC4"
+msgstr "Associate Marketing Manager"
+
+msgid "CREDITS_0AE1"
+msgstr "PR Manager"
+
+msgid "CREDITS_8EAD"
+msgstr "Voices"
+
+msgid "CREDITS_FAB6"
+msgstr "VO Director"
+
+msgid "CREDITS_1795"
+msgstr "VO Supervision"
+
+msgid "CREDITS_B291"
+msgstr "VO Mastering"
+
+msgid "CREDITS_31F7"
+msgstr "VO Editing"
+
+msgid "CREDITS_B23A"
+msgstr "Gameplay Music"
+
+msgid "CREDITS_F0F9"
+msgstr "Additional Gameplay Music"
+
+msgid "CREDITS_D040"
+msgstr "Music Mastering"
+
+msgid "CREDITS_9964"
+msgstr "Game Soundeffects"
+
+msgid "CREDITS_177B"
+msgstr "Soundeffects Mastering"
+
+msgid "CREDITS_67E6"
+msgstr "Intro Movie"
+
+msgid "CREDITS_C5AF"
+msgstr "Cinematics Music"
+
+msgid "CREDITS_9376"
+msgstr "Cinematics Sound Design"
+
+msgid "CREDITS_387D"
+msgstr "Cinematics Mixers"
+
+msgid "CREDITS_99E0"
+msgstr "Cinematics Sound Supervision"
+
+msgid "CREDITS_12F1"
+msgstr "Cinematics Ambient Voices"
+
+msgid "CREDITS_85C8"
+msgstr "Cinematics Voice Processing"
+
+msgid "CREDITS_F813"
+msgstr "Mixed in Dolby Surround at"
+
+msgid "CREDITS_11AE"
+msgstr "EFX Systems, Burbank"
+
+msgid "CREDITS_06D1"
+msgstr "Dolby and the double-D are trademarks of"
+
+msgid "CREDITS_B2A8"
+msgstr "Dolby Laboratories Licensing Corporation."
+
+msgid "CREDITS_7A22"
+msgstr "Thanks to Tim Cain and Chris Jones for GNW,"
+
+msgid "CREDITS_EFB3"
+msgstr "Jay Patel and Paul Edelstein"
+
+msgid "CREDITS_FDA7"
+msgstr "for Technical Assistance,"
+
+msgid "CREDITS_AB0A"
+msgstr "Sanjay Bala-Krishnan for all his support,"
+
+msgid "CREDITS_163C"
+msgstr "James Thomas for Story Elements"
+
+msgid "CREDITS_REMAX"
+msgstr "re-m.a.x – новая версия 2026"
+
+msgid "CREDITS_REMAX_BY"
+msgstr "Авторы"
+
+msgid "CREDITS_REMAX_THANKS"
+msgstr "Без него всё это было бы невозможно:"
+
+msgid "CREDITS_REMAX_THANKS_FOR"
+msgstr "за порт M.A.X. и его исследования"
+
+# eigene Übersetzung (nicht im Original)
+msgid "CREDITS_LICENSES"
+msgstr "Лицензии"
+
+# eigene Übersetzung (nicht im Original)
+msgid "CREDITS_LICENSE_TEXTS"
+msgstr "Тексты лицензий"
+
+# eigene Übersetzung (nicht im Original)
+msgid "CREDITS_FAN_PROJECT"
+msgstr "Фанатский проект, не связан с Interplay"
+
+msgid "SETTINGS_INTRO"
+msgstr "Заставка при запуске"
+
+msgid "ACTION_ATTACK"
+msgstr "АТАКА"
+
+msgid "UNIT_LAUNCH_PAD"
+msgstr "Стартовая площадка"
+
+msgid "UNIT_LAUNCH_PAD_DESC"
+msgstr "Площадка для запуска спутниковых ракет. Ракета всегда строится 10 ходов и берёт из комплекса за ход 8 сырья, 12 топлива и 5 золота. Готовая ракета стоит на площадке, пока вы её не запустите. У каждой команды может быть только одна площадка. Площадке нужна энергия."
+
+msgid "UNIT_SATELLITE_ROCKET"
+msgstr "Спутниковая ракета"
+
+msgid "UNIT_SATELLITE_ROCKET_DESC"
+msgstr "Выводит на орбиту разведывательный спутник. Пока у него есть топливо – столько ходов, сколько строится новая ракета, – видна вся карта. Скрытные единицы остаются невидимыми. Стройте следующую ракету сразу, чтобы спутник был всегда. Стоит 4 сырья, 6 топлива и 2 золота за ход из сети."
+
+msgid "OPT_ROCKETS"
+msgstr "Стартовая площадка:"
+
+msgid "OPT_ON"
+msgstr "Вкл."
+
+msgid "OPT_OFF"
+msgstr "Выкл."
+
+msgid "ACTION_LAUNCH"
+msgstr "ПУСК"
+
+msgid "MSG_SATELLITE_LAUNCHED"
+msgstr "Спутник на орбите: вся карта видна %d ходов."
+
+msgid "MSG_ENEMY_SATELLITE"
+msgstr "Противник запустил спутник!"
+
+msgid "MSG_SATELLITE_LOW"
+msgstr "Топливо спутника почти закончилось – остался один ход."
+
+msgid "MSG_SATELLITE_ENDED"
+msgstr "Спутник сгорел – обзор снова ограничен."
+
+msgid "HUD_PAUSED"
+msgstr "ПАУЗА"
+
+msgid "ROW_SATELLITE"
+msgstr "СПУТНИК"
+
+# Startdialog: Original-Dateien einrichten
+
+# eigene Übersetzung (nicht im Original)
+msgid "SETUP_TITLE"
+msgstr "Настройка оригинальных файлов"
+
+# eigene Übersetzung (nicht im Original)
+msgid "SETUP_INTRO"
+msgstr "re-m.a.x нужны графика, звуки и карты из вашей копии M.A.X. (Steam, GOG или CD). Они один раз считываются из установки и подготавливаются для этой игры, затем игра перезапускается."
+
+# eigene Übersetzung (nicht im Original)
+msgid "SETUP_FOUND"
+msgstr "Выберите установку и нажмите «Настроить»."
+
+# eigene Übersetzung (nicht im Original)
+msgid "SETUP_NONE_FOUND"
+msgstr "Установка не найдена. Выберите папку M.A.X. или компакт-диск."
+
+# eigene Übersetzung (nicht im Original)
+msgid "SETUP_NOT_INSTALL"
+msgstr "В %s нет установки M.A.X. (отсутствует MAX.RES)."
+
+# eigene Übersetzung (nicht im Original)
+msgid "SETUP_CHOOSE"
+msgstr "Выбрать папку …"
+
+# eigene Übersetzung (nicht im Original)
+msgid "SETUP_BUILD"
+msgstr "Настроить"
+
+# eigene Übersetzung (nicht im Original)
+msgid "SETUP_QUIT"
+msgstr "Выход"
+
+# eigene Übersetzung (nicht im Original)
+msgid "SETUP_BUILDING"
+msgstr "Подготовка файлов …"
+
+# eigene Übersetzung (nicht im Original)
+msgid "SETUP_WRITING"
+msgstr "Сохранение пакета …"
+
+# eigene Übersetzung (nicht im Original)
+msgid "SETUP_DONE"
+msgstr "Готово. Игра перезапускается."
+
+# eigene Übersetzung (nicht im Original)
+msgid "SETUP_ERROR"
+msgstr "Ошибка: %s"
+
+# eigene Übersetzung (nicht im Original)
+msgid "SETUP_SOURCE_OWN"
+msgstr "Папка рядом с игрой"
+
+# eigene Übersetzung (nicht im Original)
+msgid "SETUP_SOURCE_STEAM"
+msgstr "Steam"
+
+# eigene Übersetzung (nicht im Original)
+msgid "SETUP_SOURCE_GOG"
+msgstr "GOG"
+
+# eigene Übersetzung (nicht im Original)
+msgid "SETUP_SOURCE_DISC"
+msgstr "Диск (CD)"
+
+# eigene Übersetzung (nicht im Original)
+msgid "SETUP_SOURCE_CHOSEN"
+msgstr "Выбранная папка"

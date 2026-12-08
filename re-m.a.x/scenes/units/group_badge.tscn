@@ -1,0 +1,22 @@
+[gd_scene format=3]
+
+[ext_resource type="FontFile" uid="uid://dcfvq1t6ac82h" path="res://assets/fonts/map/RobotoSlab-MSDF.ttf" id="1_font"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_badge"]
+font = ExtResource("1_font")
+font_size = 14
+font_color = Color(1, 1, 1, 1)
+outline_size = 4
+outline_color = Color(0, 0, 0, 1)
+
+[node name="GroupBadge" type="Label"]
+z_index = 1
+offset_left = 16.0
+offset_top = 12.0
+offset_right = 30.0
+offset_bottom = 30.0
+mouse_filter = 2
+text = "1"
+label_settings = SubResource("LabelSettings_badge")
+horizontal_alignment = 2
+vertical_alignment = 2

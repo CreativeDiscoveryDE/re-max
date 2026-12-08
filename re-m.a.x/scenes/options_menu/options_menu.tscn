@@ -1,0 +1,1095 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scenes/options_menu/options_menu.gd" id="1_script"]
+[ext_resource type="FontVariation" uid="uid://bunb23e00w1o7" path="res://assets/fonts/rokkitt_bold.tres" id="2_rokkitt"]
+[ext_resource type="FontFile" path="res://assets/fonts/RobotoSlab-VariableFont_wght.ttf" id="3_roboto"]
+[ext_resource type="Texture2D" path="res://scenes/options_menu/img/OPTNFRM.png" id="t_FRAME"]
+[ext_resource type="Texture2D" path="res://scenes/options_menu/img/MNUBTN4U.png" id="t_B4U"]
+[ext_resource type="Texture2D" path="res://scenes/options_menu/img/MNUBTN4D.png" id="t_B4D"]
+[ext_resource type="Texture2D" path="res://scenes/options_menu/img/MNUBTN5U.png" id="t_B5U"]
+[ext_resource type="Texture2D" path="res://scenes/options_menu/img/MNUBTN5D.png" id="t_B5D"]
+[ext_resource type="Texture2D" path="res://scenes/options_menu/img/MNUBTN6U.png" id="t_B6U"]
+[ext_resource type="Texture2D" path="res://scenes/options_menu/img/MNUBTN6D.png" id="t_B6D"]
+[ext_resource type="Texture2D" path="res://scenes/options_menu/img/PREFEDIT.png" id="t_EDIT"]
+
+[sub_resource type="FontVariation" id="FV_bold"]
+base_font = ExtResource("3_roboto")
+variation_opentype = {2003265652: 700}
+
+[sub_resource type="LabelSettings" id="LS_title"]
+font = ExtResource("2_rokkitt")
+font_size = 44
+font_color = Color(0.3, 0.95, 0.3, 1)
+
+[sub_resource type="LabelSettings" id="LS_caption"]
+font = SubResource("FV_bold")
+font_size = 40
+font_color = Color(0.93, 0.87, 0.72, 1)
+outline_size = 6
+outline_color = Color(0, 0, 0, 1)
+
+[sub_resource type="LabelSettings" id="LS_option"]
+font = SubResource("FV_bold")
+font_size = 40
+font_color = Color(0.8, 0.66, 0.46, 1)
+outline_size = 6
+outline_color = Color(0, 0, 0, 1)
+
+[sub_resource type="LabelSettings" id="LS_description"]
+font = SubResource("FV_bold")
+font_size = 36
+font_color = Color(1, 0.95, 0.25, 1)
+outline_size = 6
+outline_color = Color(0, 0, 0, 1)
+
+[sub_resource type="LabelSettings" id="LS_button"]
+font = ExtResource("2_rokkitt")
+font_size = 40
+font_color = Color(0.9019608, 0.79607844, 0.6117647, 1)
+outline_size = 4
+outline_color = Color(0, 0, 0, 1)
+
+[sub_resource type="StyleBoxTexture" id="SB_edit"]
+texture = ExtResource("t_EDIT")
+content_margin_left = 12.0
+content_margin_right = 12.0
+
+[sub_resource type="StyleBoxEmpty" id="SB_none"]
+
+[node name="OptionsMenu" type="Control"]
+process_mode = 3
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_script")
+
+[node name="Dim" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.6)
+
+[node name="Frame" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -1440.0
+offset_top = -1080.0
+offset_right = 1440.0
+offset_bottom = 1080.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("t_FRAME")
+
+[node name="Title" type="Label" parent="Frame"]
+layout_mode = 0
+offset_left = 1035.0
+offset_top = 22.5
+offset_right = 1840.5
+offset_bottom = 112.5
+text = "OPT_TITLE"
+label_settings = SubResource("LS_title")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="OpponentTitle" type="Label" parent="Frame"]
+layout_mode = 0
+offset_left = 85.5
+offset_top = 225.0
+offset_right = 895.5
+offset_bottom = 315.0
+text = "OPT_OPPONENT"
+label_settings = SubResource("LS_title")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TimersTitle" type="Label" parent="Frame"]
+layout_mode = 0
+offset_left = 1035.0
+offset_top = 225.0
+offset_right = 1840.5
+offset_bottom = 315.0
+text = "OPT_TIMERS"
+label_settings = SubResource("LS_title")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="PlayModeTitle" type="Label" parent="Frame"]
+layout_mode = 0
+offset_left = 1975.5
+offset_top = 225.0
+offset_right = 2785.5
+offset_bottom = 315.0
+text = "OPT_PLAY_MODE"
+label_settings = SubResource("LS_title")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="CreditTitle" type="Label" parent="Frame"]
+layout_mode = 0
+offset_left = 85.5
+offset_top = 1102.5
+offset_right = 895.5
+offset_bottom = 1192.5
+text = "OPT_CREDIT"
+label_settings = SubResource("LS_title")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ResourcesTitle" type="Label" parent="Frame"]
+layout_mode = 0
+offset_left = 1035.0
+offset_top = 1102.5
+offset_right = 1840.5
+offset_bottom = 1192.5
+text = "OPT_RESOURCES"
+label_settings = SubResource("LS_title")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="VictoryTitle" type="Label" parent="Frame"]
+layout_mode = 0
+offset_left = 1975.5
+offset_top = 1102.5
+offset_right = 2785.5
+offset_bottom = 1192.5
+text = "OPT_VICTORY"
+label_settings = SubResource("LS_title")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Opponent" type="Control" parent="Frame"]
+layout_mode = 0
+mouse_filter = 2
+
+[node name="Opponent0" type="Label" parent="Frame/Opponent"]
+layout_mode = 0
+offset_left = 252.0
+offset_top = 382.5
+offset_right = 702.0
+offset_bottom = 450.0
+text = "OPT_LEVEL_0"
+label_settings = SubResource("LS_option")
+horizontal_alignment = 1
+vertical_alignment = 1
+mouse_filter = 0
+
+[node name="Opponent1" type="Label" parent="Frame/Opponent"]
+layout_mode = 0
+offset_left = 252.0
+offset_top = 450.0
+offset_right = 702.0
+offset_bottom = 517.5
+text = "OPT_LEVEL_1"
+label_settings = SubResource("LS_option")
+horizontal_alignment = 1
+vertical_alignment = 1
+mouse_filter = 0
+
+[node name="Opponent2" type="Label" parent="Frame/Opponent"]
+layout_mode = 0
+offset_left = 252.0
+offset_top = 517.5
+offset_right = 702.0
+offset_bottom = 585.0
+text = "OPT_LEVEL_2"
+label_settings = SubResource("LS_option")
+horizontal_alignment = 1
+vertical_alignment = 1
+mouse_filter = 0
+
+[node name="Opponent3" type="Label" parent="Frame/Opponent"]
+layout_mode = 0
+offset_left = 252.0
+offset_top = 585.0
+offset_right = 702.0
+offset_bottom = 652.5
+text = "OPT_LEVEL_3"
+label_settings = SubResource("LS_option")
+horizontal_alignment = 1
+vertical_alignment = 1
+mouse_filter = 0
+
+[node name="Opponent4" type="Label" parent="Frame/Opponent"]
+layout_mode = 0
+offset_left = 252.0
+offset_top = 652.5
+offset_right = 702.0
+offset_bottom = 720.0
+text = "OPT_LEVEL_4"
+label_settings = SubResource("LS_option")
+horizontal_alignment = 1
+vertical_alignment = 1
+mouse_filter = 0
+
+[node name="Opponent5" type="Label" parent="Frame/Opponent"]
+layout_mode = 0
+offset_left = 252.0
+offset_top = 720.0
+offset_right = 702.0
+offset_bottom = 787.5
+text = "OPT_LEVEL_5"
+label_settings = SubResource("LS_option")
+horizontal_alignment = 1
+vertical_alignment = 1
+mouse_filter = 0
+
+[node name="OpponentText" type="Label" parent="Frame"]
+layout_mode = 0
+offset_left = 85.5
+offset_top = 832.5
+offset_right = 895.5
+offset_bottom = 1026.0
+text = "OPT_LEVEL_DESC_1"
+label_settings = SubResource("LS_description")
+horizontal_alignment = 0
+vertical_alignment = 0
+unique_name_in_owner = true
+autowrap_mode = 3
+
+[node name="TurnLimit" type="Label" parent="Frame"]
+layout_mode = 0
+offset_left = 1021.5
+offset_top = 382.5
+offset_right = 1381.5
+offset_bottom = 472.5
+text = "OPT_TURN_LIMIT"
+label_settings = SubResource("LS_caption")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="EndTurn" type="Label" parent="Frame"]
+layout_mode = 0
+offset_left = 1489.5
+offset_top = 382.5
+offset_right = 1849.5
+offset_bottom = 472.5
+text = "OPT_END_TURN"
+label_settings = SubResource("LS_caption")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Timer" type="Control" parent="Frame"]
+layout_mode = 0
+mouse_filter = 2
+
+[node name="Timer0" type="Label" parent="Frame/Timer"]
+layout_mode = 0
+offset_left = 1021.5
+offset_top = 472.5
+offset_right = 1381.5
+offset_bottom = 540.0
+text = "OPT_NO_LIMIT"
+label_settings = SubResource("LS_option")
+horizontal_alignment = 1
+vertical_alignment = 1
+mouse_filter = 0
+
+[node name="Timer1" type="Label" parent="Frame/Timer"]
+layout_mode = 0
+offset_left = 1021.5
+offset_top = 540.0
+offset_right = 1381.5
+offset_bottom = 607.5
+text = "OPT_60_SECONDS"
+label_settings = SubResource("LS_option")
+horizontal_alignment = 1
+vertical_alignment = 1
+mouse_filter = 0
+
+[node name="Timer2" type="Label" parent="Frame/Timer"]
+layout_mode = 0
+offset_left = 1021.5
+offset_top = 607.5
+offset_right = 1381.5
+offset_bottom = 675.0
+text = "120"
+label_settings = SubResource("LS_option")
+horizontal_alignment = 1
+vertical_alignment = 1
+mouse_filter = 0
+
+[node name="Timer3" type="Label" parent="Frame/Timer"]
+layout_mode = 0
+offset_left = 1021.5
+offset_top = 675.0
+offset_right = 1381.5
+offset_bottom = 742.5
+text = "180"
+label_settings = SubResource("LS_option")
+horizontal_alignment = 1
+vertical_alignment = 1
+mouse_filter = 0
+
+[node name="Timer4" type="Label" parent="Frame/Timer"]
+layout_mode = 0
+offset_left = 1021.5
+offset_top = 742.5
+offset_right = 1381.5
+offset_bottom = 810.0
+text = "240"
+label_settings = SubResource("LS_option")
+horizontal_alignment = 1
+vertical_alignment = 1
+mouse_filter = 0
+
+[node name="Timer5" type="Label" parent="Frame/Timer"]
+layout_mode = 0
+offset_left = 1021.5
+offset_top = 810.0
+offset_right = 1381.5
+offset_bottom = 877.5
+text = "300"
+label_settings = SubResource("LS_option")
+horizontal_alignment = 1
+vertical_alignment = 1
+mouse_filter = 0
+
+[node name="Timer6" type="Label" parent="Frame/Timer"]
+layout_mode = 0
+offset_left = 1021.5
+offset_top = 877.5
+offset_right = 1381.5
+offset_bottom = 945.0
+text = "360"
+label_settings = SubResource("LS_option")
+horizontal_alignment = 1
+vertical_alignment = 1
+mouse_filter = 0
+
+[node name="EndTurnTime" type="Control" parent="Frame"]
+layout_mode = 0
+mouse_filter = 2
+
+[node name="EndTurnTime0" type="Label" parent="Frame/EndTurnTime"]
+layout_mode = 0
+offset_left = 1489.5
+offset_top = 472.5
+offset_right = 1849.5
+offset_bottom = 540.0
+text = "OPT_NONE"
+label_settings = SubResource("LS_option")
+horizontal_alignment = 1
+vertical_alignment = 1
+mouse_filter = 0
+
+[node name="EndTurnTime1" type="Label" parent="Frame/EndTurnTime"]
+layout_mode = 0
+offset_left = 1489.5
+offset_top = 540.0
+offset_right = 1849.5
+offset_bottom = 607.5
+text = "OPT_15_SECONDS"
+label_settings = SubResource("LS_option")
+horizontal_alignment = 1
+vertical_alignment = 1
+mouse_filter = 0
+
+[node name="EndTurnTime2" type="Label" parent="Frame/EndTurnTime"]
+layout_mode = 0
+offset_left = 1489.5
+offset_top = 607.5
+offset_right = 1849.5
+offset_bottom = 675.0
+text = "30"
+label_settings = SubResource("LS_option")
+horizontal_alignment = 1
+vertical_alignment = 1
+mouse_filter = 0
+
+[node name="EndTurnTime3" type="Label" parent="Frame/EndTurnTime"]
+layout_mode = 0
+offset_left = 1489.5
+offset_top = 675.0
+offset_right = 1849.5
+offset_bottom = 742.5
+text = "45"
+label_settings = SubResource("LS_option")
+horizontal_alignment = 1
+vertical_alignment = 1
+mouse_filter = 0
+
+[node name="EndTurnTime4" type="Label" parent="Frame/EndTurnTime"]
+layout_mode = 0
+offset_left = 1489.5
+offset_top = 742.5
+offset_right = 1849.5
+offset_bottom = 810.0
+text = "60"
+label_settings = SubResource("LS_option")
+horizontal_alignment = 1
+vertical_alignment = 1
+mouse_filter = 0
+
+[node name="EndTurnTime5" type="Label" parent="Frame/EndTurnTime"]
+layout_mode = 0
+offset_left = 1489.5
+offset_top = 810.0
+offset_right = 1849.5
+offset_bottom = 877.5
+text = "75"
+label_settings = SubResource("LS_option")
+horizontal_alignment = 1
+vertical_alignment = 1
+mouse_filter = 0
+
+[node name="EndTurnTime6" type="Label" parent="Frame/EndTurnTime"]
+layout_mode = 0
+offset_left = 1489.5
+offset_top = 877.5
+offset_right = 1849.5
+offset_bottom = 945.0
+text = "90"
+label_settings = SubResource("LS_option")
+horizontal_alignment = 1
+vertical_alignment = 1
+mouse_filter = 0
+
+[node name="PlayMode" type="Control" parent="Frame"]
+layout_mode = 0
+mouse_filter = 2
+
+[node name="PlayMode0" type="Label" parent="Frame/PlayMode"]
+layout_mode = 0
+offset_left = 2160.0
+offset_top = 405.0
+offset_right = 2610.0
+offset_bottom = 495.0
+text = "OPT_TURN_BASED"
+label_settings = SubResource("LS_option")
+horizontal_alignment = 1
+vertical_alignment = 1
+mouse_filter = 0
+
+[node name="PlayMode1" type="Label" parent="Frame/PlayMode"]
+layout_mode = 0
+offset_left = 2160.0
+offset_top = 517.5
+offset_right = 2610.0
+offset_bottom = 652.5
+text = "OPT_SIMULTANEOUS"
+label_settings = SubResource("LS_option")
+horizontal_alignment = 1
+vertical_alignment = 1
+mouse_filter = 0
+autowrap_mode = 3
+
+[node name="RocketsCaption" type="Label" parent="Frame"]
+layout_mode = 0
+offset_left = 1980.0
+offset_top = 720.0
+offset_right = 2740.0
+offset_bottom = 774.0
+text = "OPT_ROCKETS"
+label_settings = SubResource("LS_caption")
+horizontal_alignment = 0
+vertical_alignment = 1
+
+[node name="Rockets" type="Control" parent="Frame"]
+layout_mode = 0
+mouse_filter = 2
+
+[node name="Rockets0" type="Label" parent="Frame/Rockets"]
+layout_mode = 0
+offset_left = 2000.0
+offset_top = 792.0
+offset_right = 2350.0
+offset_bottom = 846.0
+text = "OPT_OFF"
+label_settings = SubResource("LS_option")
+horizontal_alignment = 1
+vertical_alignment = 1
+mouse_filter = 0
+
+[node name="Rockets1" type="Label" parent="Frame/Rockets"]
+layout_mode = 0
+offset_left = 2385.0
+offset_top = 792.0
+offset_right = 2735.0
+offset_bottom = 846.0
+text = "OPT_ON"
+label_settings = SubResource("LS_option")
+horizontal_alignment = 1
+vertical_alignment = 1
+mouse_filter = 0
+
+[node name="CreditNames" type="Control" parent="Frame"]
+layout_mode = 0
+mouse_filter = 2
+
+[node name="CreditName0" type="Label" parent="Frame/CreditNames"]
+layout_mode = 0
+offset_left = 108.0
+offset_top = 1282.5
+offset_right = 513.0
+offset_bottom = 1350.0
+text = "OPT_CREDIT_0"
+label_settings = SubResource("LS_caption")
+horizontal_alignment = 0
+vertical_alignment = 1
+
+[node name="CreditName1" type="Label" parent="Frame/CreditNames"]
+layout_mode = 0
+offset_left = 108.0
+offset_top = 1372.5
+offset_right = 513.0
+offset_bottom = 1440.0
+text = "OPT_CREDIT_1"
+label_settings = SubResource("LS_caption")
+horizontal_alignment = 0
+vertical_alignment = 1
+
+[node name="CreditName2" type="Label" parent="Frame/CreditNames"]
+layout_mode = 0
+offset_left = 108.0
+offset_top = 1462.5
+offset_right = 513.0
+offset_bottom = 1530.0
+text = "OPT_CREDIT_2"
+label_settings = SubResource("LS_caption")
+horizontal_alignment = 0
+vertical_alignment = 1
+
+[node name="CreditName3" type="Label" parent="Frame/CreditNames"]
+layout_mode = 0
+offset_left = 108.0
+offset_top = 1552.5
+offset_right = 513.0
+offset_bottom = 1620.0
+text = "OPT_CREDIT_3"
+label_settings = SubResource("LS_caption")
+horizontal_alignment = 0
+vertical_alignment = 1
+
+[node name="CreditName4" type="Label" parent="Frame/CreditNames"]
+layout_mode = 0
+offset_left = 108.0
+offset_top = 1642.5
+offset_right = 513.0
+offset_bottom = 1710.0
+text = "OPT_CREDIT_4"
+label_settings = SubResource("LS_caption")
+horizontal_alignment = 0
+vertical_alignment = 1
+
+[node name="CreditName5" type="Label" parent="Frame/CreditNames"]
+layout_mode = 0
+offset_left = 108.0
+offset_top = 1732.5
+offset_right = 513.0
+offset_bottom = 1800.0
+text = "OPT_CREDIT_5"
+label_settings = SubResource("LS_caption")
+horizontal_alignment = 0
+vertical_alignment = 1
+
+[node name="Credit" type="Control" parent="Frame"]
+layout_mode = 0
+mouse_filter = 2
+
+[node name="Credit0" type="Label" parent="Frame/Credit"]
+layout_mode = 0
+offset_left = 648.0
+offset_top = 1282.5
+offset_right = 873.0
+offset_bottom = 1350.0
+text = "0"
+label_settings = SubResource("LS_option")
+horizontal_alignment = 1
+vertical_alignment = 1
+mouse_filter = 0
+
+[node name="Credit1" type="Label" parent="Frame/Credit"]
+layout_mode = 0
+offset_left = 648.0
+offset_top = 1372.5
+offset_right = 873.0
+offset_bottom = 1440.0
+text = "50"
+label_settings = SubResource("LS_option")
+horizontal_alignment = 1
+vertical_alignment = 1
+mouse_filter = 0
+
+[node name="Credit2" type="Label" parent="Frame/Credit"]
+layout_mode = 0
+offset_left = 648.0
+offset_top = 1462.5
+offset_right = 873.0
+offset_bottom = 1530.0
+text = "100"
+label_settings = SubResource("LS_option")
+horizontal_alignment = 1
+vertical_alignment = 1
+mouse_filter = 0
+
+[node name="Credit3" type="Label" parent="Frame/Credit"]
+layout_mode = 0
+offset_left = 648.0
+offset_top = 1552.5
+offset_right = 873.0
+offset_bottom = 1620.0
+text = "150"
+label_settings = SubResource("LS_option")
+horizontal_alignment = 1
+vertical_alignment = 1
+mouse_filter = 0
+
+[node name="Credit4" type="Label" parent="Frame/Credit"]
+layout_mode = 0
+offset_left = 648.0
+offset_top = 1642.5
+offset_right = 873.0
+offset_bottom = 1710.0
+text = "200"
+label_settings = SubResource("LS_option")
+horizontal_alignment = 1
+vertical_alignment = 1
+mouse_filter = 0
+
+[node name="Credit5" type="Label" parent="Frame/Credit"]
+layout_mode = 0
+offset_left = 648.0
+offset_top = 1732.5
+offset_right = 873.0
+offset_bottom = 1800.0
+text = "250"
+label_settings = SubResource("LS_option")
+horizontal_alignment = 1
+vertical_alignment = 1
+mouse_filter = 0
+
+[node name="RawCaption" type="Label" parent="Frame"]
+layout_mode = 0
+offset_left = 1030.5
+offset_top = 1260.0
+offset_right = 1840.5
+offset_bottom = 1314.0
+text = "OPT_RAW"
+label_settings = SubResource("LS_caption")
+horizontal_alignment = 0
+vertical_alignment = 1
+
+[node name="FuelCaption" type="Label" parent="Frame"]
+layout_mode = 0
+offset_left = 1030.5
+offset_top = 1417.5
+offset_right = 1840.5
+offset_bottom = 1471.5
+text = "OPT_FUEL"
+label_settings = SubResource("LS_caption")
+horizontal_alignment = 0
+vertical_alignment = 1
+
+[node name="GoldCaption" type="Label" parent="Frame"]
+layout_mode = 0
+offset_left = 1030.5
+offset_top = 1575.0
+offset_right = 1840.5
+offset_bottom = 1629.0
+text = "OPT_GOLD"
+label_settings = SubResource("LS_caption")
+horizontal_alignment = 0
+vertical_alignment = 1
+
+[node name="AlienCaption" type="Label" parent="Frame"]
+layout_mode = 0
+offset_left = 1030.5
+offset_top = 1732.5
+offset_right = 1840.5
+offset_bottom = 1786.5
+text = "OPT_ALIEN"
+label_settings = SubResource("LS_caption")
+horizontal_alignment = 0
+vertical_alignment = 1
+
+[node name="Raw" type="Control" parent="Frame"]
+layout_mode = 0
+mouse_filter = 2
+
+[node name="Raw0" type="Label" parent="Frame/Raw"]
+layout_mode = 0
+offset_left = 1012.5
+offset_top = 1314.0
+offset_right = 1291.5
+offset_bottom = 1368.0
+text = "OPT_POOR"
+label_settings = SubResource("LS_option")
+horizontal_alignment = 1
+vertical_alignment = 1
+mouse_filter = 0
+
+[node name="Raw1" type="Label" parent="Frame/Raw"]
+layout_mode = 0
+offset_left = 1296.0
+offset_top = 1314.0
+offset_right = 1584.0
+offset_bottom = 1368.0
+text = "OPT_MEDIUM"
+label_settings = SubResource("LS_option")
+horizontal_alignment = 1
+vertical_alignment = 1
+mouse_filter = 0
+
+[node name="Raw2" type="Label" parent="Frame/Raw"]
+layout_mode = 0
+offset_left = 1579.5
+offset_top = 1314.0
+offset_right = 1858.5
+offset_bottom = 1368.0
+text = "OPT_RICH"
+label_settings = SubResource("LS_option")
+horizontal_alignment = 1
+vertical_alignment = 1
+mouse_filter = 0
+
+[node name="Fuel" type="Control" parent="Frame"]
+layout_mode = 0
+mouse_filter = 2
+
+[node name="Fuel0" type="Label" parent="Frame/Fuel"]
+layout_mode = 0
+offset_left = 1012.5
+offset_top = 1471.5
+offset_right = 1291.5
+offset_bottom = 1525.5
+text = "OPT_POOR"
+label_settings = SubResource("LS_option")
+horizontal_alignment = 1
+vertical_alignment = 1
+mouse_filter = 0
+
+[node name="Fuel1" type="Label" parent="Frame/Fuel"]
+layout_mode = 0
+offset_left = 1296.0
+offset_top = 1471.5
+offset_right = 1584.0
+offset_bottom = 1525.5
+text = "OPT_MEDIUM"
+label_settings = SubResource("LS_option")
+horizontal_alignment = 1
+vertical_alignment = 1
+mouse_filter = 0
+
+[node name="Fuel2" type="Label" parent="Frame/Fuel"]
+layout_mode = 0
+offset_left = 1579.5
+offset_top = 1471.5
+offset_right = 1858.5
+offset_bottom = 1525.5
+text = "OPT_RICH"
+label_settings = SubResource("LS_option")
+horizontal_alignment = 1
+vertical_alignment = 1
+mouse_filter = 0
+
+[node name="Gold" type="Control" parent="Frame"]
+layout_mode = 0
+mouse_filter = 2
+
+[node name="Gold0" type="Label" parent="Frame/Gold"]
+layout_mode = 0
+offset_left = 1012.5
+offset_top = 1629.0
+offset_right = 1291.5
+offset_bottom = 1683.0
+text = "OPT_POOR"
+label_settings = SubResource("LS_option")
+horizontal_alignment = 1
+vertical_alignment = 1
+mouse_filter = 0
+
+[node name="Gold1" type="Label" parent="Frame/Gold"]
+layout_mode = 0
+offset_left = 1296.0
+offset_top = 1629.0
+offset_right = 1584.0
+offset_bottom = 1683.0
+text = "OPT_MEDIUM"
+label_settings = SubResource("LS_option")
+horizontal_alignment = 1
+vertical_alignment = 1
+mouse_filter = 0
+
+[node name="Gold2" type="Label" parent="Frame/Gold"]
+layout_mode = 0
+offset_left = 1579.5
+offset_top = 1629.0
+offset_right = 1858.5
+offset_bottom = 1683.0
+text = "OPT_RICH"
+label_settings = SubResource("LS_option")
+horizontal_alignment = 1
+vertical_alignment = 1
+mouse_filter = 0
+
+[node name="Alien" type="Control" parent="Frame"]
+layout_mode = 0
+mouse_filter = 2
+
+[node name="Alien0" type="Label" parent="Frame/Alien"]
+layout_mode = 0
+offset_left = 1012.5
+offset_top = 1786.5
+offset_right = 1291.5
+offset_bottom = 1840.5
+text = "OPT_ALIEN_NONE"
+label_settings = SubResource("LS_option")
+horizontal_alignment = 1
+vertical_alignment = 1
+mouse_filter = 0
+
+[node name="Alien1" type="Label" parent="Frame/Alien"]
+layout_mode = 0
+offset_left = 1296.0
+offset_top = 1786.5
+offset_right = 1584.0
+offset_bottom = 1840.5
+text = "OPT_RARE"
+label_settings = SubResource("LS_option")
+horizontal_alignment = 1
+vertical_alignment = 1
+mouse_filter = 0
+
+[node name="Alien2" type="Label" parent="Frame/Alien"]
+layout_mode = 0
+offset_left = 1579.5
+offset_top = 1786.5
+offset_right = 1858.5
+offset_bottom = 1840.5
+text = "OPT_COMMON"
+label_settings = SubResource("LS_option")
+horizontal_alignment = 1
+vertical_alignment = 1
+mouse_filter = 0
+
+[node name="Duration" type="Label" parent="Frame"]
+layout_mode = 0
+offset_left = 1921.5
+offset_top = 1282.5
+offset_right = 2380.5
+offset_bottom = 1372.5
+text = "OPT_DURATION"
+label_settings = SubResource("LS_caption")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Score" type="Label" parent="Frame"]
+layout_mode = 0
+offset_left = 2380.5
+offset_top = 1282.5
+offset_right = 2848.5
+offset_bottom = 1372.5
+text = "OPT_SCORE"
+label_settings = SubResource("LS_caption")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Victory" type="Control" parent="Frame"]
+layout_mode = 0
+mouse_filter = 2
+
+[node name="Victory0" type="Label" parent="Frame/Victory"]
+layout_mode = 0
+offset_left = 2011.5
+offset_top = 1372.5
+offset_right = 2281.5
+offset_bottom = 1440.0
+text = "OPT_SHORT"
+label_settings = SubResource("LS_option")
+horizontal_alignment = 1
+vertical_alignment = 1
+mouse_filter = 0
+
+[node name="Victory1" type="Label" parent="Frame/Victory"]
+layout_mode = 0
+offset_left = 2011.5
+offset_top = 1462.5
+offset_right = 2281.5
+offset_bottom = 1530.0
+text = "OPT_MEDIUM"
+label_settings = SubResource("LS_option")
+horizontal_alignment = 1
+vertical_alignment = 1
+mouse_filter = 0
+
+[node name="Victory2" type="Label" parent="Frame/Victory"]
+layout_mode = 0
+offset_left = 2011.5
+offset_top = 1552.5
+offset_right = 2281.5
+offset_bottom = 1620.0
+text = "OPT_LONG"
+label_settings = SubResource("LS_option")
+horizontal_alignment = 1
+vertical_alignment = 1
+mouse_filter = 0
+
+[node name="Victory3" type="Label" parent="Frame/Victory"]
+layout_mode = 0
+offset_left = 2479.5
+offset_top = 1372.5
+offset_right = 2749.5
+offset_bottom = 1440.0
+text = "OPT_LOW"
+label_settings = SubResource("LS_option")
+horizontal_alignment = 1
+vertical_alignment = 1
+mouse_filter = 0
+
+[node name="Victory4" type="Label" parent="Frame/Victory"]
+layout_mode = 0
+offset_left = 2479.5
+offset_top = 1462.5
+offset_right = 2749.5
+offset_bottom = 1530.0
+text = "OPT_MEDIUM"
+label_settings = SubResource("LS_option")
+horizontal_alignment = 1
+vertical_alignment = 1
+mouse_filter = 0
+
+[node name="Victory5" type="Label" parent="Frame/Victory"]
+layout_mode = 0
+offset_left = 2479.5
+offset_top = 1552.5
+offset_right = 2749.5
+offset_bottom = 1620.0
+text = "OPT_HIGH"
+label_settings = SubResource("LS_option")
+horizontal_alignment = 1
+vertical_alignment = 1
+mouse_filter = 0
+
+[node name="TurnsEdit" type="LineEdit" parent="Frame"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 2011.5
+offset_top = 1665.0
+offset_right = 2281.5
+offset_bottom = 1755.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = SubResource("FV_bold")
+theme_override_font_sizes/font_size = 44
+theme_override_styles/normal = SubResource("SB_edit")
+theme_override_styles/focus = SubResource("SB_none")
+theme_override_styles/read_only = SubResource("SB_edit")
+alignment = 1
+max_length = 5
+context_menu_enabled = false
+select_all_on_focus = true
+
+[node name="PointsEdit" type="LineEdit" parent="Frame"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 2479.5
+offset_top = 1665.0
+offset_right = 2749.5
+offset_bottom = 1755.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = SubResource("FV_bold")
+theme_override_font_sizes/font_size = 44
+theme_override_styles/normal = SubResource("SB_edit")
+theme_override_styles/focus = SubResource("SB_none")
+theme_override_styles/read_only = SubResource("SB_edit")
+alignment = 1
+max_length = 5
+context_menu_enabled = false
+select_all_on_focus = true
+
+[node name="Turns" type="Label" parent="Frame"]
+layout_mode = 0
+offset_left = 2011.5
+offset_top = 1755.0
+offset_right = 2281.5
+offset_bottom = 1845.0
+text = "OPT_TURNS"
+label_settings = SubResource("LS_caption")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Points" type="Label" parent="Frame"]
+layout_mode = 0
+offset_left = 2479.5
+offset_top = 1755.0
+offset_right = 2749.5
+offset_bottom = 1845.0
+text = "OPT_POINTS"
+label_settings = SubResource("LS_caption")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Cancel" type="TextureButton" parent="Frame"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 1593.0
+offset_top = 1971.0
+offset_right = 2083.5
+offset_bottom = 2151.0
+texture_normal = ExtResource("t_B4U")
+texture_pressed = ExtResource("t_B4D")
+
+[node name="Label" type="Label" parent="Frame/Cancel"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "BUILD_CANCEL"
+label_settings = SubResource("LS_button")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Help" type="TextureButton" parent="Frame"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 2092.5
+offset_top = 1971.0
+offset_right = 2308.5
+offset_bottom = 2151.0
+texture_normal = ExtResource("t_B5U")
+texture_pressed = ExtResource("t_B5D")
+
+[node name="Label" type="Label" parent="Frame/Help"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "?"
+label_settings = SubResource("LS_button")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Done" type="TextureButton" parent="Frame"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 2313.0
+offset_top = 1971.0
+offset_right = 2803.5
+offset_bottom = 2151.0
+texture_normal = ExtResource("t_B6U")
+texture_pressed = ExtResource("t_B6D")
+
+[node name="Label" type="Label" parent="Frame/Done"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "BUILD_DONE"
+label_settings = SubResource("LS_button")
+horizontal_alignment = 1
+vertical_alignment = 1

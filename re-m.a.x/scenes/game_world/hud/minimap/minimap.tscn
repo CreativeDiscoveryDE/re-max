@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://s25x1d5qirlh"]
+
+[ext_resource type="Script" uid="uid://dy6aqsl2e0qte" path="res://scenes/game_world/hud/minimap/minimap.gd" id="1_script"]
+[ext_resource type="Texture2D" path="res://scenes/game_world/hud/minimap/minimap_up.png" id="2_up"]
+[ext_resource type="Script" path="res://scenes/game_world/hud/minimap/minimap_view.gd" id="3_view"]
+
+[node name="Minimap" type="Control"]
+custom_minimum_size = Vector2(620, 588)
+layout_mode = 3
+anchors_preset = 0
+offset_right = 620.0
+offset_bottom = 588.0
+mouse_filter = 2
+script = ExtResource("1_script")
+
+[node name="Body" type="TextureRect" parent="."]
+unique_name_in_owner = true
+layout_mode = 0
+offset_right = 620.0
+offset_bottom = 588.0
+texture = ExtResource("2_up")
+stretch_mode = 2
+
+[node name="MapView" type="Control" parent="Body"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 96.0
+offset_top = 83.0
+offset_right = 527.0
+offset_bottom = 511.0
+script = ExtResource("3_view")

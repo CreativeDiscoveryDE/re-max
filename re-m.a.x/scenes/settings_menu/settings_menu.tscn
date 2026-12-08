@@ -1,0 +1,1021 @@
+[gd_scene format=3 uid="uid://ce154oprjnlik"]
+
+[ext_resource type="Texture2D" uid="uid://bvofwc6fodnrx" path="res://scenes/settings_menu/prefs_background.png" id="1_j7hl5"]
+[ext_resource type="Script" uid="uid://b2llsrhghmryg" path="res://scenes/settings_menu/settings_menu.gd" id="1_m2yo8"]
+[ext_resource type="FontFile" uid="uid://cw84rmhbkwcdo" path="res://assets/fonts/RobotoSlab-VariableFont_wght.ttf" id="2_alprx"]
+[ext_resource type="Texture2D" uid="uid://dscqwphsasa45" path="res://scenes/settings_menu/PRFSLIDE.png" id="3_bln8a"]
+[ext_resource type="Texture2D" uid="uid://dxrososlihdcf" path="res://scenes/settings_menu/title_bar.png" id="4_title"]
+[ext_resource type="Texture2D" uid="uid://dpbnyo86a75gp" path="res://scenes/settings_menu/BLDDES_D.png" id="5_c8nsr"]
+[ext_resource type="Texture2D" uid="uid://cq4rh6lm4hliu" path="res://scenes/settings_menu/BLDDES_U.png" id="6_ranuc"]
+[ext_resource type="Texture2D" uid="uid://bna5kc27333yo" path="res://scenes/settings_menu/PRFCAN_U.png" id="7_437i0"]
+[ext_resource type="Texture2D" uid="uid://x77a3cs3qu42" path="res://scenes/settings_menu/MNUDAROD.png" id="7_xgrmk"]
+[ext_resource type="Texture2D" uid="uid://fgbe8upe5a8y" path="res://scenes/settings_menu/PRFCAN_D.png" id="8_xgrmk"]
+[ext_resource type="Texture2D" uid="uid://b0e541188wxvw" path="res://scenes/settings_menu/PRFHLP_U.png" id="9_76c1e"]
+[ext_resource type="ButtonGroup" uid="uid://d4fmpom0vs5gp" path="res://scenes/settings_menu/videosetting_button_group.tres" id="9_u7vy4"]
+[ext_resource type="Texture2D" uid="uid://7k5r815xhksn" path="res://scenes/settings_menu/TOPIC_ON.png" id="9_yeyb7"]
+[ext_resource type="Texture2D" uid="uid://bftcysn2ueuuf" path="res://scenes/settings_menu/TOPIC_OF.png" id="10_rnpuf"]
+[ext_resource type="Texture2D" uid="uid://ciwx7dirtww7e" path="res://scenes/settings_menu/PRFHLP_D.png" id="10_wg8lk"]
+[ext_resource type="Texture2D" uid="uid://d3vdukvrnqkm1" path="res://scenes/settings_menu/PRFDNE_U.png" id="11_rtkgy"]
+[ext_resource type="Texture2D" uid="uid://bep23gk7gtgs4" path="res://scenes/settings_menu/PRFDNE_D.png" id="12_qot3v"]
+[ext_resource type="LabelSettings" uid="uid://bm52rbmeaw4uf" path="res://resources/themes/Roboto_30_sand_shadow_label_settings.tres" id="12_rnpuf"]
+
+[ext_resource type="Texture2D" path="res://scenes/settings_menu/PREF_OFF.png" id="t_pref_off"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ewpxc"]
+texture = ExtResource("1_j7hl5")
+texture_margin_left = 40.0
+texture_margin_top = 40.0
+texture_margin_right = 40.0
+texture_margin_bottom = 40.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_title"]
+content_margin_left = 40.0
+content_margin_top = 6.0
+content_margin_right = 40.0
+content_margin_bottom = 6.0
+texture = ExtResource("4_title")
+texture_margin_left = 16.0
+texture_margin_top = 12.0
+texture_margin_right = 16.0
+texture_margin_bottom = 12.0
+
+[sub_resource type="FontVariation" id="FontVariation_ewpxc"]
+base_font = ExtResource("2_alprx")
+variation_embolden = 0.5
+spacing_glyph = 4
+spacing_space = 1
+
+[sub_resource type="LabelSettings" id="LabelSettings_wjauc"]
+font = SubResource("FontVariation_ewpxc")
+font_size = 34
+font_color = Color(0.03137255, 0.8392157, 0.023529412, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_ewpxc"]
+font = ExtResource("2_alprx")
+font_size = 34
+font_color = Color(0.9019608, 0.79607844, 0.6117647, 1)
+shadow_size = 2
+shadow_color = Color(0, 0, 0, 1)
+shadow_offset = Vector2(2, 2)
+
+[sub_resource type="Gradient" id="Gradient_ranuc"]
+colors = PackedColorArray(0.84705883, 0.78431374, 0.65882355, 1, 0.84705883, 0.78431374, 0.65882355, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_c8nsr"]
+gradient = SubResource("Gradient_ranuc")
+width = 3
+height = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bln8a"]
+content_margin_top = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.16470589, 0.14509805, 0.1254902, 1)
+border_color = Color(0.101960786, 0.08235294, 0.0627451, 1)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_alprx"]
+content_margin_top = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.47140473, 0.37925643, 0.26557377, 1)
+border_color = Color(0.101960786, 0.08235294, 0.0627451, 1)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_xl0jx"]
+content_margin_top = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.5411765, 0.4392157, 0.3137255, 1)
+border_color = Color(0.101960786, 0.08235294, 0.0627451, 1)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+
+[sub_resource type="LabelSettings" id="LabelSettings_gxiur"]
+font = ExtResource("2_alprx")
+font_size = 34
+font_color = Color(0.9019608, 0.79607844, 0.6117647, 1)
+shadow_size = 2
+shadow_color = Color(0, 0, 0, 1)
+shadow_offset = Vector2(2, 2)
+
+[sub_resource type="LabelSettings" id="LabelSettings_j47gp"]
+font = ExtResource("2_alprx")
+font_size = 34
+font_color = Color(0.9019608, 0.79607844, 0.6117647, 1)
+shadow_size = 2
+shadow_color = Color(0, 0, 0, 1)
+shadow_offset = Vector2(2, 2)
+
+[sub_resource type="LabelSettings" id="LabelSettings_0deqq"]
+font = ExtResource("2_alprx")
+font_size = 34
+font_color = Color(0.9019608, 0.79607844, 0.6117647, 1)
+shadow_size = 2
+shadow_color = Color(0, 0, 0, 1)
+shadow_offset = Vector2(2, 2)
+
+[sub_resource type="LabelSettings" id="LabelSettings_5n0oj"]
+font = ExtResource("2_alprx")
+font_size = 34
+font_color = Color(0.9019608, 0.79607844, 0.6117647, 1)
+shadow_size = 2
+shadow_color = Color(0, 0, 0, 1)
+shadow_offset = Vector2(2, 2)
+
+[sub_resource type="LabelSettings" id="LabelSettings_4jian"]
+font = ExtResource("2_alprx")
+font_size = 34
+font_color = Color(0.9019608, 0.79607844, 0.6117647, 1)
+shadow_size = 2
+shadow_color = Color(0, 0, 0, 1)
+shadow_offset = Vector2(2, 2)
+
+[sub_resource type="LabelSettings" id="LabelSettings_dffqo"]
+font = ExtResource("2_alprx")
+font_size = 34
+font_color = Color(0.9019608, 0.79607844, 0.6117647, 1)
+shadow_size = 2
+shadow_color = Color(0, 0, 0, 1)
+shadow_offset = Vector2(2, 2)
+
+[sub_resource type="LabelSettings" id="LabelSettings_dgsy0"]
+font = ExtResource("2_alprx")
+font_size = 34
+font_color = Color(0.9019608, 0.79607844, 0.6117647, 1)
+shadow_size = 2
+shadow_color = Color(0, 0, 0, 1)
+shadow_offset = Vector2(2, 2)
+
+[sub_resource type="LabelSettings" id="LabelSettings_s1m0w"]
+font = ExtResource("2_alprx")
+font_size = 30
+font_color = Color(0.9019608, 0.79607844, 0.6117647, 1)
+shadow_size = 2
+shadow_color = Color(0, 0, 0, 1)
+shadow_offset = Vector2(2, 2)
+
+[sub_resource type="LabelSettings" id="LabelSettings_ikgeh"]
+font = ExtResource("2_alprx")
+font_size = 30
+font_color = Color(0.9019608, 0.79607844, 0.6117647, 1)
+shadow_size = 2
+shadow_color = Color(0, 0, 0, 1)
+shadow_offset = Vector2(2, 2)
+
+[sub_resource type="LabelSettings" id="LS_tab_off"]
+font = ExtResource("2_alprx")
+font_size = 30
+font_color = Color(0.13, 0.09, 0.05, 1)
+
+[sub_resource type="StyleBoxFlat" id="SB_preset_tabs"]
+content_margin_left = 8.0
+content_margin_top = 8.0
+content_margin_right = 8.0
+content_margin_bottom = 8.0
+draw_center = false
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.9019608, 0.79607844, 0.6117647, 0.8)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+
+[node name="SettingsMenu" type="Control" unique_id=274328242]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_m2yo8")
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=60957756]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+metadata/_edit_use_anchors_ = true
+
+[node name="PanelContainer" type="PanelContainer" parent="CenterContainer" unique_id=1476223739]
+custom_minimum_size = Vector2(1200, 1266)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_ewpxc")
+
+[node name="MarginContainer" type="MarginContainer" parent="CenterContainer/PanelContainer" unique_id=1283279214]
+layout_mode = 2
+theme_override_constants/margin_left = 60
+theme_override_constants/margin_top = 30
+theme_override_constants/margin_right = 60
+theme_override_constants/margin_bottom = 50
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="CenterContainer/PanelContainer/MarginContainer" unique_id=1644522626]
+layout_mode = 2
+theme_override_constants/separation = 24
+
+[node name="MenuTitle" type="Label" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2" unique_id=1477513947]
+custom_minimum_size = Vector2(560, 56)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_styles/normal = SubResource("StyleBoxTexture_title")
+text = "SETTINGS_TITLE"
+label_settings = SubResource("LabelSettings_wjauc")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="NameRow" type="HBoxContainer" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2" unique_id=1302218468]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/NameRow" unique_id=678804634]
+custom_minimum_size = Vector2(230, 0)
+layout_mode = 2
+text = "SETTINGS_PLAYER_NAME"
+label_settings = SubResource("LabelSettings_dgsy0")
+
+[node name="PlayerName" type="LineEdit" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/NameRow" unique_id=922888053]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(1.243328, 0.79838145, 0.27491483, 1)
+theme_override_fonts/font = ExtResource("2_alprx")
+theme_override_font_sizes/font_size = 34
+max_length = 30
+
+[node name="PresetRow" type="HBoxContainer" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Label" type="Label" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/PresetRow"]
+layout_mode = 2
+text = "SETTINGS_PRESET"
+label_settings = SubResource("LabelSettings_ewpxc")
+vertical_alignment = 1
+
+[node name="PresetSelect" type="OptionButton" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/PresetRow"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+clip_text = true
+theme_override_fonts/font = ExtResource("2_alprx")
+theme_override_font_sizes/font_size = 34
+theme_override_icons/arrow = ExtResource("7_xgrmk")
+
+[node name="PresetSave" type="TextureButton" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/PresetRow"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 4
+texture_normal = ExtResource("11_rtkgy")
+texture_pressed = ExtResource("12_qot3v")
+texture_disabled = ExtResource("12_qot3v")
+
+[node name="Label" type="Label" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/PresetRow/PresetSave"]
+layout_mode = 1
+offset_right = 180.0
+offset_bottom = 62.0
+text = "PRESET_SAVE"
+label_settings = SubResource("LabelSettings_s1m0w")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="PresetDelete" type="TextureButton" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/PresetRow"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 4
+texture_normal = ExtResource("11_rtkgy")
+texture_pressed = ExtResource("12_qot3v")
+texture_disabled = ExtResource("12_qot3v")
+
+[node name="Label" type="Label" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/PresetRow/PresetDelete"]
+layout_mode = 1
+offset_right = 180.0
+offset_bottom = 62.0
+text = "PRESET_DELETE"
+label_settings = SubResource("LabelSettings_s1m0w")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="PresetNameRow" type="HBoxContainer" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Label" type="Label" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/PresetNameRow"]
+layout_mode = 2
+text = "PRESET_NAME"
+label_settings = SubResource("LabelSettings_ewpxc")
+vertical_alignment = 1
+
+[node name="PresetName" type="LineEdit" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/PresetNameRow"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(1.243328, 0.79838145, 0.27491483, 1)
+theme_override_fonts/font = ExtResource("2_alprx")
+theme_override_font_sizes/font_size = 34
+max_length = 30
+
+[node name="PresetNameOk" type="TextureButton" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/PresetNameRow"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 4
+texture_normal = ExtResource("11_rtkgy")
+texture_pressed = ExtResource("12_qot3v")
+texture_disabled = ExtResource("12_qot3v")
+
+[node name="Label" type="Label" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/PresetNameRow/PresetNameOk"]
+layout_mode = 1
+offset_right = 180.0
+offset_bottom = 62.0
+text = "SETTINGS_DONE"
+label_settings = SubResource("LabelSettings_s1m0w")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TabRow" type="HBoxContainer" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2"]
+layout_mode = 2
+theme_override_constants/separation = 34
+alignment = 1
+
+[node name="PresetTabs" type="PanelContainer" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/TabRow"]
+layout_mode = 2
+theme_override_styles/panel = SubResource("SB_preset_tabs")
+
+[node name="Row" type="HBoxContainer" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/TabRow/PresetTabs"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="TabControls" type="TextureButton" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/TabRow/PresetTabs/Row"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(180, 54)
+layout_mode = 2
+toggle_mode = true
+texture_normal = ExtResource("t_pref_off")
+texture_pressed = ExtResource("4_title")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Label" type="Label" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/TabRow/PresetTabs/Row/TabControls"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "SETTINGS_TAB_CONTROLS"
+label_settings = SubResource("LS_tab_off")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TabKeys" type="TextureButton" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/TabRow/PresetTabs/Row"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(180, 54)
+layout_mode = 2
+toggle_mode = true
+texture_normal = ExtResource("t_pref_off")
+texture_pressed = ExtResource("4_title")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Label" type="Label" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/TabRow/PresetTabs/Row/TabKeys"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "SETTINGS_TAB_KEYS"
+label_settings = SubResource("LS_tab_off")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TabHelpers" type="TextureButton" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/TabRow/PresetTabs/Row"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(180, 54)
+layout_mode = 2
+toggle_mode = true
+texture_normal = ExtResource("t_pref_off")
+texture_pressed = ExtResource("4_title")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Label" type="Label" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/TabRow/PresetTabs/Row/TabHelpers"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "SETTINGS_TAB_HELPERS"
+label_settings = SubResource("LS_tab_off")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="OtherTabs" type="HBoxContainer" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/TabRow"]
+layout_mode = 2
+theme_override_constants/separation = 12
+alignment = 1
+
+[node name="TabSound" type="TextureButton" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/TabRow/OtherTabs"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(180, 54)
+layout_mode = 2
+toggle_mode = true
+texture_normal = ExtResource("t_pref_off")
+texture_pressed = ExtResource("4_title")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Label" type="Label" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/TabRow/OtherTabs/TabSound"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "SETTINGS_TAB_SOUND"
+label_settings = SubResource("LS_tab_off")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TabDisplay" type="TextureButton" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/TabRow/OtherTabs"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(180, 54)
+layout_mode = 2
+toggle_mode = true
+texture_normal = ExtResource("t_pref_off")
+texture_pressed = ExtResource("4_title")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Label" type="Label" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/TabRow/OtherTabs/TabDisplay"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "SETTINGS_TAB_DISPLAY"
+label_settings = SubResource("LS_tab_off")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Pages" type="VBoxContainer" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="PageControls" type="VBoxContainer" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/Pages"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 30
+
+[node name="MouseRow" type="HBoxContainer" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/Pages/PageControls"]
+layout_mode = 2
+theme_override_constants/separation = 40
+
+[node name="Label" type="Label" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/Pages/PageControls/MouseRow"]
+custom_minimum_size = Vector2(250, 0)
+layout_mode = 2
+text = "SETTINGS_MOUSE"
+label_settings = SubResource("LabelSettings_ewpxc")
+vertical_alignment = 1
+
+[node name="MouseScheme" type="OptionButton" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/Pages/PageControls/MouseRow"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = ExtResource("2_alprx")
+theme_override_font_sizes/font_size = 34
+theme_override_icons/arrow = ExtResource("7_xgrmk")
+
+[node name="GroupLimitRow" type="HBoxContainer" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/Pages/PageControls"]
+layout_mode = 2
+
+[node name="GroupLimit" type="CheckBox" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/Pages/PageControls/GroupLimitRow"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_icons/checked = ExtResource("5_c8nsr")
+theme_override_icons/unchecked = ExtResource("6_ranuc")
+
+[node name="Label" type="Label" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/Pages/PageControls/GroupLimitRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "SETTINGS_GROUP_LIMIT"
+label_settings = SubResource("LabelSettings_ewpxc")
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="EdgeRow" type="HBoxContainer" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/Pages/PageControls" unique_id=1978455567]
+layout_mode = 2
+
+[node name="EdgeScroll" type="CheckBox" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/Pages/PageControls/EdgeRow" unique_id=469438956]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_icons/checked = ExtResource("5_c8nsr")
+theme_override_icons/unchecked = ExtResource("6_ranuc")
+button_pressed = true
+
+[node name="Label" type="Label" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/Pages/PageControls/EdgeRow" unique_id=396918250]
+custom_minimum_size = Vector2(250, 0)
+layout_mode = 2
+text = "SETTINGS_EDGE_SCROLL"
+label_settings = SubResource("LabelSettings_ewpxc")
+vertical_alignment = 1
+
+[node name="ScrollRow" type="HBoxContainer" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/Pages/PageControls" unique_id=233389534]
+layout_mode = 2
+theme_override_constants/separation = 40
+
+[node name="Label" type="Label" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/Pages/PageControls/ScrollRow" unique_id=1345476473]
+custom_minimum_size = Vector2(250, 0)
+layout_mode = 2
+text = "SETTINGS_SCROLL_SPEED"
+label_settings = SubResource("LabelSettings_ewpxc")
+vertical_alignment = 1
+
+[node name="ScrollSpeed" type="HSlider" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/Pages/PageControls/ScrollRow" unique_id=351020685]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+theme_override_icons/grabber = ExtResource("3_bln8a")
+theme_override_icons/grabber_highlight = ExtResource("3_bln8a")
+theme_override_icons/grabber_disabled = ExtResource("3_bln8a")
+theme_override_icons/tick = SubResource("GradientTexture2D_c8nsr")
+theme_override_styles/slider = SubResource("StyleBoxFlat_bln8a")
+theme_override_styles/grabber_area = SubResource("StyleBoxFlat_alprx")
+theme_override_styles/grabber_area_highlight = SubResource("StyleBoxFlat_xl0jx")
+value = 50.0
+rounded = true
+tick_count = 5
+ticks_on_borders = true
+
+[node name="PageKeys" type="VBoxContainer" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/Pages"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 12
+
+[node name="Scroll" type="ScrollContainer" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/Pages/PageKeys"]
+layout_mode = 2
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
+
+[node name="KeyRows" type="VBoxContainer" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/Pages/PageKeys/Scroll"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 8
+
+[node name="KeysFoot" type="HBoxContainer" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/Pages/PageKeys"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="KeyHint" type="Label" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/Pages/PageKeys/KeysFoot"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(1, 69)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "BIND_HELP"
+label_settings = SubResource("LabelSettings_s1m0w")
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="KeysReset" type="TextureButton" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/Pages/PageKeys/KeysFoot"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 4
+texture_normal = ExtResource("11_rtkgy")
+texture_pressed = ExtResource("12_qot3v")
+
+[node name="Label" type="Label" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/Pages/PageKeys/KeysFoot/KeysReset"]
+layout_mode = 1
+offset_right = 180.0
+offset_bottom = 62.0
+text = "BIND_RESET"
+label_settings = SubResource("LabelSettings_s1m0w")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="PageHelpers" type="VBoxContainer" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/Pages"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 30
+
+[node name="HaltRow" type="HBoxContainer" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/Pages/PageHelpers" unique_id=167154640]
+layout_mode = 2
+
+[node name="HaltOnEnemy" type="CheckBox" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/Pages/PageHelpers/HaltRow" unique_id=618026185]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_icons/checked = ExtResource("5_c8nsr")
+theme_override_icons/unchecked = ExtResource("6_ranuc")
+button_pressed = true
+
+[node name="Label" type="Label" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/Pages/PageHelpers/HaltRow" unique_id=1994820130]
+custom_minimum_size = Vector2(250, 0)
+layout_mode = 2
+text = "SETTINGS_HALT_ON_ENEMY"
+label_settings = SubResource("LabelSettings_ewpxc")
+vertical_alignment = 1
+
+[node name="PathsRow" type="HBoxContainer" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/Pages/PageHelpers"]
+layout_mode = 2
+
+[node name="PathsAtTurnEnd" type="CheckBox" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/Pages/PageHelpers/PathsRow"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_icons/checked = ExtResource("5_c8nsr")
+theme_override_icons/unchecked = ExtResource("6_ranuc")
+
+[node name="Label" type="Label" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/Pages/PageHelpers/PathsRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "SETTINGS_PATHS_AT_END"
+label_settings = SubResource("LabelSettings_ewpxc")
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="SeenRow" type="HBoxContainer" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/Pages/PageHelpers"]
+layout_mode = 2
+
+[node name="SeenBuildings" type="CheckBox" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/Pages/PageHelpers/SeenRow"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_icons/checked = ExtResource("5_c8nsr")
+theme_override_icons/unchecked = ExtResource("6_ranuc")
+
+[node name="Label" type="Label" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/Pages/PageHelpers/SeenRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "SETTINGS_SEEN_BUILDINGS"
+label_settings = SubResource("LabelSettings_ewpxc")
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="PageSound" type="VBoxContainer" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/Pages"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 30
+
+[node name="GridContainer" type="GridContainer" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/Pages/PageSound" unique_id=1791888401]
+layout_mode = 2
+theme_override_constants/h_separation = 50
+theme_override_constants/v_separation = 20
+columns = 3
+
+[node name="Master Volume" type="Label" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/Pages/PageSound/GridContainer" unique_id=1068863606]
+custom_minimum_size = Vector2(250, 0)
+layout_mode = 2
+text = "SETTINGS_MASTER_VOLUME"
+label_settings = SubResource("LabelSettings_ewpxc")
+vertical_alignment = 1
+
+[node name="AudioMasterLevel" type="HSlider" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/Pages/PageSound/GridContainer" unique_id=719949288]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+theme_override_icons/grabber = ExtResource("3_bln8a")
+theme_override_icons/grabber_highlight = ExtResource("3_bln8a")
+theme_override_icons/grabber_disabled = ExtResource("3_bln8a")
+theme_override_icons/tick = SubResource("GradientTexture2D_c8nsr")
+theme_override_styles/slider = SubResource("StyleBoxFlat_bln8a")
+theme_override_styles/grabber_area = SubResource("StyleBoxFlat_alprx")
+theme_override_styles/grabber_area_highlight = SubResource("StyleBoxFlat_xl0jx")
+value = 50.0
+rounded = true
+tick_count = 5
+ticks_on_borders = true
+
+[node name="HBoxMasterOnOff" type="HBoxContainer" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/Pages/PageSound/GridContainer" unique_id=446141480]
+layout_mode = 2
+
+[node name="AudioMasterOnOff" type="CheckBox" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/Pages/PageSound/GridContainer/HBoxMasterOnOff" unique_id=2039136200]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_icons/checked = ExtResource("5_c8nsr")
+theme_override_icons/unchecked = ExtResource("6_ranuc")
+button_pressed = true
+
+[node name="on_off_Label" type="Label" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/Pages/PageSound/GridContainer/HBoxMasterOnOff" unique_id=397876097]
+layout_mode = 2
+text = "SETTINGS_ON_OFF"
+label_settings = SubResource("LabelSettings_gxiur")
+
+[node name="Musik Volume" type="Label" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/Pages/PageSound/GridContainer" unique_id=769321645]
+custom_minimum_size = Vector2(250, 0)
+layout_mode = 2
+text = "SETTINGS_MUSIC_VOLUME"
+label_settings = SubResource("LabelSettings_ewpxc")
+vertical_alignment = 1
+
+[node name="AudioMusicLevel" type="HSlider" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/Pages/PageSound/GridContainer" unique_id=1759715528]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+theme_override_icons/grabber = ExtResource("3_bln8a")
+theme_override_icons/grabber_highlight = ExtResource("3_bln8a")
+theme_override_icons/grabber_disabled = ExtResource("3_bln8a")
+theme_override_icons/tick = SubResource("GradientTexture2D_c8nsr")
+theme_override_styles/slider = SubResource("StyleBoxFlat_bln8a")
+theme_override_styles/grabber_area = SubResource("StyleBoxFlat_alprx")
+theme_override_styles/grabber_area_highlight = SubResource("StyleBoxFlat_xl0jx")
+value = 50.0
+rounded = true
+tick_count = 5
+ticks_on_borders = true
+
+[node name="HBoxMusicOnOff" type="HBoxContainer" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/Pages/PageSound/GridContainer" unique_id=1640804280]
+layout_mode = 2
+
+[node name="AudioMusicOnOff" type="CheckBox" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/Pages/PageSound/GridContainer/HBoxMusicOnOff" unique_id=1391857627]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_alprx")
+theme_override_font_sizes/font_size = 30
+theme_override_icons/checked = ExtResource("5_c8nsr")
+theme_override_icons/unchecked = ExtResource("6_ranuc")
+button_pressed = true
+
+[node name="on_off_Label" type="Label" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/Pages/PageSound/GridContainer/HBoxMusicOnOff" unique_id=355425157]
+layout_mode = 2
+text = "SETTINGS_ON_OFF"
+label_settings = SubResource("LabelSettings_j47gp")
+
+[node name="FX Volume" type="Label" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/Pages/PageSound/GridContainer" unique_id=37202440]
+custom_minimum_size = Vector2(250, 0)
+layout_mode = 2
+text = "SETTINGS_SFX_VOLUME"
+label_settings = SubResource("LabelSettings_ewpxc")
+vertical_alignment = 1
+
+[node name="AudioSFXLevel" type="HSlider" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/Pages/PageSound/GridContainer" unique_id=1456612858]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+theme_override_icons/grabber = ExtResource("3_bln8a")
+theme_override_icons/grabber_highlight = ExtResource("3_bln8a")
+theme_override_icons/grabber_disabled = ExtResource("3_bln8a")
+theme_override_icons/tick = SubResource("GradientTexture2D_c8nsr")
+theme_override_styles/slider = SubResource("StyleBoxFlat_bln8a")
+theme_override_styles/grabber_area = SubResource("StyleBoxFlat_alprx")
+theme_override_styles/grabber_area_highlight = SubResource("StyleBoxFlat_xl0jx")
+value = 50.0
+rounded = true
+tick_count = 5
+ticks_on_borders = true
+
+[node name="HBoxFXOnOff" type="HBoxContainer" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/Pages/PageSound/GridContainer" unique_id=1499718058]
+layout_mode = 2
+
+[node name="AudioSFXOnOff" type="CheckBox" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/Pages/PageSound/GridContainer/HBoxFXOnOff" unique_id=1658894506]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_alprx")
+theme_override_font_sizes/font_size = 30
+theme_override_icons/checked = ExtResource("5_c8nsr")
+theme_override_icons/unchecked = ExtResource("6_ranuc")
+button_pressed = true
+
+[node name="on_off_Label" type="Label" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/Pages/PageSound/GridContainer/HBoxFXOnOff" unique_id=933208316]
+layout_mode = 2
+text = "SETTINGS_ON_OFF"
+label_settings = SubResource("LabelSettings_0deqq")
+
+[node name="Voice Volume" type="Label" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/Pages/PageSound/GridContainer" unique_id=1014951914]
+custom_minimum_size = Vector2(250, 0)
+layout_mode = 2
+text = "SETTINGS_VOICE_VOLUME"
+label_settings = SubResource("LabelSettings_ewpxc")
+vertical_alignment = 1
+
+[node name="AudioVoiceLevel" type="HSlider" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/Pages/PageSound/GridContainer" unique_id=834946531]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+theme_override_icons/grabber = ExtResource("3_bln8a")
+theme_override_icons/grabber_highlight = ExtResource("3_bln8a")
+theme_override_icons/grabber_disabled = ExtResource("3_bln8a")
+theme_override_icons/tick = SubResource("GradientTexture2D_c8nsr")
+theme_override_styles/slider = SubResource("StyleBoxFlat_bln8a")
+theme_override_styles/grabber_area = SubResource("StyleBoxFlat_alprx")
+theme_override_styles/grabber_area_highlight = SubResource("StyleBoxFlat_xl0jx")
+value = 50.0
+rounded = true
+tick_count = 5
+ticks_on_borders = true
+
+[node name="HBoxVoiceOnOff" type="HBoxContainer" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/Pages/PageSound/GridContainer" unique_id=1520849528]
+layout_mode = 2
+
+[node name="AudioVoiceOnOff" type="CheckBox" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/Pages/PageSound/GridContainer/HBoxVoiceOnOff" unique_id=551775551]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_alprx")
+theme_override_font_sizes/font_size = 30
+theme_override_icons/checked = ExtResource("5_c8nsr")
+theme_override_icons/unchecked = ExtResource("6_ranuc")
+button_pressed = true
+
+[node name="on_off_Label" type="Label" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/Pages/PageSound/GridContainer/HBoxVoiceOnOff" unique_id=1298953774]
+layout_mode = 2
+text = "SETTINGS_ON_OFF"
+label_settings = SubResource("LabelSettings_5n0oj")
+
+[node name="PageDisplay" type="VBoxContainer" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/Pages"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 30
+
+[node name="Videosettings" type="VBoxContainer" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/Pages/PageDisplay" unique_id=83799953]
+layout_mode = 2
+
+[node name="Videomode" type="HFlowContainer" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/Pages/PageDisplay/Videosettings" unique_id=1087287386]
+layout_mode = 2
+theme_override_constants/h_separation = 30
+
+[node name="HBoxContainer" type="HBoxContainer" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/Pages/PageDisplay/Videosettings/Videomode" unique_id=1384744828]
+layout_mode = 2
+
+[node name="ModeWindow" type="CheckBox" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/Pages/PageDisplay/Videosettings/Videomode/HBoxContainer" unique_id=74298470]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_icons/radio_checked = ExtResource("9_yeyb7")
+theme_override_icons/radio_unchecked = ExtResource("10_rnpuf")
+button_group = ExtResource("9_u7vy4")
+
+[node name="Label" type="Label" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/Pages/PageDisplay/Videosettings/Videomode/HBoxContainer" unique_id=943534761]
+layout_mode = 2
+text = "SETTINGS_WINDOWED"
+label_settings = ExtResource("12_rnpuf")
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/Pages/PageDisplay/Videosettings/Videomode" unique_id=1970413075]
+layout_mode = 2
+
+[node name="ModeFullscreen" type="CheckBox" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/Pages/PageDisplay/Videosettings/Videomode/HBoxContainer2" unique_id=266052523]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_icons/radio_checked = ExtResource("9_yeyb7")
+theme_override_icons/radio_unchecked = ExtResource("10_rnpuf")
+button_pressed = true
+button_group = ExtResource("9_u7vy4")
+
+[node name="Label" type="Label" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/Pages/PageDisplay/Videosettings/Videomode/HBoxContainer2" unique_id=1772150445]
+layout_mode = 2
+text = "SETTINGS_FULLSCREEN"
+label_settings = ExtResource("12_rnpuf")
+
+[node name="HBoxContainer3" type="HBoxContainer" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/Pages/PageDisplay/Videosettings/Videomode" unique_id=1781025212]
+layout_mode = 2
+
+[node name="ModeExclusive" type="CheckBox" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/Pages/PageDisplay/Videosettings/Videomode/HBoxContainer3" unique_id=1880033234]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_icons/radio_checked = ExtResource("9_yeyb7")
+theme_override_icons/radio_unchecked = ExtResource("10_rnpuf")
+button_group = ExtResource("9_u7vy4")
+
+[node name="Label" type="Label" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/Pages/PageDisplay/Videosettings/Videomode/HBoxContainer3" unique_id=126951962]
+layout_mode = 2
+text = "SETTINGS_EXCLUSIVE"
+label_settings = ExtResource("12_rnpuf")
+
+[node name="HBoxContainer4" type="HBoxContainer" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/Pages/PageDisplay/Videosettings/Videomode" unique_id=956584790]
+layout_mode = 2
+
+[node name="VSync" type="CheckBox" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/Pages/PageDisplay/Videosettings/Videomode/HBoxContainer4" unique_id=714472208]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_icons/checked = ExtResource("5_c8nsr")
+theme_override_icons/unchecked = ExtResource("6_ranuc")
+
+[node name="Label" type="Label" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/Pages/PageDisplay/Videosettings/Videomode/HBoxContainer4" unique_id=1755487405]
+layout_mode = 2
+text = "SETTINGS_VSYNC"
+label_settings = ExtResource("12_rnpuf")
+
+[node name="HBoxContainer5" type="HBoxContainer" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/Pages/PageDisplay/Videosettings/Videomode"]
+layout_mode = 2
+
+[node name="Intro" type="CheckBox" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/Pages/PageDisplay/Videosettings/Videomode/HBoxContainer5"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_icons/checked = ExtResource("5_c8nsr")
+theme_override_icons/unchecked = ExtResource("6_ranuc")
+
+[node name="Label" type="Label" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/Pages/PageDisplay/Videosettings/Videomode/HBoxContainer5"]
+layout_mode = 2
+text = "SETTINGS_INTRO"
+label_settings = ExtResource("12_rnpuf")
+
+[node name="Videooptions" type="HBoxContainer" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/Pages/PageDisplay/Videosettings" unique_id=1392785917]
+layout_mode = 2
+theme_override_constants/separation = 120
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/Pages/PageDisplay/Videosettings/Videooptions" unique_id=252822798]
+layout_mode = 2
+
+[node name="WindowSizeSelect" type="OptionButton" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/Pages/PageDisplay/Videosettings/Videooptions/HBoxContainer2" unique_id=1091000048]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(280, 0)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_alprx")
+theme_override_font_sizes/font_size = 30
+theme_override_icons/arrow = ExtResource("7_xgrmk")
+
+[node name="Control" type="Control" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/Pages/PageDisplay/Videosettings/Videooptions" unique_id=1933789218]
+layout_mode = 2
+
+[node name="OptionsRow" type="HBoxContainer" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/Pages/PageDisplay" unique_id=1913618323]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/Pages/PageDisplay/OptionsRow" unique_id=1823060908]
+layout_mode = 2
+
+[node name="AutoSave" type="CheckBox" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/Pages/PageDisplay/OptionsRow/HBoxContainer" unique_id=832240896]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_alprx")
+theme_override_font_sizes/font_size = 30
+theme_override_icons/checked = ExtResource("5_c8nsr")
+theme_override_icons/unchecked = ExtResource("6_ranuc")
+
+[node name="Label" type="Label" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/Pages/PageDisplay/OptionsRow/HBoxContainer" unique_id=1164994429]
+layout_mode = 2
+text = "SETTINGS_AUTOSAVE"
+label_settings = SubResource("LabelSettings_4jian")
+
+[node name="Filler" type="Control" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/Pages/PageDisplay/OptionsRow" unique_id=1111998315]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Label" type="Label" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/Pages/PageDisplay/OptionsRow" unique_id=1844672946]
+custom_minimum_size = Vector2(160, 0)
+layout_mode = 2
+text = "SETTINGS_LANGUAGE"
+label_settings = SubResource("LabelSettings_dffqo")
+
+[node name="LanguageSelect" type="OptionButton" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/Pages/PageDisplay/OptionsRow" unique_id=1937968118]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(280, 0)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_alprx")
+theme_override_font_sizes/font_size = 34
+theme_override_icons/arrow = ExtResource("7_xgrmk")
+
+[node name="ButtonRow" type="HBoxContainer" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2" unique_id=347083880]
+layout_mode = 2
+theme_override_constants/separation = 20
+alignment = 1
+
+[node name="CancelButton" type="TextureButton" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/ButtonRow" unique_id=207320224]
+unique_name_in_owner = true
+layout_mode = 2
+texture_normal = ExtResource("7_437i0")
+texture_pressed = ExtResource("8_xgrmk")
+
+[node name="Label" type="Label" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/ButtonRow/CancelButton" unique_id=1758688271]
+layout_mode = 1
+offset_right = 180.0
+offset_bottom = 62.0
+text = "SETTINGS_CANCEL"
+label_settings = SubResource("LabelSettings_s1m0w")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="HelpButton" type="TextureButton" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/ButtonRow" unique_id=1823065006]
+unique_name_in_owner = true
+layout_mode = 2
+texture_normal = ExtResource("9_76c1e")
+texture_pressed = ExtResource("10_wg8lk")
+
+[node name="DoneButton" type="TextureButton" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/ButtonRow" unique_id=1369148754]
+unique_name_in_owner = true
+layout_mode = 2
+texture_normal = ExtResource("11_rtkgy")
+texture_pressed = ExtResource("12_qot3v")
+
+[node name="Label" type="Label" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer2/ButtonRow/DoneButton" unique_id=190987725]
+layout_mode = 1
+offset_right = 180.0
+offset_bottom = 62.0
+text = "SETTINGS_DONE"
+label_settings = SubResource("LabelSettings_ikgeh")
+horizontal_alignment = 1
+vertical_alignment = 1

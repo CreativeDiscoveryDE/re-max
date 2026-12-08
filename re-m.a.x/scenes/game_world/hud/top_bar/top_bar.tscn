@@ -1,0 +1,224 @@
+[gd_scene format=3 uid="uid://bf4cyag48d03q"]
+
+[ext_resource type="Script" uid="uid://dxs0y4enppgtq" path="res://scenes/game_world/hud/top_bar/top_bar.gd" id="1_script"]
+[ext_resource type="Texture2D" uid="uid://b4uqf6fscf7vb" path="res://scenes/game_world/hud/resource_bar/top_bar_left_resourcen.png" id="2_left"]
+[ext_resource type="PackedScene" path="res://scenes/game_world/hud/resource_bar/resource_display.tscn" id="3_display"]
+[ext_resource type="Texture2D" uid="uid://mxph3fetbbnp" path="res://scenes/game_world/hud/resource_bar/HUD_RAWMaterial.png" id="4_raw_icon"]
+[ext_resource type="Texture2D" uid="uid://dk46okyautd3r" path="res://scenes/game_world/hud/resource_bar/BARRAW.png" id="5_raw_bar"]
+[ext_resource type="Texture2D" uid="uid://bnf3f2a78cmpa" path="res://scenes/game_world/hud/resource_bar/HUD_Fuel.png" id="6_fuel_icon"]
+[ext_resource type="Texture2D" uid="uid://df33nmlt5gcjq" path="res://scenes/game_world/hud/resource_bar/BARFUEL.png" id="7_fuel_bar"]
+[ext_resource type="Texture2D" uid="uid://cjei3ougvvnw2" path="res://scenes/game_world/hud/resource_bar/HUD_Gold.png" id="8_gold_icon"]
+[ext_resource type="Texture2D" uid="uid://b16qwnhsmkv1d" path="res://scenes/game_world/hud/resource_bar/BARGOLD.png" id="9_gold_bar"]
+[ext_resource type="Texture2D" uid="uid://tfttatjoek07" path="res://scenes/game_world/hud/top_bar/top_bar_center_menu_pause_play.png" id="10_center"]
+[ext_resource type="Texture2D" uid="uid://dac6aj0kl2gvg" path="res://scenes/game_world/hud/top_bar/top_bar_center_menu_pause_play_down.png" id="11_center_down"]
+[ext_resource type="Texture2D" uid="uid://csda14ybnsate" path="res://scenes/game_world/hud/top_bar/top_bar_right_turn_end_counter_timer.png" id="12_right"]
+[ext_resource type="Texture2D" uid="uid://dx75em70i2l2g" path="res://scenes/game_world/hud/top_bar/top_bar_right_end_turn_down.png" id="13_right_down"]
+[ext_resource type="LabelSettings" path="res://resources/themes/hud_button_label.tres" id="14_button_label"]
+[ext_resource type="LabelSettings" path="res://resources/themes/hud_display_label.tres" id="15_display_label"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_menu"]
+atlas = ExtResource("10_center")
+region = Rect2(78, 39, 277, 78)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_menu_down"]
+atlas = ExtResource("11_center_down")
+region = Rect2(78, 39, 277, 78)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pause"]
+atlas = ExtResource("10_center")
+region = Rect2(375, 37, 79, 78)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pause_down"]
+atlas = ExtResource("11_center_down")
+region = Rect2(375, 37, 79, 78)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_play"]
+atlas = ExtResource("10_center")
+region = Rect2(477, 37, 80, 79)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_play_down"]
+atlas = ExtResource("11_center_down")
+region = Rect2(477, 37, 80, 79)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_end_turn"]
+atlas = ExtResource("12_right")
+region = Rect2(1, 38, 273, 77)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_end_turn_down"]
+atlas = ExtResource("13_right_down")
+region = Rect2(1, 38, 273, 77)
+
+[node name="HudTop" type="Control"]
+layout_mode = 3
+anchors_preset = 10
+anchor_right = 1.0
+grow_horizontal = 2
+mouse_filter = 2
+script = ExtResource("1_script")
+
+[node name="TopLeft" type="MarginContainer" parent="."]
+layout_mode = 1
+theme_override_constants/margin_left = 50
+
+[node name="TopLeftBackground" type="TextureRect" parent="TopLeft"]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+texture = ExtResource("2_left")
+stretch_mode = 2
+
+[node name="DisplaysMargin" type="MarginContainer" parent="TopLeft"]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+mouse_filter = 2
+theme_override_constants/margin_left = 93
+
+[node name="Displays" type="HBoxContainer" parent="TopLeft/DisplaysMargin"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 0
+
+[node name="Raw" parent="TopLeft/DisplaysMargin/Displays" instance=ExtResource("3_display")]
+unique_name_in_owner = true
+layout_mode = 2
+icon = ExtResource("4_raw_icon")
+bar = ExtResource("5_raw_bar")
+name_key = "HUD_RAW"
+preview_change = 8
+
+[node name="Fuel" parent="TopLeft/DisplaysMargin/Displays" instance=ExtResource("3_display")]
+unique_name_in_owner = true
+layout_mode = 2
+icon = ExtResource("6_fuel_icon")
+bar = ExtResource("7_fuel_bar")
+name_key = "HUD_FUEL"
+preview_stock = 20
+preview_change = -4
+
+[node name="Gold" parent="TopLeft/DisplaysMargin/Displays" instance=ExtResource("3_display")]
+unique_name_in_owner = true
+layout_mode = 2
+icon = ExtResource("8_gold_icon")
+bar = ExtResource("9_gold_bar")
+name_key = "HUD_GOLD"
+preview_stock = 10
+
+[node name="TopCenter" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_top = -20.0
+offset_bottom = -20.0
+grow_horizontal = 2
+texture = ExtResource("10_center")
+stretch_mode = 2
+
+[node name="MenuButton" type="TextureButton" parent="TopCenter"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 78.0
+offset_top = 39.0
+offset_right = 355.0
+offset_bottom = 117.0
+toggle_mode = true
+texture_normal = SubResource("AtlasTexture_menu")
+texture_pressed = SubResource("AtlasTexture_menu_down")
+
+[node name="MenuButtonLabel" type="Label" parent="TopCenter/MenuButton"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_bottom = -8.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "HUD_MENU_BUTTON"
+label_settings = ExtResource("14_button_label")
+horizontal_alignment = 1
+vertical_alignment = 1
+text_overrun_behavior = 3
+
+[node name="PauseButton" type="TextureButton" parent="TopCenter"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 375.0
+offset_top = 37.0
+offset_right = 454.0
+offset_bottom = 115.0
+toggle_mode = true
+texture_normal = SubResource("AtlasTexture_pause")
+texture_pressed = SubResource("AtlasTexture_pause_down")
+
+[node name="PlayButton" type="TextureButton" parent="TopCenter"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 477.0
+offset_top = 37.0
+offset_right = 557.0
+offset_bottom = 116.0
+texture_normal = SubResource("AtlasTexture_play")
+texture_pressed = SubResource("AtlasTexture_play_down")
+
+[node name="TopRight" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -100.0
+offset_top = -20.0
+offset_right = -100.0
+offset_bottom = -20.0
+grow_horizontal = 0
+texture = ExtResource("12_right")
+stretch_mode = 2
+
+[node name="EndTurnButton" type="TextureButton" parent="TopRight"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 1.0
+offset_top = 38.0
+offset_right = 274.0
+offset_bottom = 115.0
+texture_normal = SubResource("AtlasTexture_end_turn")
+texture_pressed = SubResource("AtlasTexture_end_turn_down")
+
+[node name="EndTurnButtonLabel" type="Label" parent="TopRight/EndTurnButton"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "HUD_END_TURN"
+label_settings = ExtResource("14_button_label")
+horizontal_alignment = 1
+vertical_alignment = 1
+text_overrun_behavior = 3
+
+[node name="TurnCounterLabel" type="Label" parent="TopRight"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 304.0
+offset_top = 45.0
+offset_right = 518.0
+offset_bottom = 105.0
+text = "1"
+label_settings = ExtResource("15_display_label")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TurnTimer" type="Label" parent="TopRight"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 557.0
+offset_top = 44.0
+offset_right = 771.0
+offset_bottom = 105.0
+mouse_filter = 0
+mouse_default_cursor_shape = 2
+text = "--:--"
+label_settings = ExtResource("15_display_label")
+horizontal_alignment = 1
+vertical_alignment = 1

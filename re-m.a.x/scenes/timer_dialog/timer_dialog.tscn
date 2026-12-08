@@ -1,0 +1,351 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scenes/timer_dialog/timer_dialog.gd" id="1_script"]
+[ext_resource type="Texture2D" uid="uid://b17tghybjp284" path="res://scenes/confirm_dialog/frame.png" id="2_frame"]
+[ext_resource type="Texture2D" uid="uid://d3imldamttpqq" path="res://scenes/confirm_dialog/ok_up.png" id="3_ok_up"]
+[ext_resource type="Texture2D" uid="uid://ck6rmm4ghbcgw" path="res://scenes/confirm_dialog/ok_dn.png" id="4_ok_dn"]
+[ext_resource type="Texture2D" uid="uid://bgw6prf1uibde" path="res://scenes/confirm_dialog/cancel_up.png" id="5_cancel_up"]
+[ext_resource type="Texture2D" uid="uid://buenvet22yyak" path="res://scenes/confirm_dialog/cancel_dn.png" id="6_cancel_dn"]
+[ext_resource type="FontVariation" uid="uid://bunb23e00w1o7" path="res://assets/fonts/rokkitt_bold.tres" id="7_font"]
+[ext_resource type="FontFile" uid="uid://cw84rmhbkwcdo" path="res://assets/fonts/RobotoSlab-VariableFont_wght.ttf" id="3_roboto"]
+
+[sub_resource type="FontVariation" id="FV_bold"]
+base_font = ExtResource("3_roboto")
+variation_opentype = {2003265652: 700}
+
+[sub_resource type="LabelSettings" id="LS_title"]
+font = ExtResource("7_font")
+font_size = 56
+font_color = Color(0.3, 0.95, 0.3, 1)
+
+[sub_resource type="LabelSettings" id="LS_caption"]
+font = SubResource("FV_bold")
+font_size = 40
+font_color = Color(0.93, 0.87, 0.72, 1)
+outline_size = 6
+outline_color = Color(0, 0, 0, 1)
+
+[sub_resource type="LabelSettings" id="LS_option"]
+font = SubResource("FV_bold")
+font_size = 40
+font_color = Color(0.8, 0.66, 0.46, 1)
+outline_size = 6
+outline_color = Color(0, 0, 0, 1)
+
+[sub_resource type="LabelSettings" id="LS_button"]
+font = ExtResource("7_font")
+font_size = 40
+font_color = Color(0.9019608, 0.79607844, 0.6117647, 1)
+outline_size = 4
+outline_color = Color(0, 0, 0, 1)
+
+[node name="TimerDialog" type="Control"]
+process_mode = 3
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_script")
+
+[node name="Dim" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.4)
+
+[node name="Frame" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -602.0
+offset_top = -462.0
+offset_right = 602.0
+offset_bottom = 462.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_frame")
+
+[node name="Title" type="Label" parent="Frame"]
+layout_mode = 0
+offset_left = 56.0
+offset_top = 56.0
+offset_right = 1148.0
+offset_bottom = 136.0
+text = "OPT_TIMERS"
+label_settings = SubResource("LS_title")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TimerCaption" type="Label" parent="Frame"]
+layout_mode = 0
+offset_left = 110.0
+offset_top = 140.0
+offset_right = 560.0
+offset_bottom = 215.0
+text = "OPT_TURN_LIMIT"
+label_settings = SubResource("LS_caption")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Timer" type="Control" parent="Frame"]
+unique_name_in_owner = true
+layout_mode = 0
+mouse_filter = 2
+
+[node name="Timer0" type="Label" parent="Frame/Timer"]
+layout_mode = 0
+offset_left = 110.0
+offset_top = 225.0
+offset_right = 560.0
+offset_bottom = 293.0
+mouse_filter = 0
+mouse_default_cursor_shape = 2
+text = "OPT_NO_LIMIT"
+label_settings = SubResource("LS_option")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Timer1" type="Label" parent="Frame/Timer"]
+layout_mode = 0
+offset_left = 110.0
+offset_top = 297.0
+offset_right = 560.0
+offset_bottom = 365.0
+mouse_filter = 0
+mouse_default_cursor_shape = 2
+text = "OPT_60_SECONDS"
+label_settings = SubResource("LS_option")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Timer2" type="Label" parent="Frame/Timer"]
+layout_mode = 0
+offset_left = 110.0
+offset_top = 369.0
+offset_right = 560.0
+offset_bottom = 437.0
+mouse_filter = 0
+mouse_default_cursor_shape = 2
+text = "120"
+label_settings = SubResource("LS_option")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Timer3" type="Label" parent="Frame/Timer"]
+layout_mode = 0
+offset_left = 110.0
+offset_top = 441.0
+offset_right = 560.0
+offset_bottom = 509.0
+mouse_filter = 0
+mouse_default_cursor_shape = 2
+text = "180"
+label_settings = SubResource("LS_option")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Timer4" type="Label" parent="Frame/Timer"]
+layout_mode = 0
+offset_left = 110.0
+offset_top = 513.0
+offset_right = 560.0
+offset_bottom = 581.0
+mouse_filter = 0
+mouse_default_cursor_shape = 2
+text = "240"
+label_settings = SubResource("LS_option")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Timer5" type="Label" parent="Frame/Timer"]
+layout_mode = 0
+offset_left = 110.0
+offset_top = 585.0
+offset_right = 560.0
+offset_bottom = 653.0
+mouse_filter = 0
+mouse_default_cursor_shape = 2
+text = "300"
+label_settings = SubResource("LS_option")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Timer6" type="Label" parent="Frame/Timer"]
+layout_mode = 0
+offset_left = 110.0
+offset_top = 657.0
+offset_right = 560.0
+offset_bottom = 725.0
+mouse_filter = 0
+mouse_default_cursor_shape = 2
+text = "360"
+label_settings = SubResource("LS_option")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="EndTurnTimeCaption" type="Label" parent="Frame"]
+layout_mode = 0
+offset_left = 644.0
+offset_top = 140.0
+offset_right = 1094.0
+offset_bottom = 215.0
+text = "OPT_END_TURN"
+label_settings = SubResource("LS_caption")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="EndTurnTime" type="Control" parent="Frame"]
+unique_name_in_owner = true
+layout_mode = 0
+mouse_filter = 2
+
+[node name="EndTurnTime0" type="Label" parent="Frame/EndTurnTime"]
+layout_mode = 0
+offset_left = 644.0
+offset_top = 225.0
+offset_right = 1094.0
+offset_bottom = 293.0
+mouse_filter = 0
+mouse_default_cursor_shape = 2
+text = "OPT_NONE"
+label_settings = SubResource("LS_option")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="EndTurnTime1" type="Label" parent="Frame/EndTurnTime"]
+layout_mode = 0
+offset_left = 644.0
+offset_top = 297.0
+offset_right = 1094.0
+offset_bottom = 365.0
+mouse_filter = 0
+mouse_default_cursor_shape = 2
+text = "OPT_15_SECONDS"
+label_settings = SubResource("LS_option")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="EndTurnTime2" type="Label" parent="Frame/EndTurnTime"]
+layout_mode = 0
+offset_left = 644.0
+offset_top = 369.0
+offset_right = 1094.0
+offset_bottom = 437.0
+mouse_filter = 0
+mouse_default_cursor_shape = 2
+text = "30"
+label_settings = SubResource("LS_option")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="EndTurnTime3" type="Label" parent="Frame/EndTurnTime"]
+layout_mode = 0
+offset_left = 644.0
+offset_top = 441.0
+offset_right = 1094.0
+offset_bottom = 509.0
+mouse_filter = 0
+mouse_default_cursor_shape = 2
+text = "45"
+label_settings = SubResource("LS_option")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="EndTurnTime4" type="Label" parent="Frame/EndTurnTime"]
+layout_mode = 0
+offset_left = 644.0
+offset_top = 513.0
+offset_right = 1094.0
+offset_bottom = 581.0
+mouse_filter = 0
+mouse_default_cursor_shape = 2
+text = "60"
+label_settings = SubResource("LS_option")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="EndTurnTime5" type="Label" parent="Frame/EndTurnTime"]
+layout_mode = 0
+offset_left = 644.0
+offset_top = 585.0
+offset_right = 1094.0
+offset_bottom = 653.0
+mouse_filter = 0
+mouse_default_cursor_shape = 2
+text = "75"
+label_settings = SubResource("LS_option")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="EndTurnTime6" type="Label" parent="Frame/EndTurnTime"]
+layout_mode = 0
+offset_left = 644.0
+offset_top = 657.0
+offset_right = 1094.0
+offset_bottom = 725.0
+mouse_filter = 0
+mouse_default_cursor_shape = 2
+text = "90"
+label_settings = SubResource("LS_option")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Cancel" type="TextureButton" parent="Frame"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 340.0
+offset_top = 772.0
+offset_right = 596.0
+offset_bottom = 868.0
+texture_normal = ExtResource("5_cancel_up")
+texture_pressed = ExtResource("6_cancel_dn")
+
+[node name="Label" type="Label" parent="Frame/Cancel"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 3.0
+offset_top = 5.0
+offset_right = -23.0
+offset_bottom = -18.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "CANCEL_BUTTON"
+label_settings = SubResource("LS_button")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Ok" type="TextureButton" parent="Frame"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 620.0
+offset_top = 772.0
+offset_right = 880.0
+offset_bottom = 868.0
+texture_normal = ExtResource("3_ok_up")
+texture_pressed = ExtResource("4_ok_dn")
+
+[node name="Label" type="Label" parent="Frame/Ok"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 5.0
+offset_top = 11.0
+offset_right = -22.0
+offset_bottom = -16.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "OK_BUTTON"
+label_settings = SubResource("LS_button")
+horizontal_alignment = 1
+vertical_alignment = 1

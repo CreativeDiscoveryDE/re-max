@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 64 64">
+<g transform="translate(1.5 1.5)">
+        <path d="M32 7 L52 14 L52 30 C52 44 43 52 32 57 C21 52 12 44 12 30 L12 14 Z" fill="#ecd6ad"/>
+</g>
+<g transform="translate(0 0)">
+        <path d="M32 7 L52 14 L52 30 C52 44 43 52 32 57 C21 52 12 44 12 30 L12 14 Z" fill="#2a2117"/>
+</g>
+</svg>
