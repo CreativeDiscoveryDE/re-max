@@ -57,6 +57,17 @@ skipped when `original/` is missing.
 - `tools/` – Python tools used during development (inventory, converters)
 - `blender/` – Blender sources of the own graphics
 
+## How this was made
+
+re-m.a.x is developed by its author together with **Claude Code**, Anthropic's AI coding agent
+(models of the Claude family). The author decides what the game should be and how it should
+play, tests every change, makes the own graphics and reviews the results; Claude writes large
+parts of the code, tools, tests and documentation in conversation with the author. Commits made this
+way carry a `Co-Authored-By: Claude` line.
+
+Notes for AI agents and new contributors – project rules, layout, how to run the tests – are in
+[AGENTS.md](AGENTS.md).
+
 ## Credits
 
 The rules, formats and many details follow the reconstructed source code of the
