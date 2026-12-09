@@ -6,6 +6,14 @@ and units, plus modern controls and a few optional additions.
 
 This is a fan project. It is not affiliated with Interplay or any rights holder of M.A.X.
 
+## Download
+
+Ready-to-play builds for Windows and Linux are on the
+[Releases page](https://github.com/CreativeDiscoveryDE/re-max/releases): download the ZIP for
+your system, unpack it and start `re-max.exe` (Windows) or `re-max.x86_64` (Linux). You still
+need your own copy of M.A.X. – see below. Building from source is only needed if you want to
+work on the game.
+
 ## You need your own copy of M.A.X.
 
 This repository and the released game contain **no files from the original game** – no graphics,

@@ -206,3 +206,16 @@ mitzuliefern.
 ## Offen
 
 Nichts mehr (28.11.2026): jede Datei ist nachbaubar, gleichwertig oder eigen.
+
+## Release (von Hand)
+
+Fertige Spielversionen liegen nicht im Repo, sondern als ZIP an einem GitHub-Release (erstes:
+`v0.1-alpha`, 09.12.2026, Vorabversion). Ablauf:
+
+1. Version in `project.godot` (`config/version`) und für Windows in `export_presets.cfg`
+   (`application/file_version`, `product_version`, nur Ziffern wie `0.1.0.0`) anheben.
+2. Beide Presets exportieren („Linux“, „Windows Desktop“), Programm und `.pck` je in einen Ordner
+   `re-max-<version>-<system>/`, dazu `README.txt` (eigenes M.A.X. nötig, Start, SmartScreen) und
+   eine Kopie von `licenses/`; mit `zip -r` packen (behält das Ausführungsrecht unter Linux).
+3. Committen, Tag setzen und pushen, dann
+   `gh release create v<version> <zips> --prerelease --title … --notes …`.
