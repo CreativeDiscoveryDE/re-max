@@ -6,6 +6,16 @@ and units, plus modern controls and a few optional additions.
 
 This is a fan project. It is not affiliated with Interplay or any rights holder of M.A.X.
 
+![A snow base with a rocket launch pad](screenshots/snow-base-launch-pad.jpg)
+
+| | |
+|---|---|
+| ![Mining complex](screenshots/green-mining-complex.jpg) | ![Army on a green planet](screenshots/green-army.jpg) |
+| ![Main menu](screenshots/main-menu.jpg) | ![Preferences](screenshots/preferences.jpg) |
+
+More in the [wiki](https://github.com/CreativeDiscoveryDE/re-max/wiki): installation, controls,
+differences from the original, FAQ.
+
 ## Download
 
 Ready-to-play builds for Windows and Linux are on the
